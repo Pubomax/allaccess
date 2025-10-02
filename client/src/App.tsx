@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import Internet from "@/pages/Internet";
+import InternetFixe from "@/pages/InternetFixe";
 import Mobile from "@/pages/Mobile";
 import Coverage from "@/pages/Coverage";
 import Contact from "@/pages/Contact";
@@ -20,6 +21,7 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/internet-fixe" component={InternetFixe} />
       <Route path="/internet" component={Internet} />
       <Route path="/mobile" component={Mobile} />
       <Route path="/tv" component={TV} />

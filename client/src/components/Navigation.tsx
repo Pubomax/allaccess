@@ -35,7 +35,7 @@ export default function Navigation() {
   const iconNavItems = [
     { label: "Illimité", path: "/illimite", icon: Zap },
     { label: "Mobilité", path: "/mobile", icon: Smartphone },
-    { label: "Internet Fixe", path: "/internet", icon: Wifi },
+    { label: "Internet Fixe", path: "/internet-fixe", icon: Wifi },
     { label: "Bundle", path: "/forfaits", icon: Package },
     { label: "Tele Haiti", path: "/tv", icon: Tv2 },
   ];
