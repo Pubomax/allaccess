@@ -1,95 +1,229 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Phone } from "lucide-react";
+import { Menu, X, Globe, MapPin, Zap, Smartphone, Wifi, Package, Tv2 } from "lucide-react";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [location] = useLocation();
 
-  const navItems = [
+  const utilityLinksLeft = [
+    { label: "Personnel", path: "/" },
+    { label: "Entreprise", path: "/affaires" },
+    { label: "Prépayé", path: "/mobile" },
+  ];
+
+  const utilityLinksRight = [
+    { label: "Langue", path: "/", icon: Globe, disabled: true },
+    { label: "Nos Magasins", path: "/contact", icon: MapPin },
+  ];
+
+  const mainNavItems = [
     { label: "Internet", path: "/internet" },
-    { label: "Mobile", path: "/mobile" },
-    { label: "TV", path: "/tv" },
-    { label: "Affaires", path: "/affaires" },
-    { label: "Forfaits", path: "/forfaits" },
-    { label: "Promotions", path: "/promotions" },
+    { label: "Télévision", path: "/tv" },
+    { label: "Solutions", path: "/affaires" },
+    { label: "Équipements", path: "/equipements" },
+  ];
+
+  const mainNavActions = [
+    { label: "TV en direct", path: "/tv", variant: "default" as const },
+    { label: "Support", path: "/contact" },
+    { label: "Contact", path: "/contact" },
+    { label: "Top up", path: "/topup" },
+  ];
+
+  const iconNavItems = [
+    { label: "Illimité", path: "/mobile", icon: Zap },
+    { label: "Mobilité", path: "/mobile", icon: Smartphone },
+    { label: "Internet Fixe", path: "/internet", icon: Wifi },
+    { label: "Bundle", path: "/forfaits", icon: Package },
+    { label: "Tele Haiti", path: "/tv", icon: Tv2 },
   ];
 
   return (
-    <nav className="sticky top-0 z-50 bg-background border-b border-border">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="flex items-center justify-between h-16">
-          <Link href="/" data-testid="link-home">
-            <span className="text-2xl font-black text-primary">
-              ACCESS <span className="text-foreground">HAITI</span>
-            </span>
-          </Link>
-
-          <div className="hidden lg:flex items-center gap-8">
-            {navItems.map((item) => (
-              <Link key={item.path} href={item.path} data-testid={`link-${item.label.toLowerCase()}`}>
-                <span
-                  className={`text-sm font-medium transition-colors hover-elevate px-3 py-2 rounded-md ${
-                    location === item.path
-                      ? "text-primary"
-                      : "text-foreground"
-                  }`}
-                >
-                  {item.label}
-                </span>
-              </Link>
-            ))}
+    <nav className="sticky top-0 z-50 bg-background">
+      {/* Row 1: Utility Bar */}
+      <div className="border-b border-border hidden lg:block">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="flex items-center justify-between h-10">
+            <div className="flex items-center gap-6">
+              {utilityLinksLeft.map((item) => (
+                <Link key={item.path} href={item.path} data-testid={`link-utility-${item.label.toLowerCase()}`}>
+                  <span className="text-xs font-medium text-muted-foreground hover:text-foreground transition-colors">
+                    {item.label}
+                  </span>
+                </Link>
+              ))}
+            </div>
+            <div className="flex items-center gap-6">
+              {utilityLinksRight.map((item, idx) => (
+                item.disabled ? (
+                  <span
+                    key={`utility-right-${idx}`}
+                    className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground cursor-not-allowed"
+                    data-testid={`link-utility-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
+                  >
+                    <item.icon className="w-3.5 h-3.5" />
+                    {item.label}
+                  </span>
+                ) : (
+                  <Link key={`utility-right-${idx}`} href={item.path} data-testid={`link-utility-${item.label.toLowerCase().replace(/\s+/g, '-')}`}>
+                    <span className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-colors">
+                      <item.icon className="w-3.5 h-3.5" />
+                      {item.label}
+                    </span>
+                  </Link>
+                )
+              ))}
+            </div>
           </div>
-
-          <div className="hidden lg:flex items-center gap-4">
-            <Button variant="outline" size="sm" asChild data-testid="button-check-coverage">
-              <Link href="/couverture">Vérifier Couverture</Link>
-            </Button>
-            <Button variant="default" size="sm" asChild data-testid="button-contact">
-              <Link href="/contact">
-                <Phone className="w-4 h-4 mr-2" />
-                2949-2929
-              </Link>
-            </Button>
-          </div>
-
-          <Button
-            variant="ghost"
-            size="icon"
-            className="lg:hidden"
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-            data-testid="button-menu-toggle"
-          >
-            {isMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-          </Button>
         </div>
       </div>
 
-      {isMenuOpen && (
-        <div className="lg:hidden border-t border-border bg-background">
-          <div className="px-6 py-4 space-y-3">
-            {navItems.map((item) => (
-              <Link key={item.path} href={item.path}>
-                <span
-                  className={`block py-2 text-base font-medium ${
-                    location === item.path ? "text-primary" : "text-foreground"
+      {/* Row 2: Main Navigation */}
+      <div className="border-b border-border">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="flex items-center justify-between h-16">
+            {/* Logo */}
+            <Link href="/" data-testid="link-home">
+              <span className="text-2xl font-black text-primary">
+                ACCESS <span className="text-foreground">HAITI</span>
+              </span>
+            </Link>
+
+            {/* Desktop Main Nav */}
+            <div className="hidden lg:flex items-center gap-6">
+              {mainNavItems.map((item) => (
+                <Link key={item.path} href={item.path} data-testid={`link-${item.label.toLowerCase()}`}>
+                  <span
+                    className={`text-sm font-semibold transition-colors hover-elevate px-3 py-2 rounded-md ${
+                      location === item.path ? "text-primary" : "text-foreground"
+                    }`}
+                  >
+                    {item.label}
+                  </span>
+                </Link>
+              ))}
+            </div>
+
+            {/* Desktop Actions */}
+            <div className="hidden lg:flex items-center gap-3">
+              {mainNavActions.map((item, idx) => (
+                item.variant === "default" ? (
+                  <Button key={`action-${idx}`} variant="default" size="sm" asChild data-testid={`button-${item.label.toLowerCase().replace(/\s+/g, '-')}`}>
+                    <Link href={item.path}>{item.label}</Link>
+                  </Button>
+                ) : (
+                  <Link key={`action-${idx}`} href={item.path} data-testid={`link-${item.label.toLowerCase().replace(/\s+/g, '-')}`}>
+                    <span className="text-sm font-medium text-foreground hover:text-primary transition-colors">
+                      {item.label}
+                    </span>
+                  </Link>
+                )
+              ))}
+            </div>
+
+            {/* Mobile Menu Toggle */}
+            <Button
+              variant="ghost"
+              size="icon"
+              className="lg:hidden"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              data-testid="button-menu-toggle"
+            >
+              {isMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            </Button>
+          </div>
+        </div>
+      </div>
+
+      {/* Row 3: Icon Navigation */}
+      <div className="border-b border-border hidden lg:block bg-card">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="flex items-center justify-center gap-8 h-14">
+            {iconNavItems.map((item, idx) => (
+              <Link key={`icon-nav-${idx}`} href={item.path} data-testid={`link-icon-${item.label.toLowerCase().replace(/\s+/g, '-')}`}>
+                <div
+                  className={`flex flex-col items-center gap-1 hover-elevate px-3 py-1 rounded-md transition-colors ${
+                    location === item.path ? "text-primary" : "text-muted-foreground"
                   }`}
-                  onClick={() => setIsMenuOpen(false)}
                 >
-                  {item.label}
-                </span>
+                  <item.icon className="w-5 h-5" />
+                  <span className="text-xs font-medium">{item.label}</span>
+                </div>
               </Link>
             ))}
-            <div className="pt-4 space-y-2">
-              <Button variant="outline" className="w-full" asChild>
-                <Link href="/couverture">Vérifier Couverture</Link>
-              </Button>
+          </div>
+        </div>
+      </div>
+
+      {/* Mobile Menu */}
+      {isMenuOpen && (
+        <div className="lg:hidden border-t border-border bg-background">
+          <div className="px-6 py-4">
+            {/* Utility Links Mobile */}
+            <div className="mb-4 pb-4 border-b border-border">
+              <p className="text-xs font-semibold text-muted-foreground mb-2">ACCÈS RAPIDE</p>
+              <div className="space-y-2">
+                {utilityLinksLeft.map((item, idx) => (
+                  <Link key={`mobile-utility-${idx}`} href={item.path}>
+                    <span
+                      className="block py-1 text-sm font-medium text-foreground"
+                      onClick={() => setIsMenuOpen(false)}
+                    >
+                      {item.label}
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            {/* Main Nav Mobile */}
+            <div className="mb-4 pb-4 border-b border-border">
+              <p className="text-xs font-semibold text-muted-foreground mb-2">SERVICES</p>
+              <div className="space-y-2">
+                {mainNavItems.map((item) => (
+                  <Link key={item.path} href={item.path}>
+                    <span
+                      className={`block py-2 text-base font-medium ${
+                        location === item.path ? "text-primary" : "text-foreground"
+                      }`}
+                      onClick={() => setIsMenuOpen(false)}
+                    >
+                      {item.label}
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            {/* Icon Nav Mobile */}
+            <div className="mb-4 pb-4 border-b border-border">
+              <p className="text-xs font-semibold text-muted-foreground mb-2">CATÉGORIES</p>
+              <div className="grid grid-cols-3 gap-3">
+                {iconNavItems.map((item, idx) => (
+                  <Link key={`mobile-icon-${idx}`} href={item.path}>
+                    <div
+                      className="flex flex-col items-center gap-1 p-3 rounded-lg hover-elevate active-elevate-2"
+                      onClick={() => setIsMenuOpen(false)}
+                    >
+                      <item.icon className="w-6 h-6 text-primary" />
+                      <span className="text-xs font-medium text-center text-foreground">
+                        {item.label}
+                      </span>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            {/* Actions Mobile */}
+            <div className="space-y-2">
               <Button variant="default" className="w-full" asChild>
-                <Link href="/contact">
-                  <Phone className="w-4 h-4 mr-2" />
-                  Contactez-nous
-                </Link>
+                <Link href="/topup" onClick={() => setIsMenuOpen(false)}>Top up</Link>
+              </Button>
+              <Button variant="outline" className="w-full" asChild>
+                <Link href="/contact" onClick={() => setIsMenuOpen(false)}>Contact</Link>
               </Button>
             </div>
           </div>
