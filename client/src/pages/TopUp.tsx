@@ -203,7 +203,7 @@ export default function TopUp() {
               <a href="/mobile">Voir les Plans Mobile</a>
             </Button>
             <Button variant="outline" size="lg" asChild data-testid="button-contact">
-              <a href="/contact">Questions?</a>
+              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Questions?</a>
             </Button>
           </div>
         </div>

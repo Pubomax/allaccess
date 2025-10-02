@@ -130,7 +130,7 @@ export default function BundleCard({
           asChild
           data-testid="button-talk-to-agent"
         >
-          <Link href="/contact">Talk to an Agent</Link>
+          <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Parler à un agent</a>
         </Button>
       </CardFooter>
     </Card>

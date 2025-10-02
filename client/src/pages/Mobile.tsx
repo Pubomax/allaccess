@@ -20,7 +20,7 @@ export default function Mobile() {
         subtitle="Explore, Stream, and stay Connected — anytime, anywhere with AccessHaiti 4GLTE and Telehaiti Everywhere™."
         primaryCta={{
           label: "Sign Up Now",
-          href: "/contact"
+          href: "https://wa.me/50939126000"
         }}
         secondaryCta={{
           label: "Watch TV on the Move",
@@ -97,7 +97,7 @@ export default function Mobile() {
                 "Pay 12 months and get 2 month free"
               ]}
               ctaLabel="Sign Up Now"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
             />
             <PricingCard
               name="Regular"
@@ -113,7 +113,7 @@ export default function Mobile() {
                 "Pay 12 months and get 2 month free"
               ]}
               ctaLabel="Sign Up Now"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
             />
             <PricingCard
               name="Premium"
@@ -127,7 +127,7 @@ export default function Mobile() {
                 "Pay 12 months and get 2 month free"
               ]}
               ctaLabel="Sign Up Now"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
             />
           </div>
         </div>
@@ -158,7 +158,7 @@ export default function Mobile() {
               </CardHeader>
               <CardContent>
                 <Button variant="outline" className="w-full" asChild data-testid="button-alez-volume">
-                  <Link href="/contact">Learn more &gt;</Link>
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
                 </Button>
               </CardContent>
             </Card>
@@ -175,7 +175,7 @@ export default function Mobile() {
               </CardHeader>
               <CardContent>
                 <Button variant="outline" className="w-full" asChild data-testid="button-alez-daily">
-                  <Link href="/contact">Learn more &gt;</Link>
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
                 </Button>
               </CardContent>
             </Card>
@@ -192,7 +192,7 @@ export default function Mobile() {
               </CardHeader>
               <CardContent>
                 <Button variant="outline" className="w-full" asChild data-testid="button-lte-postpaid">
-                  <Link href="/contact">Learn more &gt;</Link>
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
                 </Button>
               </CardContent>
             </Card>
@@ -209,7 +209,7 @@ export default function Mobile() {
               </CardHeader>
               <CardContent>
                 <Button variant="outline" className="w-full" asChild data-testid="button-tv-everywhere">
-                  <Link href="/contact">Learn more &gt;</Link>
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
                 </Button>
               </CardContent>
             </Card>

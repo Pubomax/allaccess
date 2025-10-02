@@ -54,7 +54,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-prepaid-relax"
             />
             <PricingCard
@@ -70,7 +70,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-prepaid-relax-pro"
             />
             <PricingCard
@@ -84,7 +84,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-prepaid-relax-max"
             />
           </div>
@@ -184,7 +184,9 @@ export default function TV() {
                   <p className="text-muted-foreground mb-2">Pour 30 jours + taxes et équipement</p>
                   <p className="text-sm text-muted-foreground mb-6">*Fiber ou Air Fiber requis</p>
                   <a
-                    href="/contact"
+                    href="https://wa.me/50939126000"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
                     data-testid="button-wifoot"
                   >
@@ -225,7 +227,7 @@ export default function TV() {
                 "TCA non incluse"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-wireless-alpha"
             />
             <PricingCard
@@ -239,7 +241,7 @@ export default function TV() {
                 "TCA non incluse"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-wireless-leger"
             />
             <PricingCard
@@ -255,7 +257,7 @@ export default function TV() {
                 "TCA non incluse"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-wireless-super"
             />
             <PricingCard
@@ -269,7 +271,7 @@ export default function TV() {
                 "TCA non incluse"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-wireless-ultra"
             />
             <PricingCard
@@ -283,7 +285,7 @@ export default function TV() {
                 "TCA non incluse"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-wireless-best"
             />
           </div>
@@ -314,7 +316,9 @@ export default function TV() {
                   <p className="text-muted-foreground mb-2">Par mois + taxes et équipement</p>
                   <p className="text-sm text-muted-foreground mb-6">*Forfait Fiber ou Air Fiber spécifique requis</p>
                   <a
-                    href="/contact"
+                    href="https://wa.me/50939126000"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
                     data-testid="button-full-plan"
                   >
@@ -377,7 +381,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-bundle-go"
             />
             <PricingCard
@@ -391,7 +395,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-bundle-flex"
             />
             <PricingCard
@@ -403,7 +407,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-bundle-premier"
             />
           </div>
@@ -433,7 +437,9 @@ export default function TV() {
                 <p className="text-muted-foreground mb-2">Par mois + taxes et équipement</p>
                 <p className="text-sm text-muted-foreground mb-8">*Forfait Fiber ou Air Fiber spécifique requis</p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-12 py-4 text-lg font-semibold hover-elevate active-elevate-2"
                   data-testid="button-full-plus"
                 >
@@ -487,7 +493,9 @@ export default function TV() {
 
           <div className="text-center">
             <a
-              href="/contact"
+              href="https://wa.me/50939126000"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center text-primary hover:underline text-lg font-semibold"
               data-testid="link-international-details"
             >
@@ -516,7 +524,9 @@ export default function TV() {
                   Maximisez votre expérience du forfait Sports. Nous couvrons tous les sports et tous les grands championnats du monde.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center text-primary hover:underline font-semibold"
                   data-testid="link-sports-package"
                 >
@@ -535,7 +545,9 @@ export default function TV() {
                   Du contenu français à l'anglais, assurez la sécurité de vos enfants avec nous. Nous offrons également un contrôle parental sur certains appareils.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center text-chart-2 hover:underline font-semibold"
                   data-testid="link-kids-package"
                 >
@@ -554,7 +566,9 @@ export default function TV() {
                   Telehaiti redéfinit le divertissement à domicile. Profitez des meilleurs films directement depuis votre salon.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center text-chart-3 hover:underline font-semibold"
                   data-testid="link-movie-package"
                 >
@@ -573,7 +587,9 @@ export default function TV() {
                   Contenu premium de HBO et Cinemax. Telehaiti offre les meilleures émissions aux meilleurs prix.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center text-chart-4 hover:underline font-semibold"
                   data-testid="link-premium-package"
                 >

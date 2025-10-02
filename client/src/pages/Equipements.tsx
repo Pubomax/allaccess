@@ -99,7 +99,7 @@ export default function Equipements() {
         }}
         secondaryCta={{
           label: "Contactez-nous",
-          href: "/contact"
+          href: "https://wa.me/50939126000"
         }}
       />
 
@@ -167,10 +167,10 @@ export default function Equipements() {
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <Button variant="default" size="lg" asChild data-testid="button-schedule-install">
-              <a href="/contact">Planifier Installation</a>
+              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Planifier Installation</a>
             </Button>
             <Button variant="outline" size="lg" asChild data-testid="button-support">
-              <a href="/contact">Support Technique</a>
+              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Support Technique</a>
             </Button>
           </div>
         </div>

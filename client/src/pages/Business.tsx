@@ -127,7 +127,7 @@ export default function Business() {
         subtitle="Solutions complètes pour la maison connectée: Mesh WiFi, caméras de sécurité, contrôle intelligent et backup internet. Vivez dans le confort et la sécurité."
         primaryCta={{
           label: "Demander un Devis",
-          href: "/contact"
+          href: "https://wa.me/50939126000"
         }}
         secondaryCta={{
           label: "Voir les Solutions",
@@ -201,11 +201,11 @@ export default function Business() {
                     ))}
                   </ul>
                   <div className="mt-6">
-                    <Link href="/contact">
+                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
                       <Button className="w-full" variant="outline" data-testid={`button-solution-${idx}`}>
                         En savoir plus
                       </Button>
-                    </Link>
+                    </a>
                   </div>
                 </CardContent>
               </Card>
@@ -308,11 +308,11 @@ export default function Business() {
                 </div>
               </div>
               <div className="mt-8">
-                <Link href="/contact">
+                <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
                   <Button className="w-full" size="lg" data-testid="button-request-quote">
                     Demander un Devis Gratuit
                   </Button>
-                </Link>
+                </a>
               </div>
             </div>
           </div>
@@ -328,12 +328,12 @@ export default function Business() {
             Contactez-nous pour une consultation gratuite et découvrez comment rendre votre maison plus intelligente et sécurisée
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/contact">
+            <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
               <Button size="lg" data-testid="button-contact-home-solutions">
                 <Home className="w-4 h-4 mr-2" />
                 Consultation Gratuite
               </Button>
-            </Link>
+            </a>
             <Link href="tel:+50928126000">
               <Button size="lg" variant="outline" data-testid="button-call-home-solutions">
                 Appelez: 2812-6000

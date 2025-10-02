@@ -156,7 +156,7 @@ export default function Illimite() {
         }}
         secondaryCta={{
           label: "Nous Contacter",
-          href: "/contact"
+          href: "https://wa.me/50939126000"
         }}
       />
 
@@ -239,7 +239,7 @@ export default function Illimite() {
                     asChild
                     data-testid={`button-select-${bundle.id}`}
                   >
-                    <Link href="/contact">Souscrire Maintenant</Link>
+                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Souscrire Maintenant</a>
                   </Button>
                 </CardFooter>
               </Card>
@@ -301,7 +301,7 @@ export default function Illimite() {
                 </CardContent>
                 <CardFooter>
                   <Button variant="outline" className="w-full" asChild data-testid={`button-fiber-${idx}`}>
-                    <Link href="/contact">Commander</Link>
+                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Commander</a>
                   </Button>
                 </CardFooter>
               </Card>
@@ -346,7 +346,7 @@ export default function Illimite() {
                     </li>
                   </ul>
                   <Button className="w-full" asChild data-testid="button-fiberguard">
-                    <Link href="/contact">En Savoir Plus</Link>
+                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">En Savoir Plus</a>
                   </Button>
                 </div>
               </div>
@@ -415,7 +415,7 @@ export default function Illimite() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" asChild data-testid="button-cta-contact">
-                <Link href="/contact">Nous Contacter</Link>
+                <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Nous Contacter</a>
               </Button>
               <Button size="lg" variant="outline" asChild data-testid="button-cta-coverage">
                 <Link href="/couverture">Vérifier la Couverture</Link>

@@ -132,7 +132,7 @@ export default function CoverageChecker() {
                       <Link href="/internet">Voir les Plans</Link>
                     </Button>
                     <Button variant="outline" asChild data-testid="button-contact">
-                      <Link href="/contact">Contactez-nous</Link>
+                      <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Contactez-nous</a>
                     </Button>
                   </div>
                 </div>
@@ -152,7 +152,7 @@ export default function CoverageChecker() {
                       <Link href="/mobile">Explorer Mobile 4G LTE</Link>
                     </Button>
                     <Button variant="outline" asChild data-testid="button-contact-mobile">
-                      <Link href="/contact">Être Notifié (Fibre)</Link>
+                      <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Être Notifié (Fibre)</a>
                     </Button>
                   </div>
                 </div>
@@ -168,7 +168,7 @@ export default function CoverageChecker() {
                     Nos services ne sont pas encore disponibles dans cette zone. Nous étendons constamment notre couverture. Contactez-nous pour être notifié quand nous arriverons dans votre quartier.
                   </p>
                   <Button variant="default" asChild data-testid="button-contact-notify">
-                    <Link href="/contact">Me Notifier</Link>
+                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Me Notifier</a>
                   </Button>
                 </div>
               </>

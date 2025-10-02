@@ -54,7 +54,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-pro"
             />
             <PricingCard
@@ -72,7 +72,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-advance"
             />
             <PricingCard
@@ -88,7 +88,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-biz"
             />
           </div>
@@ -210,7 +210,9 @@ export default function Internet() {
                   Une passerelle de haute qualité conçue pour les solutions FTTH, offrant une technologie avancée pour une connexion réseau haut débit fiable.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-fiberbox"
                 >
@@ -231,7 +233,9 @@ export default function Internet() {
                   Neuf et prêt à l'emploi, cet article non ouvert et non endommagé est livré dans son emballage d'origine.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-fiberbox-pro"
                 >
@@ -252,7 +256,9 @@ export default function Internet() {
                   Un terminal de réseau optique conforme conçu pour les environnements domestiques et professionnels avancés nécessitant un support haut de gamme.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-fiberbox-pro-max"
                 >
@@ -303,7 +309,9 @@ export default function Internet() {
                   <li>• Garantie de 3 mois</li>
                 </ul>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"
                   data-testid="button-lte-basic"
                 >
@@ -332,7 +340,9 @@ export default function Internet() {
                   <li>• Garantie de 3 mois</li>
                 </ul>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"
                   data-testid="button-lte-regular"
                 >
@@ -361,7 +371,9 @@ export default function Internet() {
                   <li>• Garantie de 3 mois</li>
                 </ul>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"
                   data-testid="button-lte-premium"
                 >
@@ -401,7 +413,9 @@ export default function Internet() {
                   Restez connecté où que vous alliez, de votre voiture à tout espace public. Profitez de vitesses fulgurantes et partagez la connectivité avec jusqu'à 8 amis.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-hotspot"
                 >
@@ -425,7 +439,9 @@ export default function Internet() {
                   Cette solution tout-en-un offre une batterie de secours intégrée et une connectivité Wi-Fi, garantissant un service ininterrompu et une couverture intérieure exceptionnelle.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-indoor-lte"
                 >
@@ -449,7 +465,9 @@ export default function Internet() {
                   Conçu pour des besoins avancés, cet appareil étend une couverture Wi-Fi et VoIP/VoLTE flexible, parfait pour des installations CPE extérieures complètes.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-outdoor-lte"
                 >
@@ -475,7 +493,9 @@ export default function Internet() {
                   Aucun problème, nous vous couvrons.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
                   data-testid="button-bring-equipment"
                 >
@@ -494,7 +514,9 @@ export default function Internet() {
                   Profitez d'Internet haute vitesse à l'échelle nationale.
                 </p>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
                   data-testid="button-airfiber"
                 >
@@ -533,7 +555,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-airfiber-basic"
             />
             <PricingCard
@@ -549,7 +571,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-airfiber-access"
             />
             <PricingCard
@@ -565,7 +587,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-airfiber-streaming"
             />
           </div>
@@ -623,7 +645,9 @@ export default function Internet() {
                   </li>
                 </ul>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2 w-full"
                   data-testid="button-daily-plans"
                 >
@@ -661,7 +685,9 @@ export default function Internet() {
                   </li>
                 </ul>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2 w-full"
                   data-testid="button-volume-plans"
                 >
@@ -677,7 +703,9 @@ export default function Internet() {
               Profitez au maximum de votre expérience Access Haiti avec les dernières technologies et services.
             </p>
             <a
-              href="/contact"
+              href="https://wa.me/50939126000"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
               data-testid="button-speak-expert"
             >

@@ -39,14 +39,14 @@ export default function Deals() {
       description: "Recevez 5% de réduction en payant 6 mois d'avance",
       savings: "5% de réduction",
       ctaLabel: "En Savoir Plus",
-      ctaHref: "/contact"
+      ctaHref: "https://wa.me/50939126000"
     },
     {
       title: "Paiement 12 Mois",
       description: "Économisez 10% en payant un an d'avance",
       savings: "10% de réduction",
       ctaLabel: "En Savoir Plus",
-      ctaHref: "/contact"
+      ctaHref: "https://wa.me/50939126000"
     },
     {
       title: "Bundle Internet + TV",
@@ -61,7 +61,7 @@ export default function Deals() {
       description: "Ajoutez un troisième service et économisez 50%",
       savings: "Jusqu'à 50%",
       ctaLabel: "Calculer",
-      ctaHref: "/contact"
+      ctaHref: "https://wa.me/50939126000"
     },
     {
       title: "Forfait Mobile + Hotspot",
@@ -86,7 +86,7 @@ export default function Deals() {
         }}
         secondaryCta={{
           label: "Contactez-nous",
-          href: "/contact"
+          href: "https://wa.me/50939126000"
         }}
         imageSrc={heroImage}
         imageAlt="Promotions Access Haiti"
@@ -142,7 +142,7 @@ export default function Deals() {
                 </ul>
 
                 <Button className="w-full" size="lg" asChild data-testid="button-get-all-access">
-                  <Link href="/contact">Commander Maintenant</Link>
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Commander Maintenant</a>
                 </Button>
               </CardContent>
             </Card>
@@ -240,7 +240,7 @@ export default function Deals() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" className="bg-white text-primary" asChild data-testid="button-contact-deals">
-                  <Link href="/contact">Contactez-nous</Link>
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Contactez-nous</a>
                 </Button>
                 <Button size="lg" variant="outline" className="border-2 border-white text-white" asChild data-testid="button-call-deals">
                   <a href="tel:+50928126000">Appelez: 2812-6000</a>

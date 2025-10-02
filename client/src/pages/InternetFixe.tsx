@@ -21,7 +21,7 @@ export default function InternetFixe() {
         }}
         secondaryCta={{
           label: "Contactez-nous",
-          href: "/contact"
+          href: "https://wa.me/50939126000"
         }}
         imageSrc={fiberImage}
         imageAlt="Internet Fixe Access Haiti"
@@ -52,7 +52,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-fiber-pro"
             />
             <PricingCard
@@ -70,7 +70,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-fiber-advance"
             />
             <PricingCard
@@ -86,7 +86,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-fiber-biz"
             />
           </div>
@@ -201,7 +201,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-airfiber-basic"
             />
             <PricingCard
@@ -217,7 +217,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-airfiber-access"
             />
             <PricingCard
@@ -233,7 +233,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="/contact"
+              ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-airfiber-streaming"
             />
           </div>
@@ -286,7 +286,9 @@ export default function InternetFixe() {
                   <span className="text-muted-foreground">installation unique</span>
                 </div>
                 <a
-                  href="/contact"
+                  href="https://wa.me/50939126000"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"
                   data-testid="button-mesh-wifi"
                 >
