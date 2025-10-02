@@ -89,6 +89,7 @@ Preferred communication style: Simple, everyday language.
 **Page Components**
 - Home: Service overview with hero, pricing cards, feature sections
 - Internet: Complete fiber/AirFiber plans with real Access Haiti pricing. Features 3 Fiber Optic plans (Pro $70/150Mbps, Advance $120/250Mbps, Biz $200/400Mbps), 3 AirFiber plans (Basic $60/30Mbps, Access $75.90/50Mbps, Streaming Plus $163.90/125Mbps), 3 LTE mobility plans, fiber equipment section, 4G LTE equipment, prepaid Alèz section with detailed Daily/Volume plan cards. All plans include TeleHaiti, promotional offers (free installation, payment bonuses, credit card savings), 2-year price guarantee, and VIP support.
+- Internet Fixe: Focused fixed internet solutions page featuring only Fiber Optic (3 plans: Pro, Advance, Biz), AirFiber (3 plans: Basic, Access, Streaming Plus), and Mesh WiFi system. Includes Mesh WiFi Premium solution ($150 one-time installation) with WiFi 6 coverage up to 500m², 100+ simultaneous devices, and special offer (free Mesh WiFi with Fiber Biz plan). Promotional details include free installation with 3 months advance, payment bonuses, and VIP support.
 - Mobile: 4G LTE mobile service offerings (English language to match official Access Haiti materials)
 - TV: Télehaiti TV channel packages
 - Business: B2B solutions (IP addresses, cameras, VPNs)
