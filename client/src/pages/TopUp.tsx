@@ -16,10 +16,10 @@ const rechargeAmounts = [
 ];
 
 const rechargeLocations = [
-  { name: "Port-au-Prince Centre", address: "Rue Pavée, Downtown", phone: "+509 2222-1111" },
-  { name: "Delmas 18", address: "Avenue Jean-Paul II", phone: "+509 2222-2222" },
-  { name: "Pétion-Ville", address: "Place Boyer", phone: "+509 2222-3333" },
-  { name: "Cap-Haïtien", address: "Rue 17, Centre Ville", phone: "+509 2222-4444" }
+  { name: "Port-au-Prince Centre", address: "Rue Pavée, Downtown", phone: "+509 2812-6000" },
+  { name: "Delmas 18", address: "Avenue Jean-Paul II", phone: "+509 2812-6000" },
+  { name: "Pétion-Ville", address: "Place Boyer", phone: "+509 2812-6000" },
+  { name: "Cap-Haïtien", address: "Rue 17, Centre Ville", phone: "+509 2812-6000" }
 ];
 
 export default function TopUp() {

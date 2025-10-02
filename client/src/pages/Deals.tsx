@@ -243,7 +243,7 @@ export default function Deals() {
                   <Link href="/contact">Contactez-nous</Link>
                 </Button>
                 <Button size="lg" variant="outline" className="border-2 border-white text-white" asChild data-testid="button-call-deals">
-                  <a href="tel:+50929492929">Appelez: 2949-2929</a>
+                  <a href="tel:+50928126000">Appelez: 2812-6000</a>
                 </Button>
               </div>
             </CardContent>

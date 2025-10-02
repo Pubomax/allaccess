@@ -149,10 +149,7 @@ export default function Contact() {
                       </div>
                       <div>
                         <h3 className="font-bold mb-2">Téléphone</h3>
-                        <p className="text-muted-foreground">2949-2929</p>
-                        <p className="text-muted-foreground">2813-1369</p>
-                        <p className="text-muted-foreground">2813-0930</p>
-                        <p className="text-muted-foreground">2813-0252</p>
+                        <p className="text-muted-foreground">2812-6000</p>
                       </div>
                     </div>
 
@@ -204,9 +201,9 @@ export default function Contact() {
                     Appelez-nous maintenant pour parler à un représentant
                   </p>
                   <Button variant="default" size="lg" className="w-full" asChild>
-                    <a href="tel:29492929">
+                    <a href="tel:+50928126000">
                       <Phone className="w-5 h-5 mr-2" />
-                      Appeler 2949-2929
+                      Appeler 2812-6000
                     </a>
                   </Button>
                 </CardContent>
