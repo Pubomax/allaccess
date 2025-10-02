@@ -1,46 +1,120 @@
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
-import ServiceCard from "@/components/ServiceCard";
 import Footer from "@/components/Footer";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Building2, Globe, Camera, Shield, Network, Headphones, Zap, Lock } from "lucide-react";
-import businessImage from '@assets/generated_images/Haiti_business_office_technology_0f0c8af8.png';
+import { Wifi, Camera, Home, Shield, Zap, Smartphone, Lock, WifiOff, Router, Monitor } from "lucide-react";
 import { Link } from "wouter";
 
 export default function Business() {
-  const services = [
+  const solutions = [
     {
-      title: "IP Fixes",
-      description: "Adresses IP statiques dédiées pour vos serveurs et services critiques",
-      icon: Network,
-      features: ["IPv4 statique", "Bande passante garantie", "Support 24/7", "SLA 99.9%"]
+      title: "Mesh WiFi System",
+      description: "Couverture WiFi complète dans toute votre maison sans zones mortes",
+      icon: Wifi,
+      features: [
+        "Couverture jusqu'à 500m²",
+        "100+ appareils simultanés",
+        "WiFi 6 ultra-rapide",
+        "Configuration automatique",
+        "Gestion via application mobile"
+      ],
+      price: "$150",
+      priceDetail: "installation unique"
     },
     {
-      title: "Caméras de Surveillance",
-      description: "Solutions de sécurité vidéo avec stockage cloud et accès à distance",
+      title: "Caméras de Sécurité",
+      description: "Surveillez votre maison 24/7 avec nos caméras intelligentes",
       icon: Camera,
-      features: ["Caméras HD/4K", "Stockage cloud", "Accès mobile", "Détection mouvement"]
+      features: [
+        "Caméras HD 1080p/4K",
+        "Vision nocturne infrarouge",
+        "Détection de mouvement",
+        "Stockage cloud sécurisé",
+        "Accès mobile à distance"
+      ],
+      price: "À partir de $99",
+      priceDetail: "par caméra"
     },
     {
-      title: "Réseaux Privés",
-      description: "VPN et réseaux privés virtuels pour connecter plusieurs sites",
-      icon: Lock,
-      features: ["VPN site-à-site", "Tunnel sécurisé", "Connexion multi-sites", "Chiffrement avancé"]
+      title: "Maison Connectée",
+      description: "Contrôlez votre maison intelligente depuis votre smartphone",
+      icon: Home,
+      features: [
+        "Éclairage intelligent",
+        "Thermostats connectés",
+        "Serrures intelligentes",
+        "Prises connectées",
+        "Contrôle vocal (Alexa, Google)"
+      ],
+      price: "Solution personnalisée",
+      priceDetail: "selon vos besoins"
     },
     {
-      title: "Gestion IT",
-      description: "Services de gestion et maintenance informatique complète",
+      title: "Backup Internet",
+      description: "Internet de secours automatique pour ne jamais être déconnecté",
+      icon: WifiOff,
+      features: [
+        "Basculement automatique",
+        "Double connexion (Fiber + 4G)",
+        "Connexion ininterrompue",
+        "Monitoring en temps réel",
+        "Rapport de disponibilité"
+      ],
+      price: "À partir de $50/mois",
+      priceDetail: "connexion de backup"
+    },
+    {
+      title: "Contrôle Parental",
+      description: "Protégez vos enfants en ligne avec nos outils avancés",
       icon: Shield,
-      features: ["Support technique", "Maintenance réseau", "Monitoring 24/7", "Gestion équipement"]
+      features: [
+        "Filtrage de contenu",
+        "Limite de temps d'écran",
+        "Blocage d'applications",
+        "Rapports d'activité",
+        "Géolocalisation sécurisée"
+      ],
+      price: "Inclus",
+      priceDetail: "avec Mesh WiFi"
+    },
+    {
+      title: "Réseau Invité",
+      description: "Réseau WiFi séparé pour vos visiteurs et appareils IoT",
+      icon: Router,
+      features: [
+        "Réseau isolé et sécurisé",
+        "Accès temporaire pour invités",
+        "Bande passante limitée",
+        "Protection de votre réseau principal",
+        "Configuration facile"
+      ],
+      price: "Inclus",
+      priceDetail: "configuration standard"
     }
   ];
 
   const benefits = [
-    { icon: Zap, title: "Performance Garantie", description: "SLA 99.9% de disponibilité" },
-    { icon: Headphones, title: "Support Dédié", description: "Équipe dédiée disponible 24/7" },
-    { icon: Shield, title: "Sécurité Renforcée", description: "Protection contre les menaces" },
-    { icon: Globe, title: "Connectivité Globale", description: "Accès international fiable" },
+    { 
+      icon: Zap, 
+      title: "Installation Rapide", 
+      description: "Nos techniciens installent tout en quelques heures"
+    },
+    { 
+      icon: Smartphone, 
+      title: "Contrôle Mobile", 
+      description: "Gérez tout depuis votre smartphone"
+    },
+    { 
+      icon: Shield, 
+      title: "Sécurité Garantie", 
+      description: "Protection avancée contre les menaces"
+    },
+    { 
+      icon: Monitor, 
+      title: "Support 24/7", 
+      description: "Assistance technique disponible jour et nuit"
+    },
   ];
 
   return (
@@ -48,29 +122,27 @@ export default function Business() {
       <Navigation />
       
       <Hero
-        badge="Solutions Entreprise"
-        title="Solutions pour Entreprises"
-        subtitle="Services Internet et IT professionnels pour votre entreprise. IP fixes, caméras de surveillance, réseaux privés et support dédié."
+        badge="Solutions Maison"
+        title="Transformez votre maison en maison intelligente"
+        subtitle="Solutions complètes pour la maison connectée: Mesh WiFi, caméras de sécurité, contrôle intelligent et backup internet. Vivez dans le confort et la sécurité."
         primaryCta={{
           label: "Demander un Devis",
           href: "#contact"
         }}
         secondaryCta={{
-          label: "Voir les Services",
-          href: "#services"
+          label: "Voir les Solutions",
+          href: "#solutions"
         }}
-        imageSrc={businessImage}
-        imageAlt="Solutions business Access Haiti"
       />
 
       <section className="py-24 bg-card">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Pourquoi Choisir Access Haiti?
+              Pourquoi Choisir Nos Solutions?
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Des solutions fiables pour les entreprises haïtiennes
+              Des technologies modernes pour votre confort et votre sécurité
             </p>
           </div>
 
@@ -90,40 +162,51 @@ export default function Business() {
         </div>
       </section>
 
-      <section id="services" className="py-24 bg-background">
+      <section id="solutions" className="py-24 bg-background">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Nos Services Professionnels
+              Nos Solutions pour la Maison
             </h2>
             <p className="text-xl text-muted-foreground">
-              Solutions complètes pour tous vos besoins IT
+              Tout ce dont vous avez besoin pour une maison moderne et sécurisée
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {services.map((service, idx) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {solutions.map((solution, idx) => (
               <Card key={idx} className="hover-elevate">
                 <CardHeader>
-                  <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                      <service.icon className="w-6 h-6 text-primary" />
+                  <div className="flex items-start gap-4 mb-4">
+                    <div className="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                      <solution.icon className="w-7 h-7 text-primary" />
                     </div>
-                    <div>
-                      <CardTitle className="text-2xl mb-2">{service.title}</CardTitle>
-                      <p className="text-muted-foreground">{service.description}</p>
+                    <div className="flex-1">
+                      <CardTitle className="text-xl mb-2">{solution.title}</CardTitle>
+                      <p className="text-sm text-muted-foreground">{solution.description}</p>
                     </div>
+                  </div>
+                  <div className="bg-card border border-border rounded-lg p-3">
+                    <p className="text-2xl font-bold text-primary">{solution.price}</p>
+                    <p className="text-xs text-muted-foreground">{solution.priceDetail}</p>
                   </div>
                 </CardHeader>
                 <CardContent>
                   <ul className="space-y-2">
-                    {service.features.map((feature, fidx) => (
+                    {solution.features.map((feature, fidx) => (
                       <li key={fidx} className="flex items-center gap-2 text-sm">
                         <div className="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />
                         <span>{feature}</span>
                       </li>
                     ))}
                   </ul>
+                  <div className="mt-6">
+                    <Link href="/contact">
+                      <Button className="w-full" variant="outline" data-testid={`button-solution-${idx}`}>
+                        En savoir plus
+                      </Button>
+                    </Link>
+                  </div>
                 </CardContent>
               </Card>
             ))}
@@ -136,142 +219,124 @@ export default function Business() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
-                Forfaits Entreprise Personnalisés
+                Offres Spéciales Combinées
               </h2>
               <p className="text-xl text-muted-foreground mb-8">
-                Nous créons des solutions sur mesure adaptées aux besoins spécifiques de votre entreprise.
+                Économisez en combinant plusieurs solutions pour votre maison
               </p>
               <div className="space-y-6">
+                <Card className="hover-elevate bg-primary/5 border-primary/20">
+                  <CardContent className="p-6">
+                    <h3 className="font-bold text-xl mb-2">Pack Sécurité Complète</h3>
+                    <p className="text-muted-foreground mb-4">
+                      Mesh WiFi + 4 Caméras de sécurité + Installation
+                    </p>
+                    <div className="flex items-baseline gap-2">
+                      <span className="text-3xl font-bold text-primary">$599</span>
+                      <span className="text-sm text-muted-foreground line-through">$750</span>
+                      <span className="text-sm font-semibold text-green-600">Économisez $151</span>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="hover-elevate bg-chart-2/5 border-chart-2/20">
+                  <CardContent className="p-6">
+                    <h3 className="font-bold text-xl mb-2">Pack Maison Intelligente</h3>
+                    <p className="text-muted-foreground mb-4">
+                      Mesh WiFi + Contrôles intelligents + Backup Internet
+                    </p>
+                    <div className="flex items-baseline gap-2">
+                      <span className="text-3xl font-bold text-chart-2">$299</span>
+                      <span className="text-sm text-muted-foreground">+ $50/mois</span>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="hover-elevate bg-chart-3/5 border-chart-3/20">
+                  <CardContent className="p-6">
+                    <h3 className="font-bold text-xl mb-2">Pack Ultra Connecté</h3>
+                    <p className="text-muted-foreground mb-4">
+                      Toutes les solutions + Support Premium
+                    </p>
+                    <div className="flex items-baseline gap-2">
+                      <span className="text-3xl font-bold text-chart-3">$899</span>
+                      <span className="text-sm text-muted-foreground line-through">$1200</span>
+                      <span className="text-sm font-semibold text-green-600">Économisez $301</span>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+            <div className="bg-background p-8 rounded-lg border border-border">
+              <h3 className="text-2xl font-bold mb-6">Comment ça marche?</h3>
+              <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0 text-white font-bold">
+                  <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0 text-white font-bold">
                     1
                   </div>
                   <div>
-                    <h3 className="font-bold text-lg mb-1">Consultation Gratuite</h3>
-                    <p className="text-muted-foreground">Analyse de vos besoins et recommandations</p>
+                    <h4 className="font-bold text-lg mb-1">Consultation Gratuite</h4>
+                    <p className="text-muted-foreground">Nous évaluons vos besoins et votre maison</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0 text-white font-bold">
+                  <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0 text-white font-bold">
                     2
                   </div>
                   <div>
-                    <h3 className="font-bold text-lg mb-1">Devis Personnalisé</h3>
+                    <h4 className="font-bold text-lg mb-1">Devis Personnalisé</h4>
                     <p className="text-muted-foreground">Proposition adaptée à votre budget</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0 text-white font-bold">
+                  <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0 text-white font-bold">
                     3
                   </div>
                   <div>
-                    <h3 className="font-bold text-lg mb-1">Installation Professionnelle</h3>
-                    <p className="text-muted-foreground">Mise en place par nos techniciens experts</p>
+                    <h4 className="font-bold text-lg mb-1">Installation Professionnelle</h4>
+                    <p className="text-muted-foreground">Installation rapide par nos experts</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0 text-white font-bold">
+                  <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0 text-white font-bold">
                     4
                   </div>
                   <div>
-                    <h3 className="font-bold text-lg mb-1">Support Continu</h3>
-                    <p className="text-muted-foreground">Assistance technique 24/7</p>
+                    <h4 className="font-bold text-lg mb-1">Formation & Support</h4>
+                    <p className="text-muted-foreground">Nous vous formons et restons disponibles 24/7</p>
                   </div>
                 </div>
               </div>
-            </div>
-            <div className="bg-background p-8 rounded-lg border border-border">
-              <h3 className="text-2xl font-bold mb-6">Demander un Devis</h3>
-              <div className="space-y-4">
-                <div>
-                  <label className="block text-sm font-medium mb-2">Nom de l'Entreprise</label>
-                  <input
-                    type="text"
-                    className="w-full p-3 rounded-lg border border-border bg-background"
-                    placeholder="Votre entreprise"
-                    data-testid="input-company-name"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium mb-2">Nom du Contact</label>
-                  <input
-                    type="text"
-                    className="w-full p-3 rounded-lg border border-border bg-background"
-                    placeholder="Votre nom"
-                    data-testid="input-contact-name"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium mb-2">Email</label>
-                  <input
-                    type="email"
-                    className="w-full p-3 rounded-lg border border-border bg-background"
-                    placeholder="email@exemple.com"
-                    data-testid="input-email"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium mb-2">Téléphone</label>
-                  <input
-                    type="tel"
-                    className="w-full p-3 rounded-lg border border-border bg-background"
-                    placeholder="+509 XXXX-XXXX"
-                    data-testid="input-phone"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium mb-2">Services d'Intérêt</label>
-                  <select
-                    className="w-full p-3 rounded-lg border border-border bg-background"
-                    data-testid="select-service-interest"
-                  >
-                    <option value="">Sélectionner...</option>
-                    <option value="ip">IP Fixes</option>
-                    <option value="cameras">Caméras de Surveillance</option>
-                    <option value="vpn">Réseaux Privés (VPN)</option>
-                    <option value="it">Gestion IT</option>
-                    <option value="multiple">Plusieurs Services</option>
-                  </select>
-                </div>
-                <div>
-                  <label className="block text-sm font-medium mb-2">Message</label>
-                  <textarea
-                    className="w-full p-3 rounded-lg border border-border bg-background resize-none"
-                    rows={4}
-                    placeholder="Décrivez vos besoins..."
-                    data-testid="textarea-message"
-                  />
-                </div>
-                <Button className="w-full" size="lg" data-testid="button-submit-quote">
-                  Envoyer la Demande
-                </Button>
+              <div className="mt-8">
+                <Link href="/contact">
+                  <Button className="w-full" size="lg" data-testid="button-request-quote">
+                    Demander un Devis Gratuit
+                  </Button>
+                </Link>
               </div>
-              <p className="text-sm text-muted-foreground mt-4 text-center">
-                Nous vous répondrons sous 24 heures
-              </p>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="py-24 bg-background">
+      <section id="contact" className="py-24 bg-background">
         <div className="max-w-5xl mx-auto px-6 text-center">
           <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
-            Prêt à Transformer Votre Entreprise?
+            Prêt à Transformer Votre Maison?
           </h2>
           <p className="text-xl text-muted-foreground mb-8">
-            Contactez-nous pour discuter de vos besoins et obtenir un devis personnalisé
+            Contactez-nous pour une consultation gratuite et découvrez comment rendre votre maison plus intelligente et sécurisée
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
-              <Button size="lg" data-testid="button-contact-us">
-                <Headphones className="w-4 h-4 mr-2" />
-                Contactez-nous
+              <Button size="lg" data-testid="button-contact-home-solutions">
+                <Home className="w-4 h-4 mr-2" />
+                Consultation Gratuite
               </Button>
             </Link>
-            <Link href="tel:+50929492929">
-              <Button size="lg" variant="outline" data-testid="button-call-business">
-                Appelez: 2949-2929
+            <Link href="tel:+50928126000">
+              <Button size="lg" variant="outline" data-testid="button-call-home-solutions">
+                Appelez: 2812-6000
               </Button>
             </Link>
           </div>
