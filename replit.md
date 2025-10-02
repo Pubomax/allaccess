@@ -2,7 +2,7 @@
 
 ## Overview
 
-Access Haiti is a telecommunications provider website offering fiber internet, 4G LTE mobile services, and TV packages in Haiti. The application is built as a modern single-page application (SPA) with a React frontend and Express backend, featuring a Verizon-inspired bold, product-focused design aesthetic. The platform showcases service offerings, pricing plans, coverage information, and handles customer contact inquiries.
+Access Haiti is a telecommunications provider website offering fiber internet, 4G LTE mobile services, and TV packages in Haiti. The application is built as a modern single-page application (SPA) with a React frontend and Express backend, featuring a Verizon-inspired bold, product-focused design aesthetic. The platform showcases service offerings, pricing plans, coverage information, handles customer contact inquiries, displays equipment catalogs, and provides prepaid recharge functionality.
 
 ## User Preferences
 
@@ -93,17 +93,19 @@ Preferred communication style: Simple, everyday language.
 - TV: Télehaiti TV channel packages
 - Business: B2B solutions (IP addresses, cameras, VPNs)
 - Deals: Promotional bundles and discounts
-- Coverage: Coverage checker tool and map visualization
-- Contact: Customer inquiry form
+- Coverage: Coverage checker tool with Haiti-specific location database
+- Contact: Customer inquiry form with backend API integration
+- Equipements: Device catalog (routers, phones, hotspots, TV decoders)
+- TopUp: Recharge/prepaid top-up page with online payment flow and store locations
 
 **Reusable Components**
-- Hero: Full-width hero sections with CTAs
+- Hero: Full-width hero sections with CTAs (supports optional images with gradient fallback)
 - PricingCard: Service plan display with features
 - ServiceCard: Product/service highlighting
 - DealCard: Promotional offer display
 - FeatureSection: Grid-based feature showcases
-- CoverageChecker: Address-based coverage lookup tool
-- Navigation: Sticky header with responsive menu
+- CoverageChecker: Haiti-specific coverage checker with fiber/mobile/no-coverage states
+- Navigation: 3-tier navigation system (utility bar, main nav, icon nav) with responsive mobile menu
 - Footer: Multi-column footer with links
 
 ### Build & Deployment
