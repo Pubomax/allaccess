@@ -3,20 +3,76 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { MapPin, CheckCircle, XCircle } from "lucide-react";
+import { Link } from "wouter";
+
+const coverageAreas = {
+  fiber: [
+    "delmas",
+    "pétion-ville",
+    "petionville",
+    "petion ville",
+    "tabarre",
+    "port-au-prince",
+    "carrefour",
+    "croix-des-bouquets",
+    "kenscoff",
+    "thomassin"
+  ],
+  mobile: [
+    "port-au-prince",
+    "cap-haïtien",
+    "cap-haitien",
+    "cap haitien",
+    "gonaïves",
+    "gonaives",
+    "jacmel",
+    "les cayes",
+    "jérémie",
+    "jeremie",
+    "saint-marc",
+    "saint marc",
+    "hinche",
+    "delmas",
+    "pétion-ville",
+    "petionville",
+    "carrefour"
+  ]
+};
 
 export default function CoverageChecker() {
   const [address, setAddress] = useState("");
-  const [result, setResult] = useState<"available" | "unavailable" | null>(null);
+  const [result, setResult] = useState<"fiber" | "mobile-only" | "none" | null>(null);
   const [isChecking, setIsChecking] = useState(false);
+
+  const checkCoverage = (address: string): "fiber" | "mobile-only" | "none" => {
+    const normalizedAddress = address.toLowerCase().trim();
+    
+    const hasFiber = coverageAreas.fiber.some(area => 
+      normalizedAddress.includes(area)
+    );
+    
+    if (hasFiber) {
+      return "fiber";
+    }
+    
+    const hasMobile = coverageAreas.mobile.some(area => 
+      normalizedAddress.includes(area)
+    );
+    
+    if (hasMobile) {
+      return "mobile-only";
+    }
+    
+    return "none";
+  };
 
   const handleCheck = () => {
     setIsChecking(true);
-    // Simulate API call
     setTimeout(() => {
-      // Random result for demo
-      setResult(Math.random() > 0.3 ? "available" : "unavailable");
+      const coverage = checkCoverage(address);
+      setResult(coverage);
       setIsChecking(false);
-    }, 1000);
+    }, 800);
   };
 
   return (
@@ -53,39 +109,66 @@ export default function CoverageChecker() {
         {result && (
           <div
             className={`p-6 rounded-lg flex items-start gap-4 ${
-              result === "available"
+              result === "fiber"
                 ? "bg-chart-3/10 border border-chart-3/20"
-                : "bg-destructive/10 border border-destructive/20"
+                : result === "mobile-only"
+                ? "bg-chart-2/10 border border-chart-2/20"
+                : "bg-muted border border-border"
             }`}
             data-testid={`result-${result}`}
           >
-            {result === "available" ? (
+            {result === "fiber" ? (
               <>
                 <CheckCircle className="w-6 h-6 text-chart-3 flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="font-bold text-lg text-foreground mb-2">
-                    Excellente nouvelle!
+                    Fibre Disponible!
                   </h3>
                   <p className="text-muted-foreground mb-4">
-                    Notre fibre est disponible à votre adresse. Vous pouvez profiter de vitesses jusqu'à 1 Gbps.
+                    Notre <strong>Internet Fibre</strong> est disponible à votre adresse. Découvrez nos plans avec vitesses ultra-rapides.
                   </p>
-                  <Button variant="default" data-testid="button-view-plans">
-                    Voir les Plans
-                  </Button>
+                  <div className="flex gap-2">
+                    <Button variant="default" asChild data-testid="button-view-plans">
+                      <Link href="/internet">Voir les Plans</Link>
+                    </Button>
+                    <Button variant="outline" asChild data-testid="button-contact">
+                      <Link href="/contact">Contactez-nous</Link>
+                    </Button>
+                  </div>
+                </div>
+              </>
+            ) : result === "mobile-only" ? (
+              <>
+                <CheckCircle className="w-6 h-6 text-chart-2 flex-shrink-0 mt-1" />
+                <div>
+                  <h3 className="font-bold text-lg text-foreground mb-2">
+                    Mobile 4G LTE Disponible
+                  </h3>
+                  <p className="text-muted-foreground mb-4">
+                    La fibre n'est pas encore disponible à votre adresse, mais notre <strong>4G LTE</strong> l'est! Couverture nationale avec données illimitées à partir de $39.99/mois.
+                  </p>
+                  <div className="flex gap-2">
+                    <Button variant="default" asChild data-testid="button-view-mobile">
+                      <Link href="/mobile">Explorer Mobile 4G LTE</Link>
+                    </Button>
+                    <Button variant="outline" asChild data-testid="button-contact-mobile">
+                      <Link href="/contact">Être Notifié (Fibre)</Link>
+                    </Button>
+                  </div>
                 </div>
               </>
             ) : (
               <>
-                <XCircle className="w-6 h-6 text-destructive flex-shrink-0 mt-1" />
+                <XCircle className="w-6 h-6 text-muted-foreground flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="font-bold text-lg text-foreground mb-2">
-                    Pas encore disponible
+                    Service Non Disponible
                   </h3>
                   <p className="text-muted-foreground mb-4">
-                    La fibre n'est pas encore disponible à votre adresse, mais notre 4G LTE l'est! Couverture nationale avec données illimitées.
+                    Nos services ne sont pas encore disponibles dans cette zone. Nous étendons constamment notre couverture. Contactez-nous pour être notifié quand nous arriverons dans votre quartier.
                   </p>
-                  <Button variant="outline" data-testid="button-view-mobile">
-                    Explorer Mobile 4G LTE
+                  <Button variant="default" asChild data-testid="button-contact-notify">
+                    <Link href="/contact">Me Notifier</Link>
                   </Button>
                 </div>
               </>
