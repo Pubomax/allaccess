@@ -14,16 +14,16 @@ export default function Mobile() {
       <Navigation />
       
       <Hero
-        badge="Couverture Nationale"
-        title="Mobile 4G LTE Illimité"
-        subtitle="Le meilleur réseau 4G LTE d'Haïti. Données illimitées sans plafond. Couverture dans tout le pays."
+        badge="Mobilité 4G LTE"
+        title="Connexion Mobile Partout en Haïti"
+        subtitle="Internet 4G LTE haute vitesse avec hotspot portable. Options intérieures et extérieures pour tous vos besoins."
         primaryCta={{
           label: "Voir les Plans",
           href: "#plans"
         }}
         secondaryCta={{
-          label: "Voir la Couverture",
-          href: "#coverage"
+          label: "Contactez-Nous",
+          href: "/contact"
         }}
         imageSrc={mobileImage}
         imageAlt="Mobile 4G LTE Access Haiti"
@@ -76,55 +76,67 @@ export default function Mobile() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Plans Mobile 4G LTE
+              Solutions 4G LTE
             </h2>
             <p className="text-xl text-muted-foreground">
-              Données illimitées avec tous les plans
+              Choisissez la solution adaptée à vos besoins de mobilité
             </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             <PricingCard
-              name="Hotspot Basic"
-              price="39.99"
+              name="Basic Plus"
+              price="Sur Devis"
               features={[
-                "Données illimitées 4G LTE",
-                "Jusqu'à 5 appareils",
-                "Vitesse standard",
-                "Hotspot portable inclus",
-                "Support standard"
+                "Connectivité 4G LTE",
+                "Hotspot portable ou fixe",
+                "Options intérieur/extérieur",
+                "Selon votre localisation",
+                "Installation professionnelle",
+                "Support technique inclus"
               ]}
-              ctaLabel="Commander"
+              ctaLabel="Obtenir un Devis"
               ctaHref="/contact"
             />
             <PricingCard
-              name="Hotspot Pro"
-              price="59.99"
+              name="Regular"
+              price="Sur Devis"
               badge="Populaire"
               highlighted
               features={[
-                "Données illimitées 4G LTE",
-                "Jusqu'à 8 appareils",
-                "Vitesse premium (75 Mbps)",
-                "Hotspot avancé inclus",
+                "Vitesses améliorées",
+                "Download/Upload optimisés",
+                "Streaming & partage fichiers",
+                "Options multiples d'appareils",
+                "Inclut plan TéléHaiti",
                 "Support prioritaire"
               ]}
-              ctaLabel="Commander"
+              ctaLabel="Obtenir un Devis"
               ctaHref="/contact"
             />
             <PricingCard
-              name="Hotspot Business"
-              price="89.99"
+              name="Mobility"
+              price="Sur Devis"
               features={[
-                "Données illimitées 4G LTE",
-                "Jusqu'à 10 appareils",
-                "Vitesse maximale",
-                "Hotspot professionnel",
+                "Mobilité totale",
+                "Meilleure couverture réseau",
+                "Connectivité en déplacement",
+                "Hotspot jusqu'à 8 appareils",
+                "Batterie longue durée",
                 "Support VIP 24/7"
               ]}
-              ctaLabel="Commander"
+              ctaLabel="Obtenir un Devis"
               ctaHref="/contact"
             />
+          </div>
+          
+          <div className="mt-12 text-center">
+            <p className="text-muted-foreground mb-2">
+              <strong>Promotions:</strong> Payez 6 mois à l'avance = 1 mois gratuit | Payez 12 mois = 2 mois gratuits
+            </p>
+            <p className="text-sm text-muted-foreground">
+              Contactez-nous pour obtenir un devis personnalisé selon votre localisation et vos besoins
+            </p>
           </div>
         </div>
       </section>
