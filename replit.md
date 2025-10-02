@@ -97,6 +97,7 @@ Preferred communication style: Simple, everyday language.
 - Contact: Customer inquiry form with backend API integration
 - Equipements: Device catalog (routers, phones, hotspots, TV decoders)
 - TopUp: Recharge/prepaid top-up page with online payment flow and store locations
+- Illimité: Unlimited fiber bundles combining internet, TV, and mobile hotspot services
 
 **Reusable Components**
 - Hero: Full-width hero sections with CTAs (supports optional images with gradient fallback)
