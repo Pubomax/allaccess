@@ -1,0 +1,85 @@
+Basé sur mes recherches, voici les directives de branding de Verizon spécialement pour leur site web :
+
+Directives de Branding Verizon - Site Web
+🎨 Palette de Couleurs
+Couleurs principales :
+
+Verizon Rouge : #CD040B (principal) / #CF0000 (variante)
+Noir : #000000
+Nouveau logo 2024 : Rouge avec éclat jaune
+La palette suit la règle 60/30/10 pour l'application web :
+
+60% couleur principale (rouge Verizon)
+30% couleur secondaire (noir/gris)
+10% couleur d'accent
+✍️ Typographie
+Police principale : Verizon NHG (Neue Haas Grotesk)
+
+Police corporate officielle pour tous les supports
+Hiérarchie typographique stricte à respecter
+Espacement (leading) et crénage (tracking) spécifiques
+Version sans-serif moderne et lisible
+📐 Système de Design - Brand 3.0
+Éléments de mise en page :
+
+Coins arrondis : 8px pour les composants larges, 4px pour les petits
+Espacement proportionnel : padding de 10-24% de la largeur du conteneur
+Grille alignée avec marges appropriées
+Échelle progressive : espacement augmente avec la taille des composants
+🎯 Composants Interactifs
+Boutons et CTA :
+
+Utilisation correcte des boutons d'action
+États de focus accessibles (lignes pointillées)
+États hover (assombrissement)
+États désactivés (atténuation)
+Carreaux (Tiles) :
+
+Nouvelle introduction dans Brand 3.0
+Proportions titre/padding équilibrées
+Coins arrondis stratégiques
+Espacement cohérent
+🖼️ Imagerie et Logo
+Logo :
+
+Espace libre suffisant autour du logo
+Pas de déformation ou flou
+Nouveau logo 2024 : V rouge avec éclat jaune
+"V" plus ouvert pour améliorer la lisibilité
+Images :
+
+Conformité avec les directives de la marque mère
+Représentation correcte des produits/appareils
+Lisibilité du texte sur les images
+♿ Accessibilité
+États de focus :
+
+Navigation au clavier (tab order)
+Indicateurs visuels clairs
+Lignes pointillées pour les états de focus
+Conformité aux standards d'accessibilité
+📱 Responsive Design
+Mobile-first :
+
+Optimisation pour mobile web
+Accordéons pour réduire le scrolling
+CTA fixes et accessibles
+Images adaptées à la viewport
+✅ Liste de Vérification Brand Compliance
+Éléments à vérifier :
+
+ Espacement approprié autour du logo
+ Police Verizon NHG utilisée
+ Hiérarchie typographique respectée
+ Palette de couleurs conforme
+ Éléments interactifs conformes
+ Images conformes aux directives
+ Mise en page alignée sur la grille
+ Accessibilité respectée
+🔄 Processus de Validation
+Soumission Brand Compliance :
+
+Révision obligatoire en 3 jours ouvrables
+Plateforme web remplace les PDF statiques
+Amélioration de 30% de la conformité
+React components avec CMS Contentful

@@ -1,0 +1,35 @@
+Logo
+Le logo de Verizon est composé du mot "verizon" en minuscule, avec un "V" rouge stylisé en forme de coche (checkmark) qui symbolise la fiabilité et la connectivité. Il doit être utilisé sans distorsion, flou ou modification. Pour une utilisation sur un site web, assurez-vous qu'il est lisible sur les images ou fonds, et suivez les règles d'alliance branding si applicable.
+brandcolorcode.comVerizon Communications Brand Color Codes » BrandColorCode.com
+Couleurs
+Verizon utilise une palette de couleurs limitée pour maintenir la cohérence. La couleur principale est le rouge vibrant (représentant l'énergie et la confiance), complétée par des tons neutres et accents. Voici les codes principaux :
+
+Vibrant Red : Pantone 032 C, HEX #f50a23, RGB 245 10 35, CMYK 0 100 74.2 0
+Natural Stone (beige neutre) : Pantone 9226 C, HEX #f3ede0, RGB 243 237 224, CMYK 3.4 8.4 17.8 0
+Neon Yellow (accent) : Pantone 903 C, HEX #f5ff1e, RGB 245 255 30, CMYK 0 0 62.5 0
+Coral (accent) : Pantone 2345 C, HEX #ff3c2d, RGB 255 60 45, CMYK 0 74.5 62.3 0
+Black : Pantone Black C, HEX #000000, RGB 0 0 0, CMYK 0 0 0 100
+White : HEX #ffffff, RGB 255 255 255, CMYK 0 0 0 0
+
+Pour les sites web, respectez les règles de la palette parent brand pour éviter les mélanges non autorisés. Les logos et textes principaux adoptent souvent Red-on-Stone ou Stone-on-Red pour le contraste.
+cyen.coVerizon Rebrand — CYEN CREATIVE
+Typographie
+Utilisez exclusivement la police Verizon NHG (une variante de Neue Helvetica Grotesk). Pour les headlines sur un site web :
+
+Verizon NHG TX Bold, avec tracking à -20 et leading automatique.
+Assurez un hiérarchie typographique claire (titres, sous-titres, corps de texte), avec un leading et tracking appropriés pour la lisibilité. Évitez d'autres polices pour maintenir l'identité de la marque.
+
+Mise en Page (Layout)
+Pour les sites web, alignez les éléments sur une grille avec des marges appropriées. Choisissez une mise en page adaptée au type d'asset (ex. : responsive pour mobile). Assurez une légibilité du texte et du logo sur les images.
+Éléments Digitaux (spécifiques aux sites web)
+
+Call-to-Actions (CTAs) : Utilisez des boutons, liens et liens avec carets de manière cohérente.
+Formulaires : Champs de saisie, dropdowns et checkboxes doivent suivre les styles standards.
+Icônes et Graphiques : Vérifiez l'index d'icônes avant utilisation ; illustrations et infographiques doivent être appropriés.
+Motion/Animations : Les éléments doivent entrer/sortir de l'espace correctement, avec des transitions fluides.
+
+Imagerie et Photographie
+Les images doivent respecter les guidelines parent brand, représenter fidèlement les produits/devices, et assurer la lisibilité du texte/logo superposé. Pour un site web, privilégiez des visuels de haute qualité sans distorsion.
+Autres Politiques pour les Sites Web
+Verizon a des guidelines spécifiques pour le contenu sur ses plateformes, incluant les publicités tierces. Évitez les contenus inappropriés et suivez les politiques de modération.
+Pour des assets comme les logos, visitez la page des ressources médias de Verizon pour des téléchargements officiels. Si vous êtes un partenaire, soumettez vos designs pour revue via leur formulaire de compliance

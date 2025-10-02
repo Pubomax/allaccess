@@ -1,0 +1,235 @@
+Ce que devrait contenir un Branding Guideline pour le site web de Verizon (ou une marque similaire)
+
+Voici une structure recommandée et des conseils adaptés pour un guide de branding web (desktop + mobile). Je te propose aussi des exemples tirés de ce qu’on sait de Verizon.
+
+1. Introduction / Positionnement de marque
+
+Mission, vision, messages clés
+
+Valeurs de la marque (ex : confiance, innovation, connectivité)
+
+Promesse de marque
+
+Ton et voix (ex : confiant mais accessible, inspirant, “empowering”)
+
+2. Logo & identités visuelles
+
+Version du logo principal (SVG, PNG, vecteur)
+
+Variantes du logo (horizontal, vertical, monochrome, version “light”/“dark”)
+
+Zone de marge / espace libre autour du logo
+
+Usage interdit (déformation, rotation, changement de couleur non autorisée, ombre non autorisée, etc.)
+
+Co-branding : comment (et quand) le logo Verizon peut être utilisé aux côtés d’autres logos (partenaires)
+
+3. Palette de couleurs
+
+Couleur primaire : ex. rouge Verizon (#CD040B)
+
+Couleurs secondaires / complémentaires (noir, gris, blanc, teintes d’accent)
+
+Couleurs d’arrière-plan, boutons, liens, états (hover, actif, désactivé)
+
+Règles de contraste (assurer lisibilité, accessibilité)
+
+4. Typographie / police
+
+Police(s) officielles (par exemple “NHG” mentionné dans la checklist) 
+Verizon
+
+Hiérarchie typographique : titres (H1, H2, H3…), sous-titres, corps de texte, légendes
+
+Interlignage (leading), espacement (tracking), marges
+
+Styles autorisés (italique, gras, majuscule, petites capitales…)
+
+Alternatives Web / Police de secours
+
+5. Grille / mise en page / structure
+
+Grille de colonnes (ex : 12 colonnes, marges, gouttières)
+
+Marges internes (padding) et externes (margin)
+
+Alignements recommandés
+
+Zones “safe area” pour responsive
+
+Breakpoints (ex : mobile, tablette, desktop) avec ajustements de mise en page
+
+6. Navigation & éléments UI
+
+Styles de navigation (barre de menu, hamburger, menu fixe, menu déroulant)
+
+États des boutons / liens (normal, hover, actif, désactivé)
+
+Styles de formulaires : champs de saisie, labels, dropdowns, cases à cocher, boutons d’envoi
+
+Iconographie : style des icônes (ligne, remplie, monochrome), usage cohérent
+
+Illustrations / images : style visuel (photographie, ton, filtres, recadrage, overlay)
+
+Éléments visuels répétitifs (bandes, motifs, separation lines)
+
+7. Médias & imagerie
+
+Style photographique (choix d’images, ambiance, sujet, composition)
+
+Traitement d’image (filtres, overlay, teinte dominante, opacité)
+
+Illustrations / graphismes (vocabulaire visuel, cohérence avec la marque)
+
+Icônes et pictogrammes : cohérence, usage, taille minimale
+
+8. Motion / animations / transitions
+
+Principes de mouvement (fluidité, durée, easing, direction)
+
+Transitions entre pages, hover effects, animation de chargement
+
+Règles pour l’animation (ne pas distraire, ne pas durer trop longtemps)
+
+9. Contenu & rédaction (Tone & Copywriting)
+
+Ton (ex : “accessible”, “inspirant”, “fiable”)
+
+Style de rédaction (voix active vs passive, vocabulaire, niveau de langage)
+
+Grammaire, ponctuation, majuscules
+
+Usage du nom Verizon / Verizon Wireless dans le texte
+
+Copier & CTA (appels à l’action) : verbes, longueur, structure
+
+10. Accessibilité & normes web
+
+Contraste minimum requis (WCAG AA / AAA)
+
+Taille de police minimale
+
+Navigation clavier / lecteurs d’écran
+
+Attributs alt pour images
+
+Responsivité, adaptabilité
+
+11. Exemples de pages & usage
+
+Page d’accueil
+
+Page de produit
+
+Landing pages promotionnelles
+
+Page de contact / formulaire
+
+Pages internes / contenu éditorial
+
+12. Gouvernance & processus de validation
+
+Qui approuve les versions (services IT, marque, juridique)
+
+Processus de contrôle de conformité (checklist) — Verizon a un “Brand Compliance Checklist” public. 
+Verizon
+
+Politique de mise à jour (quand, comment)
+
+Documentation interne, fichiers maîtres (Sketch, Figma, etc.)
+
+Proposition simple pour Verizon (modèle simplifié)
+
+Pour te donner une version “exemple”, voici ce que pourrait être un mini-guide pour un site Verizon basé sur les éléments publics :
+
+Exemple simplifié : Guide de brand web Verizon
+Identité visuelle & logo
+
+Le logo rouge “Verizon” est la version principale.
+
+Variante monochrome (noire ou blanche) peut être utilisée sur fonds contrastés.
+
+Toujours garder une marge libre autour du logo équivalente à x hauteur de la lettre V (ex : 20 % de la hauteur du logo).
+
+Ne jamais déformer, appliquer des ombres non autorisées, changer les couleurs hors palette.
+
+Palette de couleurs
+
+Rouge principal : #CD040B
+
+Noir / gris foncé pour texte : #000000
+
+Fond / neutres : blanc, gris clair pour arrière-plans secondaires
+
+Couleurs d’accent supplémentaires (warnings, succès) à définir dans la palette secondaire, mais toujours vérifier contraste avec le rouge, noir ou blanc.
+
+Typographie
+
+Police officielle (NHG) pour titres / branding (ou police propriétaire selon licence)
+
+Police web de secours : sans-serif neutre (ex : Helvetica, Arial, Roboto)
+
+Hiérarchie :
+ • H1 : 48px, bold
+ • H2 : 36px, semi-bold
+ • H3 : 24px, regular
+ • Corps de texte : 16px, regular
+
+Interlignage : 1.5 × taille de police
+
+Espacements : marges verticales (ex : 1.5em) entre paragraphes
+
+Éléments UI & boutons
+
+Bouton principal (CTA) : fond rouge (#CD040B), texte blanc, bord arrondi 4px
+
+Hover : fond légèrement plus foncé ou légère surbrillance
+
+Liens textuels : couleur rouge ou noir avec underscore optionnel
+
+Champs de formulaire : bord gris clair, focus color accentué (ex : bord rouge ou lueur)
+
+Icônes : style ligne monochrome, taille cohérente (ex : 24 × 24 px)
+
+Images & Illustrations
+
+Utiliser des images haute résolution avec des sujets humains, connectés, technologiques
+
+Filtres légers (overlay noir semi-transparent) pour garantir lisibilité du texte par-dessus
+
+Illustrations vectorielles simples, cohérentes avec le style du logo
+
+Pictogrammes minimalistes
+
+Animations / transitions
+
+Transition douce (0,2 à 0,3 s) sur hover des boutons / liens
+
+Animation de chargement simple (spinner ou barre)
+
+Effets d’entrées (fade-in, slide) avec timing modéré
+
+Ne pas surcharger : priorité à la performance
+
+Contenu / copywriting
+
+Voix active, ton inspirant, accessible
+
+Exemple de CTA : “Découvrir”, “Souscrire maintenant”, “En savoir plus”
+
+Toujours mentionner “Verizon” dans la première occurrence d’un produit ou service
+
+Respecter la “Brand Compliance Checklist” pour vérifier logo, typographie, mise en page 
+Verizon
+
+Mon avis, ce que je recommanderais / ce à surveiller
+
+Vu l’importance de Verizon comme “master brand”, toute identité dérivée (produits, partenariats) doit rester subordonnée visuellement — ne pas créer d’identités qui concurrencent le logo principal.
+
+Le recours à une checklist (comme celle qu’ils publient) est essentiel pour garder cohérence à l’échelle du site web.
+
+La nouvelle identité visuelle (logo “V” lumineux) indique un désir de modernité : le site doit le refléter via des transitions modernes, des effets subtils.
+
+Faire attention à la performance : éviter des animations lourdes qui ralentissent le site.
+
+Pour un site global / multilingue, prévoir les variantes culturelles et s’assurer que les tons et images soient acceptables dans chaque pays.
