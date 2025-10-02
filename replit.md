@@ -88,8 +88,8 @@ Preferred communication style: Simple, everyday language.
 
 **Page Components**
 - Home: Service overview with hero, pricing cards, feature sections
-- Internet: Fiber internet plans and features
-- Mobile: 4G LTE mobile service offerings
+- Internet: Complete fiber/AirFiber plans with real Access Haiti pricing. Features 3 Fiber Optic plans (Pro $70/150Mbps, Advance $120/250Mbps, Biz $200/400Mbps), 3 AirFiber plans (Basic $60/30Mbps, Access $75.90/50Mbps, Streaming Plus $163.90/125Mbps), 3 LTE mobility plans, fiber equipment section, 4G LTE equipment, prepaid Alèz section with detailed Daily/Volume plan cards. All plans include TeleHaiti, promotional offers (free installation, payment bonuses, credit card savings), 2-year price guarantee, and VIP support.
+- Mobile: 4G LTE mobile service offerings (English language to match official Access Haiti materials)
 - TV: Télehaiti TV channel packages
 - Business: B2B solutions (IP addresses, cameras, VPNs)
 - Deals: Promotional bundles and discounts
@@ -101,13 +101,13 @@ Preferred communication style: Simple, everyday language.
 
 **Reusable Components**
 - Hero: Full-width hero sections with CTAs (supports optional images with gradient fallback)
-- PricingCard: Service plan display with features
+- PricingCard: Service plan display with features and optional subtitle for speed display
 - ServiceCard: Product/service highlighting
 - DealCard: Promotional offer display
 - FeatureSection: Grid-based feature showcases
 - CoverageChecker: Haiti-specific coverage checker with fiber/mobile/no-coverage states
 - Navigation: 3-tier navigation system (utility bar, main nav, icon nav) with responsive mobile menu
-- Footer: Multi-column footer with links
+- Footer: Multi-column footer with real Access Haiti contact information (+509 2812-6000, info@accesshaiti.net, 60 Rue Geffrard, Pétion-Ville)
 
 ### Build & Deployment
 

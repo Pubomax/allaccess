@@ -7,6 +7,7 @@ import { Link } from "wouter";
 interface PricingCardProps {
   name: string;
   price: string;
+  subtitle?: string;
   period?: string;
   features: string[];
   ctaLabel: string;
@@ -18,6 +19,7 @@ interface PricingCardProps {
 export default function PricingCard({
   name,
   price,
+  subtitle,
   period = "/mois",
   features,
   ctaLabel,
@@ -43,6 +45,11 @@ export default function PricingCard({
         <h3 className="text-2xl font-bold text-foreground mb-2" data-testid="text-plan-name">
           {name}
         </h3>
+        {subtitle && (
+          <p className="text-lg text-muted-foreground mb-2" data-testid="text-plan-subtitle">
+            {subtitle}
+          </p>
+        )}
         <div className="flex items-baseline justify-center gap-1">
           <span className="text-5xl font-black text-primary" data-testid="text-plan-price">
             ${price}
