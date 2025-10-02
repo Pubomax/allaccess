@@ -93,6 +93,7 @@ Preferred communication style: Simple, everyday language.
 - Mobile: 4G LTE mobile service offerings (English language to match official Access Haiti materials)
 - TV: Complete TeleHaiti television service page featuring Prepaid Plans (Relax HTG 1000/52ch, Relax Pro HTG 2700/99ch, Relax Max HTG 4000/124ch), TeleHaiti Wireless plans (Alpha HTG 300/24ch to Best HTG 2800/126ch), WiFoot sports package (500 HTG, 14 sports channels), Full plan (HTG 3500/138ch with Premium, Disney, Discovery), Internet+TV bundles (Go $9.99/94ch, Flex $19.99/126ch, Premier $29.99/138ch), Full+ package ($39.99/174ch IPTV), International Plans, and specialized packages (Sports, Kids, Movie, Premium Movies). Includes 4 streaming technologies (wireless TV, IPTV, Hybrid Box) with 60+ years Telehaiti experience, Timeshift/Recording features.
 - Solutions (/solutions): Home solutions page featuring Mesh WiFi System ($150), security cameras (from $99), smart home automation, backup internet ($50/month), parental controls, and guest network. Includes 3 special bundled packages (Sécurité Complète $599, Maison Intelligente $299+$50/mo, Ultra Connecté $899) with step-by-step process and contact CTAs
+- Bundle (/bundle): Service bundling page featuring Fiber TV bundles (Home Pro Go $70/150Mbps+94ch, Home Advance Flex $120/250Mbps+126ch, Home Biz Premier $200/400Mbps+138ch) and LTE TV bundles (BasicGo $63.99/12Mbps+94ch, RegularFlex $99.99/15Mbps+126ch, PremiumPremier $149.99/20Mbps+138ch). Includes benefits section (hassle-free management, enhanced features, flexibility), detailed plan features/usage/savings, "Toutes Nos Promotions" section with 6 promotional deals, and final CTA section. Content matches official Access Haiti bundle offerings.
 - Deals: Promotional bundles and discounts
 - Coverage: Coverage checker tool with Haiti-specific location database
 - Contact: Customer inquiry form with backend API integration
@@ -103,6 +104,7 @@ Preferred communication style: Simple, everyday language.
 **Reusable Components**
 - Hero: Full-width hero sections with CTAs (supports optional images with gradient fallback)
 - PricingCard: Service plan display with features, optional subtitle for speed display, and currency support ($ or HTG)
+- BundleCard: Detailed bundle display with speed/channel badges, plan features, best usage scenarios, and bundle savings highlights
 - ServiceCard: Product/service highlighting
 - DealCard: Promotional offer display
 - FeatureSection: Grid-based feature showcases
