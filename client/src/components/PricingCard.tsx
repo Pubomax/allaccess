@@ -79,7 +79,11 @@ export default function PricingCard({
           asChild
           data-testid="button-select-plan"
         >
-          <Link href={ctaHref}>{ctaLabel}</Link>
+          {ctaHref.startsWith('http') ? (
+            <a href={ctaHref} target="_blank" rel="noopener noreferrer">{ctaLabel}</a>
+          ) : (
+            <Link href={ctaHref}>{ctaLabel}</Link>
+          )}
         </Button>
       </CardFooter>
     </Card>

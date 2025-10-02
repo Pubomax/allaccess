@@ -56,7 +56,11 @@ export default function DealCard({
             </p>
             <div>
               <Button variant="default" asChild data-testid="button-claim-deal">
-                <Link href={ctaHref}>{ctaLabel}</Link>
+                {ctaHref.startsWith('http') ? (
+                  <a href={ctaHref} target="_blank" rel="noopener noreferrer">{ctaLabel}</a>
+                ) : (
+                  <Link href={ctaHref}>{ctaLabel}</Link>
+                )}
               </Button>
             </div>
           </div>

@@ -57,11 +57,19 @@ export default function Hero({
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button variant="default" size="lg" className="text-lg" asChild data-testid="button-hero-primary">
-              <Link href={primaryCta.href}>{primaryCta.label}</Link>
+              {primaryCta.href.startsWith('http') ? (
+                <a href={primaryCta.href} target="_blank" rel="noopener noreferrer">{primaryCta.label}</a>
+              ) : (
+                <Link href={primaryCta.href}>{primaryCta.label}</Link>
+              )}
             </Button>
             {secondaryCta && (
               <Button variant="outline" size="lg" className="text-lg backdrop-blur-sm bg-background/50" asChild data-testid="button-hero-secondary">
-                <Link href={secondaryCta.href}>{secondaryCta.label}</Link>
+                {secondaryCta.href.startsWith('http') ? (
+                  <a href={secondaryCta.href} target="_blank" rel="noopener noreferrer">{secondaryCta.label}</a>
+                ) : (
+                  <Link href={secondaryCta.href}>{secondaryCta.label}</Link>
+                )}
               </Button>
             )}
           </div>
