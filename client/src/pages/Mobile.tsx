@@ -2,8 +2,10 @@ import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import PricingCard from "@/components/PricingCard";
 import Footer from "@/components/Footer";
-import { Card, CardContent } from "@/components/ui/card";
-import { Signal, Battery, Users, MapPin } from "lucide-react";
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Signal, Battery, Users, MapPin, Volume2, Calendar, CreditCard, Tv } from "lucide-react";
+import { Link } from "wouter";
 import mobileImage from '@assets/generated_images/Smartphone_with_Haiti_landscape_d85a1e88.png';
 import coverageMap from '@assets/generated_images/Haiti_coverage_map_visualization_0ac8ad4d.png';
 import hotspotImage from '@assets/generated_images/Mobile_hotspot_device_0cf9dd43.png';
@@ -14,16 +16,15 @@ export default function Mobile() {
       <Navigation />
       
       <Hero
-        badge="Mobilité 4G LTE"
-        title="Connexion Mobile Partout en Haïti"
-        subtitle="Internet 4G LTE haute vitesse avec hotspot portable. Options intérieures et extérieures pour tous vos besoins."
+        title="More Mobility, more freedom."
+        subtitle="Explore, Stream, and stay Connected — anytime, anywhere with AccessHaiti 4GLTE and Telehaiti Everywhere™."
         primaryCta={{
-          label: "Voir les Plans",
-          href: "#plans"
+          label: "Sign Up Now",
+          href: "/contact"
         }}
         secondaryCta={{
-          label: "Contactez-Nous",
-          href: "/contact"
+          label: "Watch TV on the Move",
+          href: "/tv"
         }}
         imageSrc={mobileImage}
         imageAlt="Mobile 4G LTE Access Haiti"
@@ -38,7 +39,7 @@ export default function Mobile() {
                   <Signal className="w-6 h-6 text-chart-2" />
                 </div>
                 <h3 className="font-bold text-lg mb-2">4G LTE</h3>
-                <p className="text-sm text-muted-foreground">Upload jusqu'à 75 Mbps</p>
+                <p className="text-sm text-muted-foreground">Upload up to 75 Mbps</p>
               </CardContent>
             </Card>
             <Card className="hover-elevate">
@@ -46,8 +47,8 @@ export default function Mobile() {
                 <div className="w-12 h-12 rounded-lg bg-chart-3/10 flex items-center justify-center mx-auto mb-4">
                   <Users className="w-6 h-6 text-chart-3" />
                 </div>
-                <h3 className="font-bold text-lg mb-2">8 Appareils</h3>
-                <p className="text-sm text-muted-foreground">Connectez simultanément</p>
+                <h3 className="font-bold text-lg mb-2">8 Devices</h3>
+                <p className="text-sm text-muted-foreground">Connect simultaneously</p>
               </CardContent>
             </Card>
             <Card className="hover-elevate">
@@ -55,8 +56,8 @@ export default function Mobile() {
                 <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mx-auto mb-4">
                   <Battery className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="font-bold text-lg mb-2">Batterie Secours</h3>
-                <p className="text-sm text-muted-foreground">Intégrée au hotspot</p>
+                <h3 className="font-bold text-lg mb-2">Backup Battery</h3>
+                <p className="text-sm text-muted-foreground">Built into hotspot</p>
               </CardContent>
             </Card>
             <Card className="hover-elevate">
@@ -64,8 +65,8 @@ export default function Mobile() {
                 <div className="w-12 h-12 rounded-lg bg-chart-2/10 flex items-center justify-center mx-auto mb-4">
                   <MapPin className="w-6 h-6 text-chart-2" />
                 </div>
-                <h3 className="font-bold text-lg mb-2">Nationale</h3>
-                <p className="text-sm text-muted-foreground">Couverture partout en Haïti</p>
+                <h3 className="font-bold text-lg mb-2">Nationwide</h3>
+                <p className="text-sm text-muted-foreground">Coverage all across Haiti</p>
               </CardContent>
             </Card>
           </div>
@@ -76,79 +77,154 @@ export default function Mobile() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Solutions 4G LTE
+              Mobile - Fast - Efficient
             </h2>
             <p className="text-xl text-muted-foreground">
-              Choisissez la solution adaptée à vos besoins de mobilité
+              Best crafted mobile plans for all your needs.
             </p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             <PricingCard
               name="Basic Plus"
-              price="Sur Devis"
+              price="39.99"
               features={[
-                "Connectivité 4G LTE",
-                "Hotspot portable ou fixe",
-                "Options intérieur/extérieur",
-                "Selon votre localisation",
-                "Installation professionnelle",
-                "Support technique inclus"
+                "Up to 10 Mbps download",
+                "Up to 2 Mbps upload",
+                "Comes with a Telehaiti plan included",
+                "Available in with Hotspot, indoor, and outdoor devices depending on your location",
+                "Pay 6 months in advance and get 1 month free",
+                "Pay 12 months and get 2 month free"
               ]}
-              ctaLabel="Obtenir un Devis"
+              ctaLabel="Sign Up Now"
               ctaHref="/contact"
             />
             <PricingCard
               name="Regular"
-              price="Sur Devis"
+              price="59.99"
               badge="Populaire"
               highlighted
               features={[
-                "Vitesses améliorées",
-                "Download/Upload optimisés",
-                "Streaming & partage fichiers",
-                "Options multiples d'appareils",
-                "Inclut plan TéléHaiti",
-                "Support prioritaire"
+                "Up to 15 Mbps download",
+                "Up to 3 Mbps upload",
+                "Comes with a Telehaiti plan included",
+                "Available in with Hotspot, indoor, and outdoor devices depending on your location",
+                "Pay 6 months in advance and get 1 month free",
+                "Pay 12 months and get 2 month free"
               ]}
-              ctaLabel="Obtenir un Devis"
+              ctaLabel="Sign Up Now"
               ctaHref="/contact"
             />
             <PricingCard
-              name="Mobility"
-              price="Sur Devis"
+              name="Premium"
+              price="89.99"
               features={[
-                "Mobilité totale",
-                "Meilleure couverture réseau",
-                "Connectivité en déplacement",
-                "Hotspot jusqu'à 8 appareils",
-                "Batterie longue durée",
-                "Support VIP 24/7"
+                "Up to 20 Mbps download",
+                "Up to 4 Mbps upload",
+                "Comes with a Telehaiti plan included",
+                "Available in with Hotspot, indoor, and outdoor devices depending on your location",
+                "Pay 6 months in advance and get 1 month free",
+                "Pay 12 months and get 2 month free"
               ]}
-              ctaLabel="Obtenir un Devis"
+              ctaLabel="Sign Up Now"
               ctaHref="/contact"
             />
-          </div>
-          
-          <div className="mt-12 text-center">
-            <p className="text-muted-foreground mb-2">
-              <strong>Promotions:</strong> Payez 6 mois à l'avance = 1 mois gratuit | Payez 12 mois = 2 mois gratuits
-            </p>
-            <p className="text-sm text-muted-foreground">
-              Contactez-nous pour obtenir un devis personnalisé selon votre localisation et vos besoins
-            </p>
           </div>
         </div>
       </section>
 
-      <section id="coverage" className="py-24 bg-card">
+      {/* Additional Options Section */}
+      <section className="py-24 bg-card">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
+              Our plans
+            </h2>
+            <p className="text-xl text-muted-foreground">
+              Best crafted mobile plans for all your needs.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <Card className="hover-elevate" data-testid="card-option-alez-volume">
+              <CardHeader>
+                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                  <Volume2 className="w-6 h-6 text-primary" />
+                </div>
+                <CardTitle className="text-xl">Alèz volume</CardTitle>
+                <CardDescription className="mt-2">
+                  Dictate your own internet usage on your terms.
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <Button variant="outline" className="w-full" asChild data-testid="button-alez-volume">
+                  <Link href="/contact">Learn more &gt;</Link>
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate" data-testid="card-option-alez-daily">
+              <CardHeader>
+                <div className="w-12 h-12 bg-chart-2/10 rounded-lg flex items-center justify-center mb-4">
+                  <Calendar className="w-6 h-6 text-chart-2" />
+                </div>
+                <CardTitle className="text-xl">Alèz daily</CardTitle>
+                <CardDescription className="mt-2">
+                  Get unlimited internet with no contract and no monthly bills.
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <Button variant="outline" className="w-full" asChild data-testid="button-alez-daily">
+                  <Link href="/contact">Learn more &gt;</Link>
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate" data-testid="card-option-lte-postpaid">
+              <CardHeader>
+                <div className="w-12 h-12 bg-chart-3/10 rounded-lg flex items-center justify-center mb-4">
+                  <CreditCard className="w-6 h-6 text-chart-3" />
+                </div>
+                <CardTitle className="text-xl">LTE Postpaid</CardTitle>
+                <CardDescription className="mt-2">
+                  Take advantage of our postpaid plan. Browse first and pay after.
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <Button variant="outline" className="w-full" asChild data-testid="button-lte-postpaid">
+                  <Link href="/contact">Learn more &gt;</Link>
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate" data-testid="card-option-tv-everywhere">
+              <CardHeader>
+                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                  <Tv className="w-6 h-6 text-primary" />
+                </div>
+                <CardTitle className="text-xl">TV Everywhere™</CardTitle>
+                <CardDescription className="mt-2">
+                  The best shows, movies, and sports is available now on your favorite devices.
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <Button variant="outline" className="w-full" asChild data-testid="button-tv-everywhere">
+                  <Link href="/contact">Learn more &gt;</Link>
+                </Button>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      <section id="coverage" className="py-24 bg-background">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Couverture Nationale 4G LTE
+              Nationwide 4G LTE Coverage
             </h2>
             <p className="text-xl text-muted-foreground">
-              Réseau disponible dans tout Haïti
+              Network available throughout Haiti
             </p>
           </div>
           
@@ -163,7 +239,7 @@ export default function Mobile() {
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-xl font-bold mb-4">Équipement Inclus</h3>
+                <h3 className="text-xl font-bold mb-4">Included Equipment</h3>
                 <div className="flex gap-6">
                   <img
                     src={hotspotImage}
@@ -172,11 +248,11 @@ export default function Mobile() {
                   />
                   <div className="flex-1">
                     <ul className="space-y-2 text-muted-foreground">
-                      <li>• Hotspot 4G LTE portable</li>
-                      <li>• Batterie longue durée</li>
-                      <li>• Chargeur inclus</li>
-                      <li>• Manuel d'utilisation</li>
-                      <li>• Support technique</li>
+                      <li>• Portable 4G LTE hotspot</li>
+                      <li>• Long-lasting battery</li>
+                      <li>• Charger included</li>
+                      <li>• User manual</li>
+                      <li>• Technical support</li>
                     </ul>
                   </div>
                 </div>
@@ -185,11 +261,11 @@ export default function Mobile() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-xl font-bold mb-4">Options CPE</h3>
+                <h3 className="text-xl font-bold mb-4">CPE Options</h3>
                 <div className="space-y-3 text-muted-foreground">
-                  <p><strong>CPE Intérieur:</strong> Pour utilisation à domicile avec antenne optimisée</p>
-                  <p><strong>CPE Extérieur:</strong> Installation extérieure pour signal maximum</p>
-                  <p><strong>Air Fiber:</strong> Solution de secours avec 3 mois d'essai gratuit</p>
+                  <p><strong>Indoor CPE:</strong> For home use with optimized antenna</p>
+                  <p><strong>Outdoor CPE:</strong> Outdoor installation for maximum signal</p>
+                  <p><strong>Air Fiber:</strong> Backup solution with 3-month free trial</p>
                 </div>
               </CardContent>
             </Card>
