@@ -9,6 +9,7 @@ interface PricingCardProps {
   price: string;
   subtitle?: string;
   period?: string;
+  currency?: string;
   features: string[];
   ctaLabel: string;
   ctaHref: string;
@@ -21,6 +22,7 @@ export default function PricingCard({
   price,
   subtitle,
   period = "/mois",
+  currency = "$",
   features,
   ctaLabel,
   ctaHref,
@@ -52,7 +54,7 @@ export default function PricingCard({
         )}
         <div className="flex items-baseline justify-center gap-1">
           <span className="text-5xl font-black text-primary" data-testid="text-plan-price">
-            ${price}
+            {currency}{price}
           </span>
           <span className="text-muted-foreground font-medium">{period}</span>
         </div>
