@@ -12,8 +12,8 @@ interface HeroProps {
     label: string;
     href: string;
   };
-  imageSrc: string;
-  imageAlt: string;
+  imageSrc?: string;
+  imageAlt?: string;
   badge?: string;
 }
 
@@ -28,14 +28,19 @@ export default function Hero({
 }: HeroProps) {
   return (
     <section className="relative min-h-[80vh] flex items-center overflow-hidden">
-      <div className="absolute inset-0">
-        <img
-          src={imageSrc}
-          alt={imageAlt}
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/40" />
-      </div>
+      {imageSrc && (
+        <div className="absolute inset-0">
+          <img
+            src={imageSrc}
+            alt={imageAlt || ""}
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/40" />
+        </div>
+      )}
+      {!imageSrc && (
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background to-chart-2/10" />
+      )}
 
       <div className="relative max-w-7xl mx-auto px-6 py-24 w-full">
         <div className="max-w-2xl">

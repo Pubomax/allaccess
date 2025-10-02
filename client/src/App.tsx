@@ -12,6 +12,8 @@ import Contact from "@/pages/Contact";
 import TV from "@/pages/TV";
 import Business from "@/pages/Business";
 import Deals from "@/pages/Deals";
+import Equipements from "@/pages/Equipements";
+import TopUp from "@/pages/TopUp";
 
 function Router() {
   return (
@@ -25,6 +27,9 @@ function Router() {
       <Route path="/promotions" component={Deals} />
       <Route path="/couverture" component={Coverage} />
       <Route path="/contact" component={Contact} />
+      <Route path="/equipements" component={Equipements} />
+      <Route path="/topup" component={TopUp} />
+      <Route path="/recharge" component={TopUp} />
       <Route component={NotFound} />
     </Switch>
   );
