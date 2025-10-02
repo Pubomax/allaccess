@@ -17,6 +17,8 @@ import Equipements from "@/pages/Equipements";
 import TopUp from "@/pages/TopUp";
 import Illimite from "@/pages/Illimite";
 import Bundle from "@/pages/Bundle";
+import FAQ from "@/pages/FAQ";
+import Blog from "@/pages/Blog";
 
 function Router() {
   return (
@@ -32,6 +34,8 @@ function Router() {
       <Route path="/bundle" component={Bundle} />
       <Route path="/couverture" component={Coverage} />
       <Route path="/contact" component={Contact} />
+      <Route path="/faq" component={FAQ} />
+      <Route path="/blog" component={Blog} />
       <Route path="/equipements" component={Equipements} />
       <Route path="/topup" component={TopUp} />
       <Route path="/recharge" component={TopUp} />

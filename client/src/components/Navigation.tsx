@@ -1,7 +1,13 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Globe, MapPin, Zap, Smartphone, Wifi, Package, Tv2 } from "lucide-react";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+import { Menu, X, Globe, MapPin, Zap, Smartphone, Wifi, Package, Tv2, ChevronDown } from "lucide-react";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -27,9 +33,13 @@ export default function Navigation() {
 
   const mainNavActions = [
     { label: "TV en direct", path: "/tv", variant: "default" as const },
-    { label: "Support", path: "/contact" },
-    { label: "Contact", path: "/contact" },
     { label: "Top up", path: "/topup" },
+  ];
+
+  const supportMenuItems = [
+    { label: "Contact", path: "/contact" },
+    { label: "FAQ", path: "/faq" },
+    { label: "Blog", path: "/blog" },
   ];
 
   const iconNavItems = [
@@ -121,6 +131,25 @@ export default function Navigation() {
                   </Link>
                 )
               ))}
+              
+              {/* Support Dropdown Menu */}
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <Button variant="ghost" size="sm" className="gap-1" data-testid="button-support-menu">
+                    <span className="text-sm font-medium">Support</span>
+                    <ChevronDown className="w-3 h-3" />
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="end" className="w-40">
+                  {supportMenuItems.map((item) => (
+                    <DropdownMenuItem key={item.path} asChild>
+                      <Link href={item.path} data-testid={`link-support-${item.label.toLowerCase()}`}>
+                        <span className="w-full cursor-pointer">{item.label}</span>
+                      </Link>
+                    </DropdownMenuItem>
+                  ))}
+                </DropdownMenuContent>
+              </DropdownMenu>
             </div>
 
             {/* Mobile Menu Toggle */}
@@ -249,13 +278,27 @@ export default function Navigation() {
               </div>
             </div>
 
+            {/* Support Links Mobile */}
+            <div className="mb-4 pb-4 border-b border-border">
+              <p className="text-xs font-semibold text-muted-foreground mb-2">SUPPORT</p>
+              <div className="space-y-2">
+                {supportMenuItems.map((item) => (
+                  <Link key={item.path} href={item.path}>
+                    <span
+                      className="block py-1 text-sm font-medium text-foreground"
+                      onClick={() => setIsMenuOpen(false)}
+                    >
+                      {item.label}
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+
             {/* Actions Mobile */}
             <div className="space-y-2">
               <Button variant="default" className="w-full" asChild>
                 <Link href="/topup" onClick={() => setIsMenuOpen(false)}>Top up</Link>
-              </Button>
-              <Button variant="outline" className="w-full" asChild>
-                <Link href="/contact" onClick={() => setIsMenuOpen(false)}>Contact</Link>
               </Button>
             </div>
           </div>
