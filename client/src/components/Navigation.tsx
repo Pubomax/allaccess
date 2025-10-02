@@ -37,7 +37,7 @@ export default function Navigation() {
     { label: "Mobilité", path: "/mobile", icon: Smartphone },
     { label: "Internet Fixe", path: "/internet-fixe", icon: Wifi },
     { label: "Bundle", path: "/forfaits", icon: Package },
-    { label: "Tele Haiti", path: "/tv", icon: Tv2 },
+    { label: "Tele Haiti", path: "https://telehaiti.ht", icon: Tv2, external: true },
   ];
 
   return (
@@ -142,16 +142,31 @@ export default function Navigation() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex items-center justify-center gap-8 h-14">
             {iconNavItems.map((item, idx) => (
-              <Link key={`icon-nav-${idx}`} href={item.path} data-testid={`link-icon-${item.label.toLowerCase().replace(/\s+/g, '-')}`}>
-                <div
-                  className={`flex flex-col items-center gap-1 hover-elevate px-3 py-1 rounded-md transition-colors ${
-                    location === item.path ? "text-primary" : "text-muted-foreground"
-                  }`}
+              item.external ? (
+                <a 
+                  key={`icon-nav-${idx}`} 
+                  href={item.path} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  data-testid={`link-icon-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
                 >
-                  <item.icon className="w-5 h-5" />
-                  <span className="text-xs font-medium">{item.label}</span>
-                </div>
-              </Link>
+                  <div className="flex flex-col items-center gap-1 hover-elevate px-3 py-1 rounded-md transition-colors text-muted-foreground">
+                    <item.icon className="w-5 h-5" />
+                    <span className="text-xs font-medium">{item.label}</span>
+                  </div>
+                </a>
+              ) : (
+                <Link key={`icon-nav-${idx}`} href={item.path} data-testid={`link-icon-${item.label.toLowerCase().replace(/\s+/g, '-')}`}>
+                  <div
+                    className={`flex flex-col items-center gap-1 hover-elevate px-3 py-1 rounded-md transition-colors ${
+                      location === item.path ? "text-primary" : "text-muted-foreground"
+                    }`}
+                  >
+                    <item.icon className="w-5 h-5" />
+                    <span className="text-xs font-medium">{item.label}</span>
+                  </div>
+                </Link>
+              )
             ))}
           </div>
         </div>
@@ -201,19 +216,36 @@ export default function Navigation() {
             <div className="mb-4 pb-4 border-b border-border">
               <p className="text-xs font-semibold text-muted-foreground mb-2">CATÉGORIES</p>
               <div className="grid grid-cols-3 gap-3">
-                {iconNavItems.map((item, idx) => (
-                  <Link key={`mobile-icon-${idx}`} href={item.path}>
-                    <div
-                      className="flex flex-col items-center gap-1 p-3 rounded-lg hover-elevate active-elevate-2"
-                      onClick={() => setIsMenuOpen(false)}
+                {iconNavItems.map((item, idx) => 
+                  item.external ? (
+                    <a 
+                      key={`mobile-icon-${idx}`} 
+                      href={item.path}
+                      target="_blank"
+                      rel="noopener noreferrer"
                     >
-                      <item.icon className="w-6 h-6 text-primary" />
-                      <span className="text-xs font-medium text-center text-foreground">
-                        {item.label}
-                      </span>
-                    </div>
-                  </Link>
-                ))}
+                      <div
+                        className="flex flex-col items-center gap-1 p-3 rounded-lg hover-elevate active-elevate-2"
+                        onClick={() => setIsMenuOpen(false)}
+                      >
+                        <item.icon className="w-5 h-5" />
+                        <span className="text-xs font-medium text-center">{item.label}</span>
+                      </div>
+                    </a>
+                  ) : (
+                    <Link key={`mobile-icon-${idx}`} href={item.path}>
+                      <div
+                        className="flex flex-col items-center gap-1 p-3 rounded-lg hover-elevate active-elevate-2"
+                        onClick={() => setIsMenuOpen(false)}
+                      >
+                        <item.icon className="w-6 h-6 text-primary" />
+                        <span className="text-xs font-medium text-center text-foreground">
+                          {item.label}
+                        </span>
+                      </div>
+                    </Link>
+                  )
+                )}
               </div>
             </div>
 
