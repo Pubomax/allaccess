@@ -14,6 +14,7 @@ import Business from "@/pages/Business";
 import Deals from "@/pages/Deals";
 import Equipements from "@/pages/Equipements";
 import TopUp from "@/pages/TopUp";
+import Illimite from "@/pages/Illimite";
 
 function Router() {
   return (
@@ -30,6 +31,7 @@ function Router() {
       <Route path="/equipements" component={Equipements} />
       <Route path="/topup" component={TopUp} />
       <Route path="/recharge" component={TopUp} />
+      <Route path="/illimite" component={Illimite} />
       <Route component={NotFound} />
     </Switch>
   );

@@ -33,7 +33,7 @@ export default function Navigation() {
   ];
 
   const iconNavItems = [
-    { label: "Illimité", path: "/mobile", icon: Zap },
+    { label: "Illimité", path: "/illimite", icon: Zap },
     { label: "Mobilité", path: "/mobile", icon: Smartphone },
     { label: "Internet Fixe", path: "/internet", icon: Wifi },
     { label: "Bundle", path: "/forfaits", icon: Package },
