@@ -1,7 +1,9 @@
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Check, Wifi, Tv, Smartphone, Shield, TrendingUp, Zap, Users } from "lucide-react";
+import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
+import Footer from "@/components/Footer";
 import { Link } from "wouter";
 
 export default function Illimite() {
@@ -142,7 +144,9 @@ export default function Illimite() {
   ];
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-background">
+      <Navigation />
+      
       <Hero
         title="Un Monde d'Illimité"
         subtitle="Internet fibre sans limite, TV premium, et hotspot mobile - tout en un forfait"
@@ -420,6 +424,8 @@ export default function Illimite() {
           </div>
         </div>
       </section>
+
+      <Footer />
     </div>
   );
 }
