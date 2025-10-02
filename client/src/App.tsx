@@ -25,7 +25,7 @@ function Router() {
       <Route path="/internet" component={Internet} />
       <Route path="/mobile" component={Mobile} />
       <Route path="/tv" component={TV} />
-      <Route path="/affaires" component={Business} />
+      <Route path="/solutions" component={Business} />
       <Route path="/forfaits" component={Deals} />
       <Route path="/promotions" component={Deals} />
       <Route path="/couverture" component={Coverage} />

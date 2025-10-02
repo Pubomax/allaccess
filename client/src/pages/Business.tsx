@@ -127,7 +127,7 @@ export default function Business() {
         subtitle="Solutions complètes pour la maison connectée: Mesh WiFi, caméras de sécurité, contrôle intelligent et backup internet. Vivez dans le confort et la sécurité."
         primaryCta={{
           label: "Demander un Devis",
-          href: "#contact"
+          href: "/contact"
         }}
         secondaryCta={{
           label: "Voir les Solutions",
