@@ -37,18 +37,16 @@ export default function Footer() {
             <div className="space-y-3">
               <div className="flex items-center gap-2 text-sm text-foreground">
                 <Phone className="w-4 h-4 text-primary" />
-                <span data-testid="text-phone">2949-2929</span>
+                <span data-testid="text-phone">+509 2943-3000</span>
               </div>
               <div className="flex items-center gap-2 text-sm text-foreground">
                 <Mail className="w-4 h-4 text-primary" />
-                <span data-testid="text-email">info@accesshaiti.com</span>
+                <span data-testid="text-email">info@telehaiti.net</span>
               </div>
               <div className="flex items-start gap-2 text-sm text-foreground">
                 <MapPin className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
                 <span data-testid="text-address">
-                  Autoroute de Delmas & Delmas 18,
-                  <br />
-                  1er étage, Village W. Lamothe,
+                  Boulevard Harry Truman (Bicentenaire),
                   <br />
                   Port-au-Prince, Haïti
                 </span>
