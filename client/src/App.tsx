@@ -9,6 +9,9 @@ import Internet from "@/pages/Internet";
 import Mobile from "@/pages/Mobile";
 import Coverage from "@/pages/Coverage";
 import Contact from "@/pages/Contact";
+import TV from "@/pages/TV";
+import Business from "@/pages/Business";
+import Deals from "@/pages/Deals";
 
 function Router() {
   return (
@@ -16,6 +19,10 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/internet" component={Internet} />
       <Route path="/mobile" component={Mobile} />
+      <Route path="/tv" component={TV} />
+      <Route path="/affaires" component={Business} />
+      <Route path="/forfaits" component={Deals} />
+      <Route path="/promotions" component={Deals} />
       <Route path="/couverture" component={Coverage} />
       <Route path="/contact" component={Contact} />
       <Route component={NotFound} />

@@ -10,6 +10,7 @@ interface DealCardProps {
   ctaHref: string;
   badge?: string;
   imageSrc?: string;
+  savings?: string;
 }
 
 export default function DealCard({
@@ -19,6 +20,7 @@ export default function DealCard({
   ctaHref,
   badge,
   imageSrc,
+  savings,
 }: DealCardProps) {
   return (
     <Card className="hover-elevate transition-all duration-300 overflow-hidden" data-testid="card-deal">
@@ -34,11 +36,18 @@ export default function DealCard({
             </div>
           )}
           <div className="flex-1 p-6 flex flex-col justify-center">
-            {badge && (
-              <Badge className="bg-destructive text-destructive-foreground w-fit mb-3" data-testid="badge-deal">
-                {badge}
-              </Badge>
-            )}
+            <div className="flex items-center gap-2 mb-3">
+              {badge && (
+                <Badge className="bg-destructive text-destructive-foreground" data-testid="badge-deal">
+                  {badge}
+                </Badge>
+              )}
+              {savings && (
+                <Badge className="bg-chart-4/10 text-chart-4" data-testid="badge-savings">
+                  {savings}
+                </Badge>
+              )}
+            </div>
             <h3 className="text-2xl font-bold text-foreground mb-3" data-testid="text-deal-title">
               {title}
             </h3>
