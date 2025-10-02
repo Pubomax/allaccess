@@ -1,0 +1,177 @@
+# Access Haiti - Telecommunications Website
+
+## Overview
+
+Access Haiti is a telecommunications provider website offering fiber internet, 4G LTE mobile services, and TV packages in Haiti. The application is built as a modern single-page application (SPA) with a React frontend and Express backend, featuring a Verizon-inspired bold, product-focused design aesthetic. The platform showcases service offerings, pricing plans, coverage information, and handles customer contact inquiries.
+
+## User Preferences
+
+Preferred communication style: Simple, everyday language.
+
+## System Architecture
+
+### Frontend Architecture
+
+**Framework & Build Tool**
+- React 18 with TypeScript for type-safe component development
+- Vite as the build tool and development server for fast HMR (Hot Module Replacement)
+- Wouter for lightweight client-side routing (replacing React Router)
+- Single-page application architecture with route-based code organization
+
+**UI Component System**
+- Radix UI primitives for accessible, unstyled components (@radix-ui/*)
+- shadcn/ui design system built on Radix with Tailwind CSS
+- Custom component library in `client/src/components/` with reusable cards, heroes, navigation
+- "New York" style variant from shadcn/ui configuration
+
+**Styling Approach**
+- Tailwind CSS with custom design tokens matching telecommunications brand
+- CSS custom properties for theme variables (light/dark mode support)
+- Verizon-inspired design guidelines: bold typography, product-focused layouts, red primary color
+- Inter font family for clean, modern typography
+- Hover and active state utilities (`hover-elevate`, `active-elevate-2`) for interactive feedback
+
+**State Management**
+- TanStack Query (React Query) for server state management and API caching
+- React Hook Form with Zod validation for form handling
+- Local component state with React hooks (useState, useEffect)
+
+### Backend Architecture
+
+**Server Framework**
+- Express.js as the HTTP server framework
+- Node.js with ES modules (`"type": "module"`)
+- TypeScript for type safety across the stack
+- HTTP server creation via Node's `http` module
+
+**API Design**
+- RESTful API endpoints under `/api` prefix
+- Contact inquiry endpoints: `POST /api/contact`, `GET /api/contact`
+- JSON request/response format with validation via Zod schemas
+- Centralized error handling middleware
+
+**Data Storage Strategy**
+- In-memory storage implementation (`MemStorage` class) for development
+- Drizzle ORM configured for PostgreSQL migration path
+- Schema definitions in `shared/schema.ts` for type sharing between client/server
+- Separation of concerns: storage interface (`IStorage`) allows swapping implementations
+
+**Development Environment**
+- Vite middleware mode for dev server integration with Express
+- Custom logging with timestamp formatting for request/response tracking
+- Replit-specific plugins for development tooling (cartographer, dev banner, error overlay)
+
+### Database Schema
+
+**Current Implementation**
+- Two main tables: `users` and `contact_inquiries`
+- UUID primary keys with PostgreSQL `gen_random_uuid()`
+- Timestamps for inquiry tracking (`createdAt`)
+- Drizzle ORM schema definitions with Zod validation schemas
+
+**Users Table**
+- Fields: id (UUID), username (unique text), password (text)
+- Currently unused in the application but present for future authentication
+
+**Contact Inquiries Table**
+- Fields: id (UUID), name, email, phone, message, createdAt (timestamp)
+- Captures customer contact form submissions
+- No authentication required for submission
+
+### Application Structure
+
+**Monorepo Organization**
+- `/client` - Frontend React application
+- `/server` - Express backend API
+- `/shared` - Shared TypeScript types and schemas
+- `/attached_assets` - Static images and generated assets
+
+**Page Components**
+- Home: Service overview with hero, pricing cards, feature sections
+- Internet: Fiber internet plans and features
+- Mobile: 4G LTE mobile service offerings
+- TV: Télehaiti TV channel packages
+- Business: B2B solutions (IP addresses, cameras, VPNs)
+- Deals: Promotional bundles and discounts
+- Coverage: Coverage checker tool and map visualization
+- Contact: Customer inquiry form
+
+**Reusable Components**
+- Hero: Full-width hero sections with CTAs
+- PricingCard: Service plan display with features
+- ServiceCard: Product/service highlighting
+- DealCard: Promotional offer display
+- FeatureSection: Grid-based feature showcases
+- CoverageChecker: Address-based coverage lookup tool
+- Navigation: Sticky header with responsive menu
+- Footer: Multi-column footer with links
+
+### Build & Deployment
+
+**Development**
+- `npm run dev` - Starts Vite dev server with Express backend
+- `tsx` for TypeScript execution without compilation
+- Hot module replacement for instant updates
+
+**Production Build**
+- `npm run build` - Vite builds React app, esbuild bundles server
+- Client output: `dist/public/`
+- Server output: `dist/index.js` (ESM bundle)
+- `npm start` - Runs production server
+
+**Static Asset Handling**
+- Vite handles client assets during development
+- Express serves static files from `dist/public` in production
+- Image assets in `attached_assets/` with TypeScript path alias `@assets`
+
+## External Dependencies
+
+### UI & Component Libraries
+- **Radix UI**: Accessible component primitives (dialogs, dropdowns, navigation, forms)
+- **shadcn/ui**: Pre-built component system on Radix
+- **Lucide React**: Icon library for UI elements
+- **Embla Carousel**: Carousel/slider functionality
+- **cmdk**: Command palette component
+
+### Form & Validation
+- **React Hook Form**: Form state management
+- **Zod**: Runtime schema validation
+- **@hookform/resolvers**: Zod integration with React Hook Form
+- **drizzle-zod**: Zod schema generation from Drizzle tables
+
+### Data Fetching & State
+- **TanStack Query**: Server state management, caching, synchronization
+- **Drizzle ORM**: Type-safe SQL query builder
+- **@neondatabase/serverless**: Neon PostgreSQL driver (configured but not actively used)
+
+### Styling & Utilities
+- **Tailwind CSS**: Utility-first CSS framework
+- **class-variance-authority**: Type-safe variant styles
+- **clsx & tailwind-merge**: Conditional className utilities
+- **PostCSS & Autoprefixer**: CSS processing
+
+### Routing & Navigation
+- **Wouter**: Lightweight routing library (~1.2KB)
+- **React Router**: Not used (Wouter chosen instead)
+
+### Development Tools
+- **TypeScript**: Type safety across frontend and backend
+- **Vite**: Build tool and dev server
+- **esbuild**: Fast JavaScript bundler for server code
+- **tsx**: TypeScript execution for Node.js
+- **Drizzle Kit**: Database migration toolkit
+
+### Replit-Specific
+- **@replit/vite-plugin-runtime-error-modal**: Development error overlay
+- **@replit/vite-plugin-cartographer**: Development tooling
+- **@replit/vite-plugin-dev-banner**: Development banner
+
+### Backend Runtime
+- **Express**: Web application framework
+- **connect-pg-simple**: PostgreSQL session store (configured, unused)
+- **date-fns**: Date manipulation library
+
+### Database
+- **PostgreSQL**: Configured via Drizzle with Neon serverless driver
+- **DATABASE_URL**: Environment variable for connection string
+- Currently using in-memory storage, Postgres schema defined for future migration
