@@ -16,7 +16,7 @@ export default function Internet() {
       
       <Hero
         title="Switch to Access Haiti"
-        subtitle="Fiber Optic plans starting at $70/Mo for 150Mbps. AirFiber from $60/Mo. All internet plans come with Telehaiti included. Secure your fiber connection for as low as $10/Mo with our FiberGuard."
+        subtitle="Fiber starts at $50/Mo for 100Mbps. All internet plans come with Telehaiti included. Secure your fiber connection for as low as $10/Mo with our FiberGuard."
         primaryCta={{
           label: "Get fiber",
           href: "#plans"
