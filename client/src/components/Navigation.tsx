@@ -8,6 +8,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Menu, X, Globe, MapPin, Zap, Smartphone, Wifi, Package, Tv2, ChevronDown } from "lucide-react";
+import logoPath from "@assets/ah_logo_1024-2_1759436179486.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -96,9 +97,11 @@ export default function Navigation() {
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <Link href="/" data-testid="link-home">
-              <span className="text-2xl font-black text-primary">
-                ACCESS <span className="text-foreground">HAITI</span>
-              </span>
+              <img 
+                src={logoPath} 
+                alt="Access Haiti" 
+                className="h-10 w-auto"
+              />
             </Link>
 
             {/* Desktop Main Nav */}
