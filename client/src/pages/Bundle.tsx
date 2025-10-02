@@ -13,90 +13,90 @@ export default function Bundle() {
     {
       name: "Home Pro Go",
       speed: "150Mbps",
-      channels: "+ 94 channels",
-      description: "Get started with our entry level bundle plan. Experience the best television plus internet in the Caribbean.",
+      channels: "+ 94 chaînes",
+      description: "Commencez avec notre forfait d'entrée de gamme. Profitez de la meilleure télévision et Internet des Caraïbes.",
       price: "70",
       features: [
-        "Unlimited Data",
-        "Get free installation with 3 months in advance.",
-        "Pay 6 months and get 1 month free, pay 12 months and get 2 months free.",
-        "Save up to 10% with your credit card on file.",
-        "Get up to 25Mbps upload with no data caps.",
-        "2 year price guarantee."
+        "Données illimitées",
+        "Installation gratuite avec paiement de 3 mois d'avance.",
+        "Payez 6 mois et recevez 1 mois gratuit, payez 12 mois et recevez 2 mois gratuits.",
+        "Économisez jusqu'à 10% avec votre carte de crédit enregistrée.",
+        "Jusqu'à 25Mbps en téléversement sans limite de données.",
+        "Garantie de prix de 2 ans."
       ],
       bestUsage: [
-        "Ultra-HD 4K/8K streaming",
-        "Remote work and video conferencing",
-        "Hosting web servers",
-        "Real-time data analytics: Process and analyze vast amounts of data in real-time, enabling quicker and more informed decision-making."
+        "Streaming Ultra-HD 4K/8K",
+        "Télétravail et visioconférence",
+        "Hébergement de serveurs web",
+        "Analytique de données en temps réel : Traitez et analysez de grandes quantités de données en temps réel, permettant une prise de décision plus rapide et éclairée."
       ],
       bundleSavings: [
-        "Save $10/mo on bundle discount",
-        "Free Telehaiti Everywhere",
-        "50% OFF on third service",
-        "*Free install",
-        "VIP support",
-        "Dedicated Account Manager"
+        "Économisez $10/mois avec remise forfait",
+        "Telehaiti Everywhere gratuit",
+        "50% de réduction sur le 3e service",
+        "*Installation gratuite",
+        "Support VIP",
+        "Gestionnaire de compte dédié"
       ]
     },
     {
       name: "Home Advance Flex",
       speed: "250Mbps",
-      channels: "+ 126 channels",
-      description: "Best Internet speed and channel combination for more advance users. Connect your smart devices without worrying about image quality.",
+      channels: "+ 126 chaînes",
+      description: "Meilleure combinaison de vitesse Internet et de chaînes pour utilisateurs avancés. Connectez vos appareils intelligents sans vous soucier de la qualité d'image.",
       price: "120",
-      badge: "Popular",
+      badge: "Populaire",
       highlighted: true,
       features: [
-        "Unlimited Data",
-        "Get free installation with 3 months in advance.",
-        "Pay 6 months and get 1 month free, pay 12 months and get 2 months free.",
-        "Save up to 10% with your credit card on file.",
-        "Get up to 30Mbps upload with no data caps.",
-        "2 year price guarantee."
+        "Données illimitées",
+        "Installation gratuite avec paiement de 3 mois d'avance.",
+        "Payez 6 mois et recevez 1 mois gratuit, payez 12 mois et recevez 2 mois gratuits.",
+        "Économisez jusqu'à 10% avec votre carte de crédit enregistrée.",
+        "Jusqu'à 30Mbps en téléversement sans limite de données.",
+        "Garantie de prix de 2 ans."
       ],
       bestUsage: [
-        "Video conferencing and remote work",
-        "Seamless video conferencing",
-        "Rapid large file transfers",
-        "Reliable home automation and IoT devices: Connect and manage your smart home devices, security systems, and IoT gadgets."
+        "Visioconférence et télétravail",
+        "Visioconférence fluide",
+        "Transferts rapides de fichiers volumineux",
+        "Domotique et appareils IoT fiables : Connectez et gérez vos appareils domestiques intelligents, systèmes de sécurité et gadgets IoT."
       ],
       bundleSavings: [
-        "Save $35/mo on bundle discount",
-        "Free Telehaiti Everywhere",
-        "50% OFF on third service",
-        "*Free install",
-        "VIP support",
-        "Dedicated Account Manager"
+        "Économisez $35/mois avec remise forfait",
+        "Telehaiti Everywhere gratuit",
+        "50% de réduction sur le 3e service",
+        "*Installation gratuite",
+        "Support VIP",
+        "Gestionnaire de compte dédié"
       ]
     },
     {
       name: "Home Biz Premier",
       speed: "400Mbps",
-      channels: "+ 138 channels",
-      description: "Enjoy the Unlimited everything: blazing fiber speed up to 30Mbps, all local and international channels plus free radio stations.",
+      channels: "+ 138 chaînes",
+      description: "Profitez de l'illimité : vitesse fibre fulgurante jusqu'à 30Mbps, toutes les chaînes locales et internationales plus stations radio gratuites.",
       price: "200",
       features: [
-        "Unlimited Data",
-        "Get free installation with 3 months in advance.",
-        "Pay 6 months and get 1 month free, pay 12 months and get 2 months free.",
-        "Save up to 10% with your credit card on file.",
-        "Get up to 75Mbps upload with no data caps.",
-        "2 year price guarantee."
+        "Données illimitées",
+        "Installation gratuite avec paiement de 3 mois d'avance.",
+        "Payez 6 mois et recevez 1 mois gratuit, payez 12 mois et recevez 2 mois gratuits.",
+        "Économisez jusqu'à 10% avec votre carte de crédit enregistrée.",
+        "Jusqu'à 75Mbps en téléversement sans limite de données.",
+        "Garantie de prix de 2 ans."
       ],
       bestUsage: [
-        "Smooth 4K video streaming",
-        "Fast online gaming",
-        "Large file downloads and uploads",
-        "Multiple device connectivity: Effortlessly connect and use multiple devices simultaneously"
+        "Streaming vidéo 4K fluide",
+        "Jeux en ligne rapides",
+        "Téléchargements et téléversements de fichiers volumineux",
+        "Connectivité multi-appareils : Connectez et utilisez facilement plusieurs appareils simultanément"
       ],
       bundleSavings: [
-        "Save $54/mo on bundle discount",
-        "Free Telehaiti Everywhere",
-        "50% OFF on third service",
-        "*Free install",
-        "VIP support",
-        "Dedicated Account Manager"
+        "Économisez $54/mois avec remise forfait",
+        "Telehaiti Everywhere gratuit",
+        "50% de réduction sur le 3e service",
+        "*Installation gratuite",
+        "Support VIP",
+        "Gestionnaire de compte dédié"
       ]
     }
   ];
@@ -105,24 +105,24 @@ export default function Bundle() {
     {
       name: "BasicGo",
       price: "63.99",
-      channels: "94 Channels",
-      speed: "12 Mbps Download",
-      savings: "Great Value"
+      channels: "94 Chaînes",
+      speed: "12 Mbps Téléchargement",
+      savings: "Excellent rapport qualité-prix"
     },
     {
       name: "RegularFlex",
       price: "99.99",
-      channels: "126 Channels",
-      speed: "15 Mbps Download",
-      savings: "Save up to $30",
-      badge: "Popular"
+      channels: "126 Chaînes",
+      speed: "15 Mbps Téléchargement",
+      savings: "Économisez jusqu'à $30",
+      badge: "Populaire"
     },
     {
       name: "PremiumPremier",
       price: "149.99",
-      channels: "138 Channels",
-      speed: "20 Mbps Download",
-      savings: "Save up to $20"
+      channels: "138 Chaînes",
+      speed: "20 Mbps Téléchargement",
+      savings: "Économisez jusqu'à $20"
     }
   ];
 
@@ -178,14 +178,14 @@ export default function Bundle() {
       <Navigation />
       
       <Hero
-        title="Bundle your services and save up to $54/Mo."
-        subtitle="Bundle your internet plan with another service and save up to 70% a month."
+        title="Regroupez vos services et économisez jusqu'à $54/mois"
+        subtitle="Combinez votre forfait Internet avec un autre service et économisez jusqu'à 70% par mois."
         primaryCta={{
-          label: "Start Saving",
+          label: "Commencer à économiser",
           href: "#bundles"
         }}
         secondaryCta={{
-          label: "Talk to an Agent",
+          label: "Parler à un agent",
           href: "/contact"
         }}
       />
@@ -194,10 +194,10 @@ export default function Bundle() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Bundle is saving and so much more.
+              Regrouper, c'est économiser et bien plus encore.
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Save more, enjoy flexibility, and get exclusive features—all in one bill. That's the power of bundling.
+              Économisez davantage, profitez de flexibilité et bénéficiez de fonctionnalités exclusives—le tout sur une seule facture. C'est le pouvoir du regroupement.
             </p>
           </div>
 
@@ -207,9 +207,9 @@ export default function Bundle() {
                 <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-6">
                   <Layers className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className="font-bold text-xl mb-4">Hassle-Free Management</h3>
+                <h3 className="font-bold text-xl mb-4">Gestion Simplifiée</h3>
                 <p className="text-muted-foreground">
-                  Simplify your life with one provider for multiple services.
+                  Simplifiez votre vie avec un seul fournisseur pour plusieurs services.
                 </p>
               </CardContent>
             </Card>
@@ -219,9 +219,9 @@ export default function Bundle() {
                 <div className="w-16 h-16 rounded-full bg-chart-2/10 flex items-center justify-center mx-auto mb-6">
                   <Gift className="w-8 h-8 text-chart-2" />
                 </div>
-                <h3 className="font-bold text-xl mb-4">Enhanced Features and Bonuses</h3>
+                <h3 className="font-bold text-xl mb-4">Fonctionnalités et Bonus Améliorés</h3>
                 <p className="text-muted-foreground">
-                  Unlock exclusive perks only available with our bundled services.
+                  Débloquez des avantages exclusifs disponibles uniquement avec nos services groupés.
                 </p>
               </CardContent>
             </Card>
@@ -231,9 +231,9 @@ export default function Bundle() {
                 <div className="w-16 h-16 rounded-full bg-chart-3/10 flex items-center justify-center mx-auto mb-6">
                   <Sliders className="w-8 h-8 text-chart-3" />
                 </div>
-                <h3 className="font-bold text-xl mb-4">Flexibility and Customization</h3>
+                <h3 className="font-bold text-xl mb-4">Flexibilité et Personnalisation</h3>
                 <p className="text-muted-foreground">
-                  Tailor your bundle to fit your unique needs. Choose from a variety of Internet speeds and TV packages.
+                  Adaptez votre forfait à vos besoins uniques. Choisissez parmi une variété de vitesses Internet et de forfaits TV.
                 </p>
               </CardContent>
             </Card>
@@ -248,7 +248,7 @@ export default function Bundle() {
               Fiber TV
             </h2>
             <p className="text-xl text-muted-foreground">
-              Combine high-speed fiber internet with premium television
+              Combinez Internet fibre haute vitesse avec télévision premium
             </p>
           </div>
 
@@ -270,10 +270,10 @@ export default function Bundle() {
               LTE TV
             </h2>
             <p className="text-xl text-muted-foreground mb-8">
-              Get more, pay less.
+              Plus de services, moins cher.
             </p>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Bundle our LTE and TV service provided by Telehaiti to save on your monthly bill.
+              Regroupez nos services LTE et TV fournis par Telehaiti pour économiser sur votre facture mensuelle.
             </p>
           </div>
 
@@ -295,7 +295,7 @@ export default function Bundle() {
                     <div className="text-5xl font-black text-primary mb-2" data-testid={`text-lte-bundle-price-${bundle.name.toLowerCase()}`}>
                       ${bundle.price}
                     </div>
-                    <p className="text-sm text-muted-foreground">Per month with</p>
+                    <p className="text-sm text-muted-foreground">Par mois avec</p>
                   </div>
                   <div className="space-y-3 mb-6">
                     <div className="flex items-center justify-center gap-2">
@@ -304,7 +304,7 @@ export default function Bundle() {
                     <div className="flex items-center justify-center gap-2">
                       <span className="text-lg font-semibold text-foreground">{bundle.speed}</span>
                     </div>
-                    <p className="text-sm text-muted-foreground">Plus taxes and equipment.</p>
+                    <p className="text-sm text-muted-foreground">Plus taxes et équipement.</p>
                   </div>
                   {bundle.savings && (
                     <div className="mb-6">
@@ -314,7 +314,7 @@ export default function Bundle() {
                     </div>
                   )}
                   <Button variant="outline" className="w-full" asChild data-testid={`button-see-lte-plan-${bundle.name.toLowerCase()}`}>
-                    <Link href="/contact">See Plan Details</Link>
+                    <Link href="/contact">Voir Détails du Plan</Link>
                   </Button>
                 </CardContent>
               </Card>
@@ -355,25 +355,25 @@ export default function Bundle() {
           <Card className="bg-gradient-to-r from-primary to-primary/80 border-0 text-white">
             <CardContent className="p-12 text-center">
               <h2 className="text-4xl font-bold mb-4">
-                Ready to Start Saving?
+                Prêt à commencer à économiser ?
               </h2>
               <p className="text-xl mb-8 opacity-90">
-                Talk to an agent to find the perfect bundle for your needs
+                Parlez à un agent pour trouver le forfait parfait pour vos besoins
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" className="bg-white text-primary" asChild data-testid="button-contact-bundle">
-                  <Link href="/contact">Contact Us</Link>
+                  <Link href="/contact">Nous Contacter</Link>
                 </Button>
                 <Button size="lg" variant="outline" className="border-2 border-white text-white" asChild data-testid="button-call-bundle">
-                  <a href="tel:+50928126000">Call: 2812-6000</a>
+                  <a href="tel:+50928126000">Appeler : 2812-6000</a>
                 </Button>
               </div>
             </CardContent>
           </Card>
 
           <div className="mt-8 text-center text-sm text-muted-foreground">
-            <p>*Terms and conditions apply. Offers subject to change without notice.</p>
-            <p>Free installation available with 3 months advance payment.</p>
+            <p>*Les termes et conditions s'appliquent. Les offres sont sujettes à changement sans préavis.</p>
+            <p>Installation gratuite disponible avec paiement de 3 mois d'avance.</p>
           </div>
         </div>
       </section>

@@ -13,32 +13,32 @@ export default function TV() {
       <Navigation />
       
       <Hero
-        title="Entertainment that travels with you"
-        subtitle="Wherever you are, the best in entertainment follows. Immerse yourself in the world of top-rated local and international TV shows, movies, and live sports—streaming directly to your preferred devices. With our service, your next adventure is a play button away."
+        title="Du divertissement qui vous suit partout"
+        subtitle="Où que vous soyez, le meilleur du divertissement vous accompagne. Plongez dans l'univers des émissions TV locales et internationales, films et sports en direct les mieux notés—diffusés directement sur vos appareils préférés. Avec notre service, votre prochaine aventure n'est qu'à un clic de lecture."
         primaryCta={{
-          label: "Register Now",
+          label: "S'inscrire maintenant",
           href: "#plans"
         }}
         imageSrc={tvImage}
-        imageAlt="TeleHaiti TV Service"
+        imageAlt="Service TV TeleHaiti"
       />
 
       <section className="py-24 bg-card">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Prepaid Plans made for you
+              Forfaits Prépayés faits pour vous
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              With the latest technology, experience the most flexible and accessible entertainment service.<br />
-              The best local and international TV shows, movies, and sports available now on your favorite devices.
+              Avec la technologie la plus récente, profitez du service de divertissement le plus flexible et accessible.<br />
+              Les meilleures émissions TV, films et sports locaux et internationaux disponibles dès maintenant sur vos appareils préférés.
             </p>
           </div>
 
           <div className="bg-background rounded-lg p-8 mb-12 text-center">
-            <h3 className="text-3xl font-bold mb-4">The best prepaid for television.</h3>
+            <h3 className="text-3xl font-bold mb-4">Le meilleur prépayé pour la télévision.</h3>
             <p className="text-xl text-muted-foreground">
-              Experience television like never before in Haiti. Stunning picture quality is now paired with payment flexibility.
+              Découvrez la télévision comme jamais auparavant en Haïti. Une qualité d'image époustouflante désormais associée à une flexibilité de paiement.
             </p>
           </div>
 
@@ -49,11 +49,11 @@ export default function TV() {
               currency="HTG "
               period=""
               features={[
-                "Enjoy over 52 channels for 30 days, including TV and Radio",
+                "Profitez de plus de 52 chaînes pendant 30 jours, incluant TV et Radio",
                 "TV + Radios",
-                "Taxes not included"
+                "Taxes non incluses"
               ]}
-              ctaLabel="Register now"
+              ctaLabel="S'inscrire maintenant"
               ctaHref="/contact"
               data-testid="card-prepaid-relax"
             />
@@ -62,14 +62,14 @@ export default function TV() {
               price="2700"
               currency="HTG "
               period=""
-              badge="Popular"
+              badge="Populaire"
               highlighted
               features={[
-                "Enjoy over 99 channels for 30 days, including TV and Radio",
+                "Profitez de plus de 99 chaînes pendant 30 jours, incluant TV et Radio",
                 "TV + Radios",
-                "Taxes not included"
+                "Taxes non incluses"
               ]}
-              ctaLabel="Register now"
+              ctaLabel="S'inscrire maintenant"
               ctaHref="/contact"
               data-testid="card-prepaid-relax-pro"
             />
@@ -79,11 +79,11 @@ export default function TV() {
               currency="HTG "
               period=""
               features={[
-                "Enjoy over 124 channels for 30 days, including TV and Radio",
+                "Profitez de plus de 124 chaînes pendant 30 jours, incluant TV et Radio",
                 "TV + Radios",
-                "Taxes not included"
+                "Taxes non incluses"
               ]}
-              ctaLabel="Register now"
+              ctaLabel="S'inscrire maintenant"
               ctaHref="/contact"
               data-testid="card-prepaid-relax-max"
             />
@@ -95,10 +95,10 @@ export default function TV() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Stream, watch, and never miss again
+              Diffusez, regardez et ne manquez plus rien
             </h2>
             <p className="text-xl text-muted-foreground">
-              Four technologies, one seamless entertainment experience everywhere
+              Quatre technologies, une expérience de divertissement fluide partout
             </p>
           </div>
 
@@ -109,10 +109,10 @@ export default function TV() {
                   <div className="p-3 bg-primary/10 rounded-lg">
                     <Tv className="w-8 h-8 text-primary" />
                   </div>
-                  <h3 className="text-2xl font-bold">Television wherever you are</h3>
+                  <h3 className="text-2xl font-bold">La télévision où que vous soyez</h3>
                 </div>
                 <p className="text-muted-foreground mb-6">
-                  Enjoy your favorite game and show wherever you are. Available on all devices like smart tv, FireTV, and Set-Top boxes. Get started in two easy steps: download and register.
+                  Profitez de vos matchs et émissions préférés où que vous soyez. Disponible sur tous les appareils comme les smart TV, FireTV et décodeurs. Commencez en deux étapes faciles : téléchargez et inscrivez-vous.
                 </p>
               </CardContent>
             </Card>
@@ -123,10 +123,10 @@ export default function TV() {
                   <div className="p-3 bg-chart-2/10 rounded-lg">
                     <Radio className="w-8 h-8 text-chart-2" />
                   </div>
-                  <h3 className="text-2xl font-bold">60+ years of experience from Telehaiti</h3>
+                  <h3 className="text-2xl font-bold">Plus de 60 ans d'expérience de Telehaiti</h3>
                 </div>
                 <p className="text-muted-foreground mb-6">
-                  As the first broadcasting company in the Caribbean, Telehaiti's commitment to constant improvement is at the core of our mission to deliver superior quality services daily. Experience wireless TV at its finest.
+                  En tant que première entreprise de diffusion dans les Caraïbes, l'engagement de Telehaiti envers l'amélioration constante est au cœur de notre mission de fournir quotidiennement des services de qualité supérieure. Découvrez la TV sans fil à son meilleur.
                 </p>
               </CardContent>
             </Card>
@@ -137,10 +137,10 @@ export default function TV() {
                   <div className="p-3 bg-chart-3/10 rounded-lg">
                     <MonitorPlay className="w-8 h-8 text-chart-3" />
                   </div>
-                  <h3 className="text-2xl font-bold">Unlock a world of content with IPTV</h3>
+                  <h3 className="text-2xl font-bold">Débloquez un monde de contenu avec l'IPTV</h3>
                 </div>
                 <p className="text-muted-foreground mb-6">
-                  Experience the finest image quality in the industry. Our IPTV service delivers stunning visuals to elevate your home entertainment.
+                  Découvrez la meilleure qualité d'image de l'industrie. Notre service IPTV offre des visuels époustouflants pour rehausser votre divertissement à domicile.
                 </p>
               </CardContent>
             </Card>
@@ -151,10 +151,10 @@ export default function TV() {
                   <div className="p-3 bg-chart-4/10 rounded-lg">
                     <Wifi className="w-8 h-8 text-chart-4" />
                   </div>
-                  <h3 className="text-2xl font-bold">Two in one</h3>
+                  <h3 className="text-2xl font-bold">Deux en un</h3>
                 </div>
                 <p className="text-muted-foreground mb-6">
-                  Seamlessly transition from traditional wireless television to cutting-edge IPTV. Our Hybrid Box merges both technologies into one streamlined experience.
+                  Passez sans effort de la télévision sans fil traditionnelle à l'IPTV de pointe. Notre boîtier hybride fusionne les deux technologies en une expérience simplifiée.
                 </p>
               </CardContent>
             </Card>
@@ -168,27 +168,27 @@ export default function TV() {
             <CardContent className="p-12">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div>
-                  <h2 className="text-4xl font-bold mb-4">Introducing the WiFoot package</h2>
+                  <h2 className="text-4xl font-bold mb-4">Découvrez le forfait WiFoot</h2>
                   <p className="text-2xl text-muted-foreground mb-6">
-                    The most complete sports package for hardcore football fans
+                    Le forfait sportif le plus complet pour les vrais fans de football
                   </p>
                   <div className="space-y-4 mb-8">
-                    <p className="text-lg"><strong>14 Sports channels</strong></p>
+                    <p className="text-lg"><strong>14 chaînes sportives</strong></p>
                     <p className="text-muted-foreground">
-                      All the major European, North, and South American leagues everywhere you go and on all your favorite devices.
+                      Toutes les grandes ligues européennes, nord et sud-américaines où que vous alliez et sur tous vos appareils préférés.
                     </p>
                   </div>
                   <div className="flex items-baseline gap-2 mb-2">
                     <span className="text-5xl font-bold text-primary">500 HTG</span>
                   </div>
-                  <p className="text-muted-foreground mb-2">For 30 days + taxes & equipment</p>
-                  <p className="text-sm text-muted-foreground mb-6">*Fiber or Air Fiber required</p>
+                  <p className="text-muted-foreground mb-2">Pour 30 jours + taxes et équipement</p>
+                  <p className="text-sm text-muted-foreground mb-6">*Fiber ou Air Fiber requis</p>
                   <a
                     href="/contact"
                     className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
                     data-testid="button-wifoot"
                   >
-                    See plan details →
+                    Voir les détails du forfait →
                   </a>
                 </div>
                 <div className="flex items-center justify-center">
@@ -209,80 +209,80 @@ export default function TV() {
               TeleHaiti Wireless
             </h2>
             <p className="text-xl text-muted-foreground">
-              with 14 HD included
+              avec 14 HD incluses
             </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
             <PricingCard
               name="Alpha"
-              subtitle="For Starters"
+              subtitle="Pour débuter"
               price="300"
               currency="HTG "
-              period="/month"
+              period="/mois"
               features={[
-                "24 Channels",
-                "TCA not included"
+                "24 chaînes",
+                "TCA non incluse"
               ]}
-              ctaLabel="Register now"
+              ctaLabel="S'inscrire maintenant"
               ctaHref="/contact"
               data-testid="card-wireless-alpha"
             />
             <PricingCard
               name="Leger"
-              subtitle="For Family"
+              subtitle="Pour la famille"
               price="500"
               currency="HTG "
-              period="/month"
+              period="/mois"
               features={[
-                "61 Channels",
-                "TCA not included"
+                "61 chaînes",
+                "TCA non incluse"
               ]}
-              ctaLabel="Register now"
+              ctaLabel="S'inscrire maintenant"
               ctaHref="/contact"
               data-testid="card-wireless-leger"
             />
             <PricingCard
               name="Super"
-              subtitle="Made for you"
+              subtitle="Fait pour vous"
               price="1200"
               currency="HTG "
-              period="/month"
-              badge="Popular"
+              period="/mois"
+              badge="Populaire"
               highlighted
               features={[
-                "94 Channels",
-                "TCA not included"
+                "94 chaînes",
+                "TCA non incluse"
               ]}
-              ctaLabel="Register now"
+              ctaLabel="S'inscrire maintenant"
               ctaHref="/contact"
               data-testid="card-wireless-super"
             />
             <PricingCard
               name="Ultra"
-              subtitle="More request"
+              subtitle="Plus de demandes"
               price="2200"
               currency="HTG "
-              period="/month"
+              period="/mois"
               features={[
-                "106 Channels",
-                "TCA not included"
+                "106 chaînes",
+                "TCA non incluse"
               ]}
-              ctaLabel="Register now"
+              ctaLabel="S'inscrire maintenant"
               ctaHref="/contact"
               data-testid="card-wireless-ultra"
             />
             <PricingCard
               name="Best"
-              subtitle="Made for you"
+              subtitle="Fait pour vous"
               price="2800"
               currency="HTG "
-              period="/month"
+              period="/mois"
               features={[
-                "126 Channels",
-                "TCA not included"
+                "126 chaînes",
+                "TCA non incluse"
               ]}
-              ctaLabel="Register now"
+              ctaLabel="S'inscrire maintenant"
               ctaHref="/contact"
               data-testid="card-wireless-best"
             />
@@ -297,48 +297,48 @@ export default function TV() {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div>
                   <h2 className="text-4xl font-bold mb-4">
-                    The best of Telehaiti with the Full plan
+                    Le meilleur de Telehaiti avec le forfait Full
                   </h2>
                   <p className="text-xl text-muted-foreground mb-6">
-                    Plan Include Premium, Disney, and Discovery Packages
+                    Le forfait inclut les forfaits Premium, Disney et Discovery
                   </p>
                   <div className="mb-8">
-                    <p className="text-3xl font-bold mb-2">138 channels</p>
+                    <p className="text-3xl font-bold mb-2">138 chaînes</p>
                     <p className="text-muted-foreground">
-                      Never miss a game, a show or a movie you like. Go with our Plan Full right now at a great price.
+                      Ne manquez jamais un match, une émission ou un film que vous aimez. Optez pour notre forfait Full dès maintenant à un excellent prix.
                     </p>
                   </div>
                   <div className="flex items-baseline gap-2 mb-2">
                     <span className="text-5xl font-bold text-primary">HTG 3500</span>
                   </div>
-                  <p className="text-muted-foreground mb-2">Per month + taxes & equipment</p>
-                  <p className="text-sm text-muted-foreground mb-6">*Specific Fiber or Air Fiber plan required</p>
+                  <p className="text-muted-foreground mb-2">Par mois + taxes et équipement</p>
+                  <p className="text-sm text-muted-foreground mb-6">*Forfait Fiber ou Air Fiber spécifique requis</p>
                   <a
                     href="/contact"
                     className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
                     data-testid="button-full-plan"
                   >
-                    Register now →
+                    S'inscrire maintenant →
                   </a>
                 </div>
                 <div className="bg-background rounded-lg p-8">
-                  <h3 className="text-2xl font-bold mb-6">Plan Includes:</h3>
+                  <h3 className="text-2xl font-bold mb-6">Le forfait inclut :</h3>
                   <div className="space-y-4">
                     <div className="flex items-center gap-3">
                       <Star className="w-6 h-6 text-primary shrink-0" />
-                      <span className="text-muted-foreground">Premium channels (HBO, Cinemax)</span>
+                      <span className="text-muted-foreground">Chaînes premium (HBO, Cinemax)</span>
                     </div>
                     <div className="flex items-center gap-3">
                       <Baby className="w-6 h-6 text-chart-2 shrink-0" />
-                      <span className="text-muted-foreground">Disney package</span>
+                      <span className="text-muted-foreground">Forfait Disney</span>
                     </div>
                     <div className="flex items-center gap-3">
                       <Globe className="w-6 h-6 text-chart-3 shrink-0" />
-                      <span className="text-muted-foreground">Discovery channels</span>
+                      <span className="text-muted-foreground">Chaînes Discovery</span>
                     </div>
                     <div className="flex items-center gap-3">
                       <Play className="w-6 h-6 text-chart-4 shrink-0" />
-                      <span className="text-muted-foreground">All local and international channels</span>
+                      <span className="text-muted-foreground">Toutes les chaînes locales et internationales</span>
                     </div>
                   </div>
                 </div>
@@ -352,18 +352,18 @@ export default function TV() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Internet + TV Bundle
+              Forfait Internet + TV
             </h2>
             <p className="text-xl text-muted-foreground">
-              with the best Fiber network
+              avec le meilleur réseau Fiber
             </p>
           </div>
 
           <div className="bg-card rounded-lg p-8 mb-12 text-center">
-            <h3 className="text-3xl font-bold mb-4">Get more, pay less</h3>
+            <h3 className="text-3xl font-bold mb-4">Obtenez plus, payez moins</h3>
             <p className="text-xl text-muted-foreground">
-              Save up to $30 a month with our Fiber TV solutions on the best Fiber Network in Haïti.<br />
-              TeleHaiti is the best and most advanced home entertainment you will ever see
+              Économisez jusqu'à 30 $ par mois avec nos solutions Fiber TV sur le meilleur réseau Fiber en Haïti.<br />
+              TeleHaiti est le divertissement à domicile le plus avancé que vous verrez jamais
             </p>
           </div>
 
@@ -372,25 +372,25 @@ export default function TV() {
               name="Go"
               price="9.99"
               features={[
-                "Per month with",
-                "94 Channels",
-                "Taxes not included"
+                "Par mois avec",
+                "94 chaînes",
+                "Taxes non incluses"
               ]}
-              ctaLabel="Register now"
+              ctaLabel="S'inscrire maintenant"
               ctaHref="/contact"
               data-testid="card-bundle-go"
             />
             <PricingCard
               name="Flex"
               price="19.99"
-              badge="Popular"
+              badge="Populaire"
               highlighted
               features={[
-                "Per month with",
-                "126 Channels",
-                "Taxes not included"
+                "Par mois avec",
+                "126 chaînes",
+                "Taxes non incluses"
               ]}
-              ctaLabel="Register now"
+              ctaLabel="S'inscrire maintenant"
               ctaHref="/contact"
               data-testid="card-bundle-flex"
             />
@@ -398,11 +398,11 @@ export default function TV() {
               name="Premier"
               price="29.99"
               features={[
-                "Per month with",
-                "138 Channels",
-                "Taxes not included"
+                "Par mois avec",
+                "138 chaînes",
+                "Taxes non incluses"
               ]}
-              ctaLabel="Register now"
+              ctaLabel="S'inscrire maintenant"
               ctaHref="/contact"
               data-testid="card-bundle-premier"
             />
@@ -416,28 +416,28 @@ export default function TV() {
             <CardContent className="p-12">
               <div className="text-center mb-8">
                 <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-                  Watch more with the Full+ package
+                  Regardez plus avec le forfait Full+
                 </h2>
                 <p className="text-xl text-muted-foreground mb-6">
-                  Plan Include all local and international channels from over the world
+                  Le forfait inclut toutes les chaînes locales et internationales du monde entier
                 </p>
                 <div className="mb-8">
-                  <p className="text-5xl font-bold mb-2">174 channels</p>
+                  <p className="text-5xl font-bold mb-2">174 chaînes</p>
                   <p className="text-lg text-muted-foreground">
-                    Only available with our IPTV service, enjoy more than 170 channels with 70+ HD contents
+                    Disponible uniquement avec notre service IPTV, profitez de plus de 170 chaînes avec plus de 70 contenus HD
                   </p>
                 </div>
                 <div className="flex items-baseline justify-center gap-2 mb-2">
                   <span className="text-6xl font-bold text-primary">$39.99</span>
                 </div>
-                <p className="text-muted-foreground mb-2">Per month + taxes & equipment</p>
-                <p className="text-sm text-muted-foreground mb-8">*Specific Fiber or Air Fiber plan required</p>
+                <p className="text-muted-foreground mb-2">Par mois + taxes et équipement</p>
+                <p className="text-sm text-muted-foreground mb-8">*Forfait Fiber ou Air Fiber spécifique requis</p>
                 <a
                   href="/contact"
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-12 py-4 text-lg font-semibold hover-elevate active-elevate-2"
                   data-testid="button-full-plus"
                 >
-                  Register now
+                  S'inscrire maintenant
                 </a>
               </div>
             </CardContent>
@@ -449,37 +449,37 @@ export default function TV() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Internationals Plans
+              Forfaits Internationaux
             </h2>
             <p className="text-xl text-muted-foreground">
-              Haïti with you everywhere
+              Haïti avec vous partout
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
             <Card className="hover-elevate">
               <CardContent className="p-8 text-center">
-                <h3 className="text-2xl font-bold mb-4">Best Haitian and French content</h3>
+                <h3 className="text-2xl font-bold mb-4">Le meilleur du contenu haïtien et français</h3>
                 <p className="text-muted-foreground">
-                  Exclusive Haitian and French channels with additional unique features you won't find anywhere else.
+                  Chaînes haïtiennes et françaises exclusives avec des fonctionnalités uniques que vous ne trouverez nulle part ailleurs.
                 </p>
               </CardContent>
             </Card>
 
             <Card className="hover-elevate">
               <CardContent className="p-8 text-center">
-                <h3 className="text-2xl font-bold mb-4">Never miss anything from Haïti</h3>
+                <h3 className="text-2xl font-bold mb-4">Ne manquez rien d'Haïti</h3>
                 <p className="text-muted-foreground">
-                  Introducing Timeshift and Recording. Watch any past show or set recordings with just a single click.
+                  Découvrez Timeshift et l'enregistrement. Regardez n'importe quelle émission passée ou programmez des enregistrements en un seul clic.
                 </p>
               </CardContent>
             </Card>
 
             <Card className="hover-elevate">
               <CardContent className="p-8 text-center">
-                <h3 className="text-2xl font-bold mb-4">Enjoy Together, Simultaneously</h3>
+                <h3 className="text-2xl font-bold mb-4">Profitez ensemble, simultanément</h3>
                 <p className="text-muted-foreground">
-                  Let your friends and family members enjoy the best television from Haiti anywhere in the world, on all devices.
+                  Permettez à vos amis et membres de votre famille de profiter de la meilleure télévision d'Haïti partout dans le monde, sur tous les appareils.
                 </p>
               </CardContent>
             </Card>
@@ -491,7 +491,7 @@ export default function TV() {
               className="inline-flex items-center text-primary hover:underline text-lg font-semibold"
               data-testid="link-international-details"
             >
-              More details →
+              Plus de détails →
             </a>
           </div>
         </div>
@@ -501,7 +501,7 @@ export default function TV() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Packages made for you
+              Forfaits faits pour vous
             </h2>
           </div>
 
@@ -511,16 +511,16 @@ export default function TV() {
                 <div className="w-16 h-16 rounded-lg bg-primary/10 flex items-center justify-center mx-auto mb-4">
                   <Trophy className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className="text-xl font-bold mb-3">Sports Package</h3>
+                <h3 className="text-xl font-bold mb-3">Forfait Sports</h3>
                 <p className="text-muted-foreground mb-6">
-                  Maximize your Sports Package experience. We cover all sports and every major championship around the globe.
+                  Maximisez votre expérience du forfait Sports. Nous couvrons tous les sports et tous les grands championnats du monde.
                 </p>
                 <a
                   href="/contact"
                   className="inline-flex items-center text-primary hover:underline font-semibold"
                   data-testid="link-sports-package"
                 >
-                  See channels →
+                  Voir les chaînes →
                 </a>
               </CardContent>
             </Card>
@@ -530,16 +530,16 @@ export default function TV() {
                 <div className="w-16 h-16 rounded-lg bg-chart-2/10 flex items-center justify-center mx-auto mb-4">
                   <Baby className="w-8 h-8 text-chart-2" />
                 </div>
-                <h3 className="text-xl font-bold mb-3">Kids Package</h3>
+                <h3 className="text-xl font-bold mb-3">Forfait Enfants</h3>
                 <p className="text-muted-foreground mb-6">
-                  From French to English content, ensure your kids' safety with us. We also offer parental controls on selected devices.
+                  Du contenu français à l'anglais, assurez la sécurité de vos enfants avec nous. Nous offrons également un contrôle parental sur certains appareils.
                 </p>
                 <a
                   href="/contact"
                   className="inline-flex items-center text-chart-2 hover:underline font-semibold"
                   data-testid="link-kids-package"
                 >
-                  See channels →
+                  Voir les chaînes →
                 </a>
               </CardContent>
             </Card>
@@ -549,16 +549,16 @@ export default function TV() {
                 <div className="w-16 h-16 rounded-lg bg-chart-3/10 flex items-center justify-center mx-auto mb-4">
                   <Film className="w-8 h-8 text-chart-3" />
                 </div>
-                <h3 className="text-xl font-bold mb-3">Movie Package</h3>
+                <h3 className="text-xl font-bold mb-3">Forfait Films</h3>
                 <p className="text-muted-foreground mb-6">
-                  Telehaiti redefines home entertainment. Enjoy the best movie titles right from your living room.
+                  Telehaiti redéfinit le divertissement à domicile. Profitez des meilleurs films directement depuis votre salon.
                 </p>
                 <a
                   href="/contact"
                   className="inline-flex items-center text-chart-3 hover:underline font-semibold"
                   data-testid="link-movie-package"
                 >
-                  See channels →
+                  Voir les chaînes →
                 </a>
               </CardContent>
             </Card>
@@ -568,16 +568,16 @@ export default function TV() {
                 <div className="w-16 h-16 rounded-lg bg-chart-4/10 flex items-center justify-center mx-auto mb-4">
                   <Star className="w-8 h-8 text-chart-4" />
                 </div>
-                <h3 className="text-xl font-bold mb-3">Premium Movies</h3>
+                <h3 className="text-xl font-bold mb-3">Films Premium</h3>
                 <p className="text-muted-foreground mb-6">
-                  Premium content from HBO and Cinemax. Telehaiti delivers the best shows at the best prices.
+                  Contenu premium de HBO et Cinemax. Telehaiti offre les meilleures émissions aux meilleurs prix.
                 </p>
                 <a
                   href="/contact"
                   className="inline-flex items-center text-chart-4 hover:underline font-semibold"
                   data-testid="link-premium-package"
                 >
-                  See channels →
+                  Voir les chaînes →
                 </a>
               </CardContent>
             </Card>

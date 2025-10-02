@@ -14,7 +14,7 @@ export default function InternetFixe() {
       
       <Hero
         title="Internet Fixe Access Haiti"
-        subtitle="Solutions internet haute vitesse pour votre maison ou bureau. Fiber Optic et AirFiber avec couverture complète Mesh WiFi."
+        subtitle="Solutions internet haute vitesse pour votre maison ou bureau. Fibre Optique et AirFiber avec couverture complète Mesh WiFi."
         primaryCta={{
           label: "Voir les Plans",
           href: "#plans"
@@ -31,7 +31,7 @@ export default function InternetFixe() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Fiber Optic
+              Fibre Optique
             </h2>
             <p className="text-xl text-muted-foreground">
               Internet ultra-rapide par fibre optique avec Telehaiti inclus
@@ -44,14 +44,14 @@ export default function InternetFixe() {
               price="70"
               subtitle="150Mbps"
               features={[
-                "Control your entertainment at home with ease. Connect multiple devices and still stream like a pro.",
-                "TCA not included",
-                "Unlimited Data",
-                "Get free installation with 3 months in advance",
-                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
-                "Save up to 10% with your credit card on file"
+                "Contrôlez votre divertissement à domicile en toute simplicité. Connectez plusieurs appareils et diffusez comme un pro.",
+                "TCA non inclus",
+                "Données illimitées",
+                "Installation gratuite avec 3 mois d'avance",
+                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
+                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
-              ctaLabel="Talk to an Agent"
+              ctaLabel="Parler à un agent"
               ctaHref="/contact"
               data-testid="card-plan-fiber-pro"
             />
@@ -62,14 +62,14 @@ export default function InternetFixe() {
               badge="Recommandé"
               highlighted
               features={[
-                "Connected home? No problem. We got you covered. The best all around internet connection in the market.",
-                "TCA not included",
-                "Unlimited Data",
-                "Get free installation with 3 months in advance",
-                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
-                "Save up to 10% with your credit card on file"
+                "Maison connectée ? Aucun problème. Nous vous couvrons. La meilleure connexion Internet tout-en-un sur le marché.",
+                "TCA non inclus",
+                "Données illimitées",
+                "Installation gratuite avec 3 mois d'avance",
+                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
+                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
-              ctaLabel="Talk to an Agent"
+              ctaLabel="Parler à un agent"
               ctaHref="/contact"
               data-testid="card-plan-fiber-advance"
             />
@@ -78,14 +78,14 @@ export default function InternetFixe() {
               price="200"
               subtitle="400Mbps"
               features={[
-                "At home or at your office, experience blazing speed. Best connection for home-based business.",
-                "TCA not included",
-                "Unlimited Data",
-                "Get free installation with 3 months in advance",
-                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
-                "Save up to 10% with your credit card on file"
+                "À la maison ou au bureau, profitez d'une vitesse fulgurante. Meilleure connexion pour les entreprises à domicile.",
+                "TCA non inclus",
+                "Données illimitées",
+                "Installation gratuite avec 3 mois d'avance",
+                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
+                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
-              ctaLabel="Talk to an Agent"
+              ctaLabel="Parler à un agent"
               ctaHref="/contact"
               data-testid="card-plan-fiber-biz"
             />
@@ -98,75 +98,75 @@ export default function InternetFixe() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <Card className="hover-elevate">
               <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Pro - Plan features</h3>
+                <h3 className="text-2xl font-bold mb-6">Pro - Caractéristiques du plan</h3>
                 <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Get up to 50Mbps upload with no data cap</li>
-                  <li>• 2 year price guarantee</li>
-                  <li>• Telehaiti plan Go included</li>
+                  <li>• Jusqu'à 50Mbps en téléversement sans limite de données</li>
+                  <li>• Garantie de prix de 2 ans</li>
+                  <li>• Plan Telehaiti Go inclus</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Best usage</h4>
+                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
                 <ul className="space-y-2 text-muted-foreground mb-6">
-                  <li>• Smooth 4K video streaming</li>
-                  <li>• Fast online gaming</li>
-                  <li>• Large file downloads and uploads</li>
-                  <li>• Multiple device connectivity</li>
+                  <li>• Streaming vidéo 4K fluide</li>
+                  <li>• Jeux en ligne rapides</li>
+                  <li>• Téléchargements et téléversements de gros fichiers</li>
+                  <li>• Connectivité multi-appareils</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Comes with</h4>
+                <h4 className="font-bold text-lg mb-3">Inclus avec</h4>
                 <ul className="space-y-2 text-muted-foreground">
-                  <li>• Free Telehaiti Everywhere</li>
-                  <li>• 50% OFF on third service</li>
-                  <li>• *Free install</li>
-                  <li>• VIP support</li>
+                  <li>• Telehaiti Everywhere gratuit</li>
+                  <li>• 50% de réduction sur le 3e service</li>
+                  <li>• *Installation gratuite</li>
+                  <li>• Support VIP</li>
                 </ul>
               </CardContent>
             </Card>
 
             <Card className="hover-elevate">
               <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Advance - Plan features</h3>
+                <h3 className="text-2xl font-bold mb-6">Advance - Caractéristiques du plan</h3>
                 <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Get up to 75Mbps upload with no data cap</li>
-                  <li>• 2 year price guarantee</li>
-                  <li>• Telehaiti plan Flex included</li>
+                  <li>• Jusqu'à 75Mbps en téléversement sans limite de données</li>
+                  <li>• Garantie de prix de 2 ans</li>
+                  <li>• Plan Telehaiti Flex inclus</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Best usage</h4>
+                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
                 <ul className="space-y-2 text-muted-foreground mb-6">
-                  <li>• Video conferencing and remote work</li>
-                  <li>• Seamless video conferencing</li>
-                  <li>• Rapid large file transfers</li>
-                  <li>• Reliable home automation and IoT devices</li>
+                  <li>• Vidéoconférence et télétravail</li>
+                  <li>• Vidéoconférence sans interruption</li>
+                  <li>• Transferts rapides de gros fichiers</li>
+                  <li>• Domotique fiable et appareils IoT</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Comes with</h4>
+                <h4 className="font-bold text-lg mb-3">Inclus avec</h4>
                 <ul className="space-y-2 text-muted-foreground">
-                  <li>• Free Telehaiti Everywhere</li>
-                  <li>• 50% OFF on third service</li>
-                  <li>• *Free install</li>
-                  <li>• VIP support</li>
+                  <li>• Telehaiti Everywhere gratuit</li>
+                  <li>• 50% de réduction sur le 3e service</li>
+                  <li>• *Installation gratuite</li>
+                  <li>• Support VIP</li>
                 </ul>
               </CardContent>
             </Card>
 
             <Card className="hover-elevate">
               <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Biz - Plan features</h3>
+                <h3 className="text-2xl font-bold mb-6">Biz - Caractéristiques du plan</h3>
                 <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Get up to 100Mbps upload with no data cap</li>
-                  <li>• 2 year price guarantee</li>
-                  <li>• Telehaiti plan Best included</li>
+                  <li>• Jusqu'à 100Mbps en téléversement sans limite de données</li>
+                  <li>• Garantie de prix de 2 ans</li>
+                  <li>• Plan Telehaiti Best inclus</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Best usage</h4>
+                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
                 <ul className="space-y-2 text-muted-foreground mb-6">
-                  <li>• Ultra-HD 4K/8K streaming</li>
-                  <li>• Remote work and video conferencing</li>
-                  <li>• Hosting web servers</li>
-                  <li>• Real-time data analytics</li>
+                  <li>• Streaming Ultra-HD 4K/8K</li>
+                  <li>• Télétravail et vidéoconférence</li>
+                  <li>• Hébergement de serveurs web</li>
+                  <li>• Analyse de données en temps réel</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Comes with</h4>
+                <h4 className="font-bold text-lg mb-3">Inclus avec</h4>
                 <ul className="space-y-2 text-muted-foreground">
-                  <li>• Free Telehaiti Everywhere</li>
-                  <li>• 50% OFF on third service</li>
-                  <li>• *Free install</li>
-                  <li>• VIP support</li>
+                  <li>• Telehaiti Everywhere gratuit</li>
+                  <li>• 50% de réduction sur le 3e service</li>
+                  <li>• *Installation gratuite</li>
+                  <li>• Support VIP</li>
                 </ul>
               </CardContent>
             </Card>
@@ -190,17 +190,17 @@ export default function InternetFixe() {
               name="Basic"
               price="60"
               subtitle="30Mbps"
-              badge="Best value"
+              badge="Meilleur rapport qualité-prix"
               highlighted
               features={[
-                "Connected home? No problem. We've got you covered. The best all-around internet connection on the market.",
-                "TCA not included",
-                "Unlimited Data",
-                "Receive complimentary installation with a 3-month advance payment",
-                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
-                "Save up to 10% with your credit card on file"
+                "Maison connectée ? Aucun problème. Nous vous couvrons. La meilleure connexion Internet tout-en-un sur le marché.",
+                "TCA non inclus",
+                "Données illimitées",
+                "Installation gratuite avec paiement anticipé de 3 mois",
+                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
+                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
-              ctaLabel="Talk to an Agent"
+              ctaLabel="Parler à un agent"
               ctaHref="/contact"
               data-testid="card-plan-airfiber-basic"
             />
@@ -209,14 +209,14 @@ export default function InternetFixe() {
               price="75.90"
               subtitle="50Mbps"
               features={[
-                "Connected home? No problem. We've got you covered. The best all-around internet connection on the market.",
-                "TCA not included",
-                "Unlimited Data",
-                "Receive complimentary installation with a 3-month advance payment",
-                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
-                "Save up to 10% with your credit card on file"
+                "Maison connectée ? Aucun problème. Nous vous couvrons. La meilleure connexion Internet tout-en-un sur le marché.",
+                "TCA non inclus",
+                "Données illimitées",
+                "Installation gratuite avec paiement anticipé de 3 mois",
+                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
+                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
-              ctaLabel="Talk to an Agent"
+              ctaLabel="Parler à un agent"
               ctaHref="/contact"
               data-testid="card-plan-airfiber-access"
             />
@@ -225,14 +225,14 @@ export default function InternetFixe() {
               price="163.90"
               subtitle="125Mbps"
               features={[
-                "Control your entertainment at home with ease. Connect multiple devices and still stream like a pro.",
-                "TCA not included",
-                "Unlimited Data",
-                "Receive complimentary installation with a 3-month advance payment",
-                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
-                "Save up to 10% with your credit card on file"
+                "Contrôlez votre divertissement à domicile en toute simplicité. Connectez plusieurs appareils et diffusez comme un pro.",
+                "TCA non inclus",
+                "Données illimitées",
+                "Installation gratuite avec paiement anticipé de 3 mois",
+                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
+                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
-              ctaLabel="Talk to an Agent"
+              ctaLabel="Parler à un agent"
               ctaHref="/contact"
               data-testid="card-plan-airfiber-streaming"
             />
@@ -299,7 +299,7 @@ export default function InternetFixe() {
               <CardContent className="p-10">
                 <img
                   src={routerImage}
-                  alt="Mesh WiFi System"
+                  alt="Système Mesh WiFi"
                   className="w-full h-64 object-contain mb-8"
                 />
                 <h3 className="text-2xl font-bold mb-4">Pourquoi choisir Mesh WiFi?</h3>
