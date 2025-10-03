@@ -5,7 +5,9 @@ import PricingCard from "@/components/PricingCard";
 import FeatureSection from "@/components/FeatureSection";
 import DealCard from "@/components/DealCard";
 import Footer from "@/components/Footer";
-import { Wifi, Smartphone, Tv, Building2, Zap, Shield, Clock, Headphones, WifiIcon, TrendingUp } from "lucide-react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Wifi, Smartphone, Tv, Building2, Zap, Shield, Clock, Headphones, WifiIcon, TrendingUp, Radio, Globe, ShieldCheck, Server, Network, Cable } from "lucide-react";
 import heroImage from '@assets/generated_images/Haitian_family_using_devices_fd6f8be7.png';
 import fiberImage from '@assets/generated_images/Fiber_optic_cables_glowing_10bfe084.png';
 import mobileImage from '@assets/generated_images/Smartphone_with_Haiti_landscape_d85a1e88.png';
@@ -19,65 +21,65 @@ export default function Home() {
       <Navigation />
       
       <Hero
-        badge="Limited Offer"
-        title="The Fastest Internet in Haiti"
-        subtitle="Up to 1 Gbps with TV Télehaiti included. Free installation with 3 months payment in advance."
+        badge="Offre Limitée"
+        title="L'Internet le Plus Rapide en Haïti"
+        subtitle="Jusqu'à 1 Gbps avec TV Télehaiti incluse. Installation gratuite avec paiement 3 mois d'avance."
         primaryCta={{
-          label: "View Plans",
+          label: "Voir les Plans",
           href: "/internet"
         }}
         secondaryCta={{
-          label: "Check Coverage",
+          label: "Vérifier Couverture",
           href: "/couverture"
         }}
         imageSrc={heroImage}
-        imageAlt="Haitian family using Access Haiti internet"
+        imageAlt="Famille haïtienne utilisant internet Access Haiti"
       />
 
       <section className="py-24 bg-card">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Our Services
+              Nos Services
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Complete solutions for all your connectivity needs
+              Solutions complètes pour tous vos besoins de connectivité
             </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <ServiceCard
-              title="Fiber Internet"
-              description="Speeds up to 1 Gbps with TV included. Starting at $50/month."
+              title="Internet Fibre"
+              description="Vitesses jusqu'à 1 Gbps avec TV incluse. À partir de $50/mois."
               icon={Wifi}
-              ctaLabel="Explore"
+              ctaLabel="Explorer"
               ctaHref="/internet"
               imageSrc={fiberImage}
               accentColor="primary"
             />
             <ServiceCard
               title="Mobile 4G LTE"
-              description="Unlimited data with nationwide coverage. $39.99/month."
+              description="Données illimitées avec couverture nationale. $39.99/mois."
               icon={Smartphone}
-              ctaLabel="Explore"
+              ctaLabel="Explorer"
               ctaHref="/mobile"
               imageSrc={mobileImage}
               accentColor="chart-2"
             />
             <ServiceCard
               title="TV Télehaiti"
-              description="175+ HD channels. Stream anywhere. Starting at $5/month."
+              description="175+ chaînes HD. Streaming partout. À partir de $5/mois."
               icon={Tv}
-              ctaLabel="Explore"
+              ctaLabel="Explorer"
               ctaHref="/tv"
               imageSrc={tvImage}
               accentColor="chart-3"
             />
             <ServiceCard
-              title="Business Solutions"
-              description="Fixed IPs, cameras, private networks and dedicated support."
+              title="Solutions Affaires"
+              description="IP fixes, caméras, réseaux privés et support dédié."
               icon={Building2}
-              ctaLabel="Explore"
+              ctaLabel="Explorer"
               ctaHref="/affaires"
               imageSrc={businessImage}
               accentColor="primary"
@@ -86,126 +88,373 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Section: What Unlimited Really Means */}
       <section className="py-24 bg-background">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Popular Plans
+              Ce que signifie vraiment illimité
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Choose the perfect plan for your needs
+              Découvrez un monde de données illimitées et de mobilité, WiFi illimité et couverture TV, sur des appareils illimités.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <Card className="hover-elevate" data-testid="card-unlimited-fiber">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Zap className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="text-xl font-bold text-foreground mb-3">Fibre & Backup</h3>
+                <p className="text-muted-foreground">
+                  Internet fibre ultra-rapide avec solution de secours pour une connectivité garantie.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate" data-testid="card-unlimited-mobility">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-chart-2/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Smartphone className="w-8 h-8 text-chart-2" />
+                </div>
+                <h3 className="text-xl font-bold text-foreground mb-3">Mobilité</h3>
+                <p className="text-muted-foreground">
+                  Restez connecté partout en Haïti avec notre réseau 4G LTE national.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate" data-testid="card-unlimited-wifi">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-chart-3/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <WifiIcon className="w-8 h-8 text-chart-3" />
+                </div>
+                <h3 className="text-xl font-bold text-foreground mb-3">WiFi Avancé</h3>
+                <p className="text-muted-foreground">
+                  Couverture WiFi complète dans toute votre maison ou entreprise.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate" data-testid="card-unlimited-tv">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Tv className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="text-xl font-bold text-foreground mb-3">TV Partout</h3>
+                <p className="text-muted-foreground">
+                  Regardez vos émissions préférées sur n'importe quel appareil, n'importe où.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+
+          <div className="text-center mt-12">
+            <Button size="lg" asChild data-testid="button-go-unlimited">
+              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                Passer à l'Illimité
+              </a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-24 bg-card">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
+              Forfaits Populaires
+            </h2>
+            <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+              Choisissez le plan parfait pour vos besoins
             </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             <PricingCard
-              name="Fiber 100 Mbps"
+              name="Fibre 100 Mbps"
               price="50"
               features={[
-                "100 Mbps Internet",
-                "TV Télehaiti included (175+ HD channels)",
-                "Free basic WiFi",
-                "Unlimited data",
-                "Free installation*"
+                "Internet 100 Mbps",
+                "TV Télehaiti incluse (175+ chaînes HD)",
+                "WiFi de base gratuit",
+                "Données illimitées",
+                "Installation gratuite*"
               ]}
-              ctaLabel="Choose this plan"
-              ctaHref="/internet"
+              ctaLabel="Choisir ce plan"
+              ctaHref="https://wa.me/50939126000"
             />
             <PricingCard
               name="All-Access"
               price="69"
-              badge="Most Popular"
+              badge="Plus Populaire"
               highlighted
               features={[
-                "Fast Fiber Internet",
-                "Unlimited Mobile 4G LTE",
-                "175+ HD TV channels",
-                "Save 50% on 3rd service",
-                "VIP Support"
+                "Internet Fibre rapide",
+                "Mobile 4G LTE illimité",
+                "175+ chaînes TV HD",
+                "Économisez 50% sur 3e service",
+                "Support VIP"
               ]}
-              ctaLabel="Choose this plan"
-              ctaHref="/forfaits"
+              ctaLabel="Choisir ce plan"
+              ctaHref="https://wa.me/50939126000"
             />
             <PricingCard
               name="Mobile 4G LTE"
               price="39.99"
               features={[
-                "Unlimited 4G LTE data",
-                "Up to 8 connected devices",
-                "75 Mbps upload speed",
-                "Built-in backup battery",
-                "Nationwide coverage"
+                "Données illimitées 4G LTE",
+                "Jusqu'à 8 appareils connectés",
+                "Vitesse upload 75 Mbps",
+                "Batterie de secours intégrée",
+                "Couverture nationale"
               ]}
-              ctaLabel="Choose this plan"
-              ctaHref="/mobile"
+              ctaLabel="Choisir ce plan"
+              ctaHref="https://wa.me/50939126000"
             />
           </div>
         </div>
       </section>
 
+      {/* Section: Access Haiti Prepaid */}
+      <section className="py-24 bg-gradient-to-br from-primary/10 via-background to-chart-2/10">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
+                Access Haiti Prépayé
+              </h2>
+              <p className="text-2xl text-primary font-bold mb-4">
+                Le seul Internet Prépayé Illimité.
+              </p>
+              <p className="text-xl text-muted-foreground mb-4 italic">
+                San kontra, san bòdwo, san pwoblèm.
+              </p>
+              <p className="text-lg text-muted-foreground mb-8">
+                "Sans contrat, sans tracas, sans problème."
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button size="lg" asChild data-testid="button-prepaid-internet">
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                    Internet (Alèz)
+                  </a>
+                </Button>
+                <Button variant="outline" size="lg" asChild data-testid="button-prepaid-tv">
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                    Telehaiti
+                  </a>
+                </Button>
+              </div>
+            </div>
+            <div className="grid grid-cols-2 gap-4">
+              <Card className="hover-elevate">
+                <CardContent className="p-6">
+                  <Radio className="w-10 h-10 text-primary mb-3" />
+                  <h4 className="font-bold text-foreground mb-2">Aucun Contrat</h4>
+                  <p className="text-sm text-muted-foreground">Payez quand vous voulez</p>
+                </CardContent>
+              </Card>
+              <Card className="hover-elevate">
+                <CardContent className="p-6">
+                  <Zap className="w-10 h-10 text-primary mb-3" />
+                  <h4 className="font-bold text-foreground mb-2">Données Illimitées</h4>
+                  <p className="text-sm text-muted-foreground">Pas de limite de consommation</p>
+                </CardContent>
+              </Card>
+              <Card className="hover-elevate">
+                <CardContent className="p-6">
+                  <WifiIcon className="w-10 h-10 text-primary mb-3" />
+                  <h4 className="font-bold text-foreground mb-2">Installation Rapide</h4>
+                  <p className="text-sm text-muted-foreground">Activé en quelques heures</p>
+                </CardContent>
+              </Card>
+              <Card className="hover-elevate">
+                <CardContent className="p-6">
+                  <Shield className="w-10 h-10 text-primary mb-3" />
+                  <h4 className="font-bold text-foreground mb-2">Flexible</h4>
+                  <p className="text-sm text-muted-foreground">Arrêtez quand vous voulez</p>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <FeatureSection
-        title="Why Choose Access Haiti?"
-        subtitle="The best internet and mobile experience in Haiti"
+        title="Pourquoi Choisir Access Haiti?"
+        subtitle="La meilleure expérience internet et mobile en Haïti"
         features={[
           {
             icon: Zap,
-            title: "Ultra-Fast Speeds",
-            description: "Up to 1 Gbps download speed for all your needs."
+            title: "Vitesses Ultra-Rapides",
+            description: "Jusqu'à 1 Gbps de vitesse de téléchargement pour tous vos besoins."
           },
           {
             icon: Shield,
-            title: "Reliable Network",
-            description: "Redundant infrastructure with 24/7 proactive monitoring."
+            title: "Réseau Fiable",
+            description: "Infrastructure redondante avec surveillance proactive 24/7."
           },
           {
             icon: Clock,
-            title: "Quick Installation",
-            description: "Free installation within 48 hours with 3 months prepayment."
+            title: "Installation Rapide",
+            description: "Installation gratuite sous 48h avec paiement anticipé de 3 mois."
           },
           {
             icon: Headphones,
-            title: "VIP Support",
-            description: "Dedicated support team available to help you."
+            title: "Support VIP",
+            description: "Équipe de support dédiée disponible pour vous aider."
           },
           {
             icon: WifiIcon,
-            title: "Nationwide Coverage",
-            description: "4G LTE available everywhere in Haiti with unlimited data."
+            title: "Couverture Nationale",
+            description: "4G LTE disponible partout en Haïti avec données illimitées."
           },
           {
             icon: TrendingUp,
-            title: "No Contract",
-            description: "No long-term commitment. Cancel anytime you want."
+            title: "Sans Contrat",
+            description: "Aucun engagement à long terme. Annulez quand vous voulez."
           }
         ]}
       />
+
+      {/* Section: Network Security Consultation */}
+      <section className="py-24 bg-card">
+        <div className="max-w-6xl mx-auto px-6">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
+              Votre réseau est-il sécurisé ?
+            </h2>
+            <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
+              Planifiez une consultation gratuite avec notre expert en câblage et infrastructures réseau.
+            </p>
+            <Button size="lg" asChild data-testid="button-contact-expert">
+              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                Contacter un Expert
+              </a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Section: Business Solutions */}
+      <section className="py-24 bg-background">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
+              Solutions Entreprise
+            </h2>
+            <p className="text-xl text-muted-foreground">
+              Des services professionnels pour votre réussite
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <Card className="hover-elevate" data-testid="card-broadband">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                  <Cable className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="text-xl font-bold text-foreground mb-3">
+                  Connexion Haut Débit
+                </h3>
+                <p className="text-muted-foreground mb-6">
+                  Découvrez un internet fibre ultra-rapide et fiable pour une connectivité sans faille.
+                </p>
+                <Button variant="outline" size="sm" asChild data-testid="button-learn-broadband">
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                    En savoir plus
+                  </a>
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate" data-testid="card-business-continuity">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-chart-2/10 rounded-full flex items-center justify-center mb-4">
+                  <ShieldCheck className="w-8 h-8 text-chart-2" />
+                </div>
+                <h3 className="text-xl font-bold text-foreground mb-3">
+                  Continuité des Activités
+                </h3>
+                <p className="text-muted-foreground mb-6">
+                  Assurez des opérations sans interruption et minimisez les temps d'arrêt avec nos solutions robustes.
+                </p>
+                <Button variant="outline" size="sm" asChild data-testid="button-learn-continuity">
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                    En savoir plus
+                  </a>
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate" data-testid="card-managed-it">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-chart-3/10 rounded-full flex items-center justify-center mb-4">
+                  <Server className="w-8 h-8 text-chart-3" />
+                </div>
+                <h3 className="text-xl font-bold text-foreground mb-3">
+                  Services IT Gérés
+                </h3>
+                <p className="text-muted-foreground mb-6">
+                  Maximisez l'efficacité et minimisez les problèmes IT avec nos solutions gérées par des experts.
+                </p>
+                <Button variant="outline" size="sm" asChild data-testid="button-learn-managed-it">
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                    En savoir plus
+                  </a>
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate" data-testid="card-network-security">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                  <Network className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="text-xl font-bold text-foreground mb-3">
+                  Sécurité Réseau
+                </h3>
+                <p className="text-muted-foreground mb-6">
+                  Protégez vos actifs numériques avec nos solutions de sécurité réseau robustes et complètes.
+                </p>
+                <Button variant="outline" size="sm" asChild data-testid="button-learn-security">
+                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                    En savoir plus
+                  </a>
+                </Button>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
 
       <section className="py-24 bg-card">
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Special Offers
+              Offres Spéciales
             </h2>
             <p className="text-xl text-muted-foreground">
-              Take advantage of our limited promotions
+              Profitez de nos promotions limitées
             </p>
           </div>
           
           <div className="space-y-6">
             <DealCard
-              badge="Limited Offer"
-              title="Free Installation"
-              description="Get free installation of your fiber internet with 3 months payment in advance. Save up to $100."
-              ctaLabel="Get this offer"
-              ctaHref="/promotions"
+              badge="Offre Limitée"
+              title="Installation Gratuite"
+              description="Obtenez l'installation gratuite de votre internet fibre avec un paiement anticipé de 3 mois. Économisez jusqu'à $100."
+              ctaLabel="Profiter de l'offre"
+              ctaHref="https://wa.me/50939126000"
               imageSrc={routerImage}
             />
             <DealCard
-              badge="Save Big"
-              title="Pay 6 Months, Get 1 Month Free"
-              description="Save the equivalent of a full month by paying 6 months in advance. Valid on all our internet and mobile plans."
-              ctaLabel="Learn more"
-              ctaHref="/promotions"
+              badge="Économisez Gros"
+              title="Payez 6 Mois, Obtenez 1 Mois Gratuit"
+              description="Économisez l'équivalent d'un mois complet en payant 6 mois d'avance. Valable sur tous nos plans internet et mobile."
+              ctaLabel="En savoir plus"
+              ctaHref="https://wa.me/50939126000"
             />
           </div>
         </div>

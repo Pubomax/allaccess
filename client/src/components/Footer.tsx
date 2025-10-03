@@ -4,22 +4,22 @@ import { Phone, Mail, MapPin } from "lucide-react";
 export default function Footer() {
   const footerLinks = {
     services: [
-      { label: "Fiber Internet", href: "/internet" },
+      { label: "Internet Fibre", href: "/internet" },
       { label: "Mobile 4G LTE", href: "/mobile" },
       { label: "TV Télehaiti", href: "/tv" },
-      { label: "Business Solutions", href: "/affaires" },
+      { label: "Solutions d'Affaires", href: "/affaires" },
     ],
     support: [
-      { label: "Check Coverage", href: "/couverture" },
+      { label: "Vérifier Couverture", href: "/couverture" },
       { label: "Contact", href: "/contact" },
       { label: "Support", href: "/support" },
       { label: "FAQ", href: "/faq" },
     ],
     company: [
-      { label: "About", href: "/about" },
+      { label: "À Propos", href: "/about" },
       { label: "Promotions", href: "/promotions" },
-      { label: "Careers", href: "/careers" },
-      { label: "Press", href: "/press" },
+      { label: "Carrières", href: "/careers" },
+      { label: "Presse", href: "/press" },
     ],
   };
 
@@ -32,7 +32,7 @@ export default function Footer() {
               ACCESS <span className="text-foreground">HAITI</span>
             </h3>
             <p className="text-muted-foreground mb-6">
-              The fastest fiber internet in Haiti. Connect to excellence.
+              L'internet fibre le plus rapide en Haïti. Connectez-vous à l'excellence.
             </p>
             <div className="space-y-3">
               <div className="flex items-center gap-2 text-sm text-foreground">
@@ -83,7 +83,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-bold text-foreground mb-4">Company</h4>
+            <h4 className="font-bold text-foreground mb-4">Entreprise</h4>
             <ul className="space-y-3">
               {footerLinks.company.map((link) => (
                 <li key={link.href}>
@@ -101,17 +101,17 @@ export default function Footer() {
         <div className="pt-8 border-t border-border">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-sm text-muted-foreground">
-              © 2025 Access Haiti. All rights reserved.
+              © 2025 Access Haiti. Tous droits réservés.
             </p>
             <div className="flex gap-6">
               <Link href="/privacy">
                 <span className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Privacy
+                  Confidentialité
                 </span>
               </Link>
               <Link href="/terms">
                 <span className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Terms
+                  Conditions
                 </span>
               </Link>
             </div>
