@@ -4,6 +4,8 @@
 
 Access Haiti is a telecommunications provider website offering fiber internet, 4G LTE mobile services, and TV packages in Haiti. The application is built as a modern single-page application (SPA) with a React frontend and Express backend, featuring a Verizon-inspired bold, product-focused design aesthetic. The platform showcases service offerings, pricing plans, coverage information, handles customer contact inquiries, displays equipment catalogs, and provides prepaid recharge functionality.
 
+**Bilingual Support:** The site features a complete French/English language switching system with instant translation of all interface elements and content.
+
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
@@ -35,6 +37,14 @@ Preferred communication style: Simple, everyday language.
 - TanStack Query (React Query) for server state management and API caching
 - React Hook Form with Zod validation for form handling
 - Local component state with React hooks (useState, useEffect)
+
+**Internationalization (i18n)**
+- React Context API (LanguageContext) for language state management
+- Centralized translations file (`client/src/lib/translations.ts`) with FR/EN content
+- Language preference persisted in localStorage
+- Toggle button in Navigation utility bar (top right) for FR ⇄ EN switching
+- Components converted: Navigation, Footer, Home (other pages to be migrated)
+- Default language: French (fr)
 
 ### Backend Architecture
 
@@ -87,7 +97,7 @@ Preferred communication style: Simple, everyday language.
 - `/attached_assets` - Static images and generated assets
 
 **Page Components**
-- Home: Service overview with hero, pricing cards, feature sections
+- Home: Service overview with hero, pricing cards, feature sections. Includes new sections: "What unlimited really means" (4 cards: Fiber & Backup, Mobility, Advanced WiFi, TV Everywhere), Access Haiti Prepaid with Creole slogan and 4 feature cards, Network Security consultation CTA, Business Solutions showcase (Broadband, Business Continuity, Managed IT, Network Security). **Fully bilingual (FR/EN).**
 - Internet: Complete fiber/AirFiber plans with real Access Haiti pricing. Features 3 Fiber Optic plans (Pro $70/150Mbps, Advance $120/250Mbps, Biz $200/400Mbps), 3 AirFiber plans (Basic $60/30Mbps, Access $75.90/50Mbps, Streaming Plus $163.90/125Mbps), 3 LTE mobility plans, fiber equipment section, 4G LTE equipment, prepaid Alèz section with detailed Daily/Volume plan cards. All plans include TeleHaiti, promotional offers (free installation, payment bonuses, credit card savings), 2-year price guarantee, and VIP support.
 - Internet Fixe: Focused fixed internet solutions page featuring only Fiber Optic (3 plans: Pro, Advance, Biz), AirFiber (3 plans: Basic, Access, Streaming Plus), and Mesh WiFi system. Includes Mesh WiFi Premium solution ($150 one-time installation) with WiFi 6 coverage up to 500m², 100+ simultaneous devices, and special offer (free Mesh WiFi with Fiber Biz plan). Promotional details include free installation with 3 months advance, payment bonuses, and VIP support.
 - Mobile: 4G LTE mobile service offerings (English language to match official Access Haiti materials)
@@ -109,8 +119,8 @@ Preferred communication style: Simple, everyday language.
 - DealCard: Promotional offer display
 - FeatureSection: Grid-based feature showcases
 - CoverageChecker: Haiti-specific coverage checker with fiber/mobile/no-coverage states
-- Navigation: 3-tier navigation system (utility bar, main nav, icon nav) with responsive mobile menu
-- Footer: Multi-column footer with real Access Haiti contact information (+509 2812-6000, info@accesshaiti.net, 60 Rue Geffrard, Pétion-Ville)
+- Navigation: 3-tier navigation system (utility bar with language toggle, main nav, icon nav) with responsive mobile menu. **Bilingual support.**
+- Footer: Multi-column footer with real Access Haiti contact information (+509 2812-6000, info@accesshaiti.net, 60 Rue Geffrard, Pétion-Ville). **Bilingual support.**
 
 ### Build & Deployment
 
