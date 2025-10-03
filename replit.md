@@ -111,6 +111,7 @@ Preferred communication style: Simple, everyday language.
 - Equipements: Device catalog (routers, phones, hotspots, TV decoders)
 - TopUp: Recharge/prepaid top-up page with online payment flow and store locations
 - Illimité: Unlimited fiber bundles combining internet, TV, and mobile hotspot services
+- Magasins (/magasins, /stores): Store locator page featuring 18 Access Haiti locations across 6 regions (Pétion-Ville, Port-au-Prince, Artibonite, Nord, Ouest, Sud). Includes real-time search functionality, Google Maps integration, contact details (phone, email, hours), and unique data-testid attributes for all elements. Each store identified by unique slug combining region+name+address for deterministic testing.
 
 **Reusable Components**
 - Hero: Full-width hero sections with CTAs (supports optional images with gradient fallback)
@@ -121,9 +122,9 @@ Preferred communication style: Simple, everyday language.
 - FeatureSection: Grid-based feature showcases
 - CoverageChecker: Haiti-specific coverage checker with fiber/mobile/no-coverage states
 - Navigation: 3-tier navigation system with responsive mobile menu. **Bilingual support.**
-  - **Utility bar** (top): Personal, Prepaid links + Language dropdown (FR/EN with flag icon) + Stores link
+  - **Utility bar** (top): Personal, Prepaid links + Language dropdown (FR/EN with flag icon) + **Nos Magasins** link (→ /magasins)
   - **Main navigation**: Internet, Télévision, **Entreprise** (/entreprise for B2B services), **Solutions Maison** (/solutions for home solutions), Équipements
-  - **Icon navigation**: Illimité, Mobilité, Internet Fixe, Bundle, Tele Haiti
+  - **Icon navigation**: Illimité, Mobilité, Internet Fixe, Bundle, **TV en direct** (→ https://portal.telehaiti.net, opens in new tab)
 - Footer: Multi-column footer with real Access Haiti contact information (+509 2812-6000, info@accesshaiti.net, 60 Rue Geffrard, Pétion-Ville). **Bilingual support.**
 
 ### Build & Deployment
