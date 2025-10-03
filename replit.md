@@ -46,6 +46,26 @@ Preferred communication style: Simple, everyday language.
 - Components converted: Navigation, Footer, Home, Entreprise (other pages to be migrated)
 - Default language: French (fr)
 
+**WhatsApp Integration & CTAs**
+- Comprehensive WhatsApp contact system with 115+ context-specific pre-filled messages across the entire application
+- WhatsApp number: +509 3912-6000 (`https://wa.me/50939126000`)
+- Each CTA includes a pre-filled message tailored to the specific service, plan, or feature being promoted
+- Message format: "Bonjour, je suis intéressé(e) par [SERVICE SPÉCIFIQUE] d'Access Haiti."
+- URL encoding: %2C (comma), %20 (space), %C3%A9 (é), %C3%AA (ê), %25 (percent)
+- **Personalized messages by context:**
+  - Fiber plans: Includes plan name, speed, and price (e.g., "Fiber Optic Pro 150Mbps à 70$")
+  - Mobile plans: Includes LTE plan details and pricing
+  - TV packages: Includes channel count and pricing (HTG or USD)
+  - Bundles: Includes combined service details (e.g., "bundle Home Pro Go (150Mbps+94ch) à 70$")
+  - Equipment: Specific device names (routers, hotspots, decoders)
+  - Business services: Professional services (cameras, VoIP, network security, cabling)
+  - Promotions: Specific offer details (installation gratuite, payment bonuses)
+  - Store inquiries: Location-specific interest messages
+  - Coverage notifications: Request for fiber/mobile availability updates
+  - Support: General help requests and technical support
+- BundleCard component accepts customizable `whatsappUrl` prop for flexible message customization
+- All interactive CTAs have unique `data-testid` attributes for testing
+
 ### Backend Architecture
 
 **Server Framework**
