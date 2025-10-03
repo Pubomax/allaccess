@@ -34,7 +34,7 @@ export default function Navigation() {
 
   const mainNavActions = [
     { label: "TV en direct", path: "/tv", variant: "default" as const },
-    { label: "Top up", path: "/topup" },
+    { label: "Recharge", path: "/topup" },
   ];
 
   const supportMenuItems = [
@@ -301,7 +301,7 @@ export default function Navigation() {
             {/* Actions Mobile */}
             <div className="space-y-2">
               <Button variant="default" className="w-full" asChild>
-                <Link href="/topup" onClick={() => setIsMenuOpen(false)}>Top up</Link>
+                <Link href="/topup" onClick={() => setIsMenuOpen(false)}>Recharge</Link>
               </Button>
             </div>
           </div>
