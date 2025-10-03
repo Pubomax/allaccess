@@ -15,21 +15,21 @@ export default function Bundle() {
       speed: "150Mbps",
       channels: "+ 94 chaînes",
       description: "Commencez avec notre forfait d'entrée de gamme. Profitez de la meilleure télévision et Internet des Caraïbes.",
-      price: "70",
-      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Pro%20Go%20(150Mbps%2B94ch)%20%C3%A0%2070%24%20d'Access%20Haiti.",
+      price: "77",
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Pro%20Go%20(150Mbps%2B94ch)%20%C3%A0%2077%24%20d'Access%20Haiti.",
       features: [
         "Données illimitées",
         "Installation gratuite avec paiement de 3 mois d'avance.",
         "Payez 6 mois et recevez 1 mois gratuit, payez 12 mois et recevez 2 mois gratuits.",
         "Économisez jusqu'à 10% avec votre carte de crédit enregistrée.",
-        "Jusqu'à 25Mbps en téléversement sans limite de données.",
+        "Jusqu'à 50Mbps en téléversement sans limite de données.",
         "Garantie de prix de 2 ans."
       ],
       bestUsage: [
-        "Streaming Ultra-HD 4K/8K",
-        "Télétravail et visioconférence",
-        "Hébergement de serveurs web",
-        "Analytique de données en temps réel : Traitez et analysez de grandes quantités de données en temps réel, permettant une prise de décision plus rapide et éclairée."
+        "Streaming vidéo 4K fluide",
+        "Jeux en ligne rapides",
+        "Téléchargements et téléversements de fichiers volumineux",
+        "Connectivité multi-appareils : Connectez et utilisez facilement plusieurs appareils simultanément"
       ],
       bundleSavings: [
         "Économisez $10/mois avec remise forfait",
@@ -41,20 +41,20 @@ export default function Bundle() {
       ]
     },
     {
-      name: "Home Advance Flex",
+      name: "Home Advanced Flex",
       speed: "250Mbps",
       channels: "+ 126 chaînes",
       description: "Meilleure combinaison de vitesse Internet et de chaînes pour utilisateurs avancés. Connectez vos appareils intelligents sans vous soucier de la qualité d'image.",
-      price: "120",
+      price: "132",
       badge: "Populaire",
       highlighted: true,
-      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Advance%20Flex%20(250Mbps%2B126ch)%20%C3%A0%20120%24%20d'Access%20Haiti.",
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Advanced%20Flex%20(250Mbps%2B126ch)%20%C3%A0%20132%24%20d'Access%20Haiti.",
       features: [
         "Données illimitées",
         "Installation gratuite avec paiement de 3 mois d'avance.",
         "Payez 6 mois et recevez 1 mois gratuit, payez 12 mois et recevez 2 mois gratuits.",
         "Économisez jusqu'à 10% avec votre carte de crédit enregistrée.",
-        "Jusqu'à 30Mbps en téléversement sans limite de données.",
+        "Jusqu'à 75Mbps en téléversement sans limite de données.",
         "Garantie de prix de 2 ans."
       ],
       bestUsage: [
@@ -73,25 +73,25 @@ export default function Bundle() {
       ]
     },
     {
-      name: "Home Biz Premier",
+      name: "Fiber Biz Premier",
       speed: "400Mbps",
       channels: "+ 138 chaînes",
-      description: "Profitez de l'illimité : vitesse fibre fulgurante jusqu'à 30Mbps, toutes les chaînes locales et internationales plus stations radio gratuites.",
-      price: "200",
-      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Biz%20Premier%20(400Mbps%2B138ch)%20%C3%A0%20200%24%20d'Access%20Haiti.",
+      description: "Profitez de l'illimité : vitesse fibre fulgurante jusqu'à 100Mbps, toutes les chaînes locales et internationales plus stations radio gratuites.",
+      price: "220",
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Fiber%20Biz%20Premier%20(400Mbps%2B138ch)%20%C3%A0%20220%24%20d'Access%20Haiti.",
       features: [
         "Données illimitées",
         "Installation gratuite avec paiement de 3 mois d'avance.",
         "Payez 6 mois et recevez 1 mois gratuit, payez 12 mois et recevez 2 mois gratuits.",
         "Économisez jusqu'à 10% avec votre carte de crédit enregistrée.",
-        "Jusqu'à 75Mbps en téléversement sans limite de données.",
+        "Jusqu'à 100Mbps en téléversement sans limite de données.",
         "Garantie de prix de 2 ans."
       ],
       bestUsage: [
-        "Streaming vidéo 4K fluide",
-        "Jeux en ligne rapides",
-        "Téléchargements et téléversements de fichiers volumineux",
-        "Connectivité multi-appareils : Connectez et utilisez facilement plusieurs appareils simultanément"
+        "Streaming Ultra-HD 4K/8K",
+        "Télétravail et visioconférence",
+        "Hébergement de serveurs web",
+        "Analytique de données en temps réel : Traitez et analysez de grandes quantités de données en temps réel, permettant une prise de décision plus rapide et éclairée."
       ],
       bundleSavings: [
         "Économisez $54/mois avec remise forfait",
