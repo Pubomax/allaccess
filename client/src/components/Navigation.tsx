@@ -18,7 +18,6 @@ export default function Navigation() {
 
   const utilityLinksLeft = [
     { label: t('nav.personal'), path: "/" },
-    { label: t('nav.business'), path: "/entreprise" },
     { label: t('nav.prepaid'), path: "/mobile" },
   ];
 
@@ -29,6 +28,7 @@ export default function Navigation() {
   const mainNavItems = [
     { label: t('nav.internet'), path: "/internet" },
     { label: t('nav.television'), path: "/tv" },
+    { label: t('nav.business'), path: "/entreprise" },
     { label: t('nav.solutions'), path: "/solutions" },
     { label: t('nav.equipment'), path: "/equipements" },
   ];
