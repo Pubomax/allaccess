@@ -187,10 +187,10 @@ export default function Stores() {
       
       <section className="py-24 bg-gradient-to-br from-primary/90 to-primary text-primary-foreground">
         <div className="max-w-7xl mx-auto px-6 text-center">
-          <h1 className="text-4xl lg:text-6xl font-bold mb-6">
+          <h1 className="text-4xl lg:text-6xl font-bold mb-6" data-testid="text-stores-title">
             Nos Magasins Access Haiti
           </h1>
-          <p className="text-xl mb-8 opacity-90 max-w-3xl mx-auto">
+          <p className="text-xl mb-8 opacity-90 max-w-3xl mx-auto" data-testid="text-stores-subtitle">
             Trouvez le magasin Access Haiti le plus proche de vous partout en Haïti
           </p>
           <div className="max-w-xl mx-auto">
@@ -231,7 +231,7 @@ export default function Stores() {
 
           {Object.entries(groupedStores).map(([region, regionStores]) => (
             <div key={region} className="mb-12">
-              <h2 className="text-3xl font-bold mb-6 text-foreground">{region}</h2>
+              <h2 className="text-3xl font-bold mb-6 text-foreground" data-testid={`heading-region-${region.toLowerCase().replace(/[^a-z0-9]/g, '-')}`}>{region}</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {regionStores.map((store, idx) => (
                   <Card key={idx} className="hover-elevate" data-testid={`card-store-${idx}`}>
@@ -304,7 +304,7 @@ export default function Stores() {
 
           {filteredStores.length === 0 && (
             <div className="text-center py-12">
-              <p className="text-xl text-muted-foreground">
+              <p className="text-xl text-muted-foreground" data-testid="text-no-stores-found">
                 Aucun magasin trouvé pour "{searchQuery}"
               </p>
             </div>
@@ -314,10 +314,10 @@ export default function Stores() {
 
       <section className="py-16 bg-card">
         <div className="max-w-5xl mx-auto px-6 text-center">
-          <h2 className="text-3xl lg:text-4xl font-bold mb-6">
+          <h2 className="text-3xl lg:text-4xl font-bold mb-6" data-testid="text-help-title">
             Besoin d'aide pour choisir un plan?
           </h2>
-          <p className="text-xl text-muted-foreground mb-8">
+          <p className="text-xl text-muted-foreground mb-8" data-testid="text-help-subtitle">
             Visitez l'un de nos magasins et nos experts vous conseilleront gratuitement
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
