@@ -15,25 +15,25 @@ export default function Navigation() {
   const [location] = useLocation();
 
   const utilityLinksLeft = [
-    { label: "Personnel", path: "/" },
-    { label: "Entreprise", path: "/solutions" },
-    { label: "Prépayé", path: "/mobile" },
+    { label: "Personal", path: "/" },
+    { label: "Business", path: "/solutions" },
+    { label: "Prepaid", path: "/mobile" },
   ];
 
   const utilityLinksRight = [
-    { label: "Langue", path: "/", icon: Globe, disabled: true },
-    { label: "Nos Magasins", path: "/contact", icon: MapPin },
+    { label: "Language", path: "/", icon: Globe, disabled: true },
+    { label: "Our Stores", path: "/contact", icon: MapPin },
   ];
 
   const mainNavItems = [
     { label: "Internet", path: "/internet" },
-    { label: "Télévision", path: "/tv" },
+    { label: "Television", path: "/tv" },
     { label: "Solutions", path: "/solutions" },
-    { label: "Équipements", path: "/equipements" },
+    { label: "Equipment", path: "/equipements" },
   ];
 
   const mainNavActions = [
-    { label: "TV en direct", path: "/tv", variant: "default" as const },
+    { label: "Live TV", path: "/tv", variant: "default" as const },
     { label: "Top up", path: "/topup" },
   ];
 
@@ -44,9 +44,9 @@ export default function Navigation() {
   ];
 
   const iconNavItems = [
-    { label: "Illimité", path: "/illimite", icon: Zap },
-    { label: "Mobilité", path: "/mobile", icon: Smartphone },
-    { label: "Internet Fixe", path: "/internet-fixe", icon: Wifi },
+    { label: "Unlimited", path: "/illimite", icon: Zap },
+    { label: "Mobility", path: "/mobile", icon: Smartphone },
+    { label: "Fixed Internet", path: "/internet-fixe", icon: Wifi },
     { label: "Bundle", path: "/bundle", icon: Package },
     { label: "Tele Haiti", path: "https://telehaiti.ht", icon: Tv2, external: true },
   ];
@@ -210,7 +210,7 @@ export default function Navigation() {
           <div className="px-6 py-4">
             {/* Utility Links Mobile */}
             <div className="mb-4 pb-4 border-b border-border">
-              <p className="text-xs font-semibold text-muted-foreground mb-2">ACCÈS RAPIDE</p>
+              <p className="text-xs font-semibold text-muted-foreground mb-2">QUICK ACCESS</p>
               <div className="space-y-2">
                 {utilityLinksLeft.map((item, idx) => (
                   <Link key={`mobile-utility-${idx}`} href={item.path}>
@@ -246,7 +246,7 @@ export default function Navigation() {
 
             {/* Icon Nav Mobile */}
             <div className="mb-4 pb-4 border-b border-border">
-              <p className="text-xs font-semibold text-muted-foreground mb-2">CATÉGORIES</p>
+              <p className="text-xs font-semibold text-muted-foreground mb-2">CATEGORIES</p>
               <div className="grid grid-cols-3 gap-3">
                 {iconNavItems.map((item, idx) => 
                   item.external ? (
