@@ -156,6 +156,71 @@ export const translations = {
     'home.deals.pay_6.title': 'Payez 6 Mois, Obtenez 1 Mois Gratuit',
     'home.deals.pay_6.desc': 'Économisez l\'équivalent d\'un mois complet en payant 6 mois d\'avance. Valable sur tous nos plans internet et mobile.',
     'home.deals.pay_6.cta': 'En savoir plus',
+
+    // Business/Entreprise Page
+    'business.hero.title': 'Sécurité, Infrastructure Réseau, Télécom, Internet : on s\'occupe de tout !',
+    'business.hero.subtitle': 'Besoin d\'un réseau solide, d\'une connexion ultra-rapide, ou d\'un système de sécurité performant ? Access Haiti vous équipe avec des solutions sur mesure : câblage réseau, Internet dédiée jusqu\'à 10 Gbps, téléphonie IP, VOIP, IP PBX, pare-feu, vidéosurveillance… tout ce qu\'il faut pour faire tourner votre entreprise à plein régime.',
+    'business.hero.cta': 'Parlez à un expert',
+
+    'business.services.title': 'Nos Solutions Entreprise',
+    'business.services.subtitle': 'Des services complets pour votre infrastructure',
+    
+    'business.services.cameras.title': 'Caméras de surveillance',
+    'business.services.cameras.desc': 'Systèmes de caméras de sécurité avancés avec surveillance à distance pour protéger vos actifs professionnels 24h/24 et 7j/7.',
+    'business.services.cameras.cta': 'Parlez à un agent',
+    
+    'business.services.voip.title': 'VoIP & IP Phone',
+    'business.services.voip.desc': 'Systèmes téléphoniques professionnels économiques et riches en fonctionnalités qui améliorent la communication tout en réduisant les dépenses.',
+    'business.services.voip.cta': 'Parlez à un agent',
+    
+    'business.services.firewall.title': 'Sécurité réseau et pare-feu',
+    'business.services.firewall.desc': 'Solutions de sécurité de niveau entreprise pour protéger votre réseau contre les cybermenaces et les accès non autorisés.',
+    'business.services.firewall.cta': 'Parlez à un expert',
+    
+    'business.services.internet.title': 'Internet professionnel dédié jusqu\'à 10 Gbit/s',
+    'business.services.internet.desc': 'Connectivité Internet haut débit fiable avec disponibilité garantie et bande passante dédiée pour les besoins de votre entreprise.',
+    'business.services.internet.cta': 'Voir les plans',
+    
+    'business.services.cabling.title': 'Câblage - Infrastructure réseau',
+    'business.services.cabling.desc': 'Installation de systèmes de câblage réseau hautes performances garantissant une connectivité fiable pour l\'ensemble de votre entreprise.',
+    'business.services.cabling.cta': 'Parlez à un expert',
+
+    'business.solutions.title': 'Des solutions sur mesure pour votre entreprise',
+    'business.solutions.subtitle': 'Nous comprenons que différentes entreprises ont des besoins différents',
+    
+    'business.solutions.small.title': 'Petites entreprises',
+    'business.solutions.small.desc': 'Solutions technologiques économiques conçues pour les entreprises disposant de ressources informatiques limitées, mais de grandes ambitions.',
+    'business.solutions.small.features': ['Forfaits abordables', 'Installation rapide', 'Systèmes faciles à gérer'],
+    'business.solutions.small.cta': 'Parlez à un agent',
+    
+    'business.solutions.medium.title': 'Moyennes entreprises',
+    'business.solutions.medium.desc': 'Des solutions évolutives qui évoluent avec votre entreprise, alliant performance et budget.',
+    'business.solutions.medium.features': ['Infrastructure évolutive', 'Sécurité renforcée', 'Assistance prioritaire'],
+    'business.solutions.medium.cta': 'Parlez à un agent',
+    
+    'business.solutions.large.title': 'Grandes entreprises',
+    'business.solutions.large.desc': 'Solutions professionnelles offrant une fiabilité, une sécurité et des performances optimales pour les opérations critiques.',
+    'business.solutions.large.features': ['Solutions personnalisées', 'Surveillance 24h/24 et 7j/7', 'Gestionnaire de compte dédié'],
+    'business.solutions.large.cta': 'Parlez à un agent',
+
+    'business.why.title': 'Pourquoi choisir nos services ?',
+    'business.why.subtitle': 'Parce que vous méritez le meilleur ! Expertise, réactivité et innovation sont au cœur de tout ce que nous faisons.',
+    'business.why.certified.title': 'Experts certifiés',
+    'business.why.certified.desc': 'Notre équipe détient des certifications de pointe pour garantir un service de qualité supérieure.',
+    'business.why.support.title': 'Support 24/7',
+    'business.why.support.desc': 'Notre équipe technique est disponible 24h/24 pour répondre à vos besoins.',
+    'business.why.response.title': 'Réponse rapide',
+    'business.why.response.desc': 'Nous servons des clients dans tout le pays avec des délais de réponse rapides.',
+
+    'business.cta.title': 'Sécurisez et Optimisez Votre Entreprise Dès Aujourd\'hui',
+    'business.cta.subtitle': 'Prenez rendez-vous avec nous pour une consultation gratuite et découvrez comment nos solutions peuvent sécuriser et optimiser votre infrastructure !',
+    'business.cta.specs': 'Envoyez vos spécifications',
+    'business.cta.whatsapp': 'Écrivez-nous',
+
+    'business.quote.title': 'Dites-nous ce dont vous avez besoin, on s\'occupe du reste !',
+    'business.quote.subtitle': 'Des experts à votre écoute pour sécuriser, connecter et faire évoluer votre entreprise',
+    'business.quote.desc': 'Vous avez un besoin spécifique en réseau, sécurité, téléphonie IP ou connectivité ? Chez Access Haiti, nous avons la solution ! Nous concevons des solutions sur mesure, rapides à déployer et adaptées à votre entreprise.',
+    'business.quote.cta_text': 'Parlez-nous de vos défis et recevez une proposition personnalisée gratuitement. Remplissez le formulaire dès maintenant et propulsez votre entreprise vers plus d\'efficacité !',
   },
   
   en: {
@@ -315,6 +380,71 @@ export const translations = {
     'home.deals.pay_6.title': 'Pay 6 Months, Get 1 Month Free',
     'home.deals.pay_6.desc': 'Save the equivalent of a full month by paying 6 months in advance. Valid on all our internet and mobile plans.',
     'home.deals.pay_6.cta': 'Learn more',
+
+    // Business/Entreprise Page
+    'business.hero.title': 'Security, Network Infrastructure, Telecom, Internet: we take care of everything!',
+    'business.hero.subtitle': 'Need a solid network, ultra-fast connection, or high-performance security system? Access Haiti equips you with custom solutions: network cabling, dedicated Internet up to 10 Gbps, IP telephony, VOIP, IP PBX, firewalls, video surveillance… everything you need to run your business at full capacity.',
+    'business.hero.cta': 'Talk to an expert',
+
+    'business.services.title': 'Our Business Solutions',
+    'business.services.subtitle': 'Complete services for your infrastructure',
+    
+    'business.services.cameras.title': 'Security Cameras',
+    'business.services.cameras.desc': 'Advanced security camera systems with remote monitoring to protect your business assets 24/7.',
+    'business.services.cameras.cta': 'Talk to an agent',
+    
+    'business.services.voip.title': 'VoIP & IP Phone',
+    'business.services.voip.desc': 'Cost-effective and feature-rich business telephone systems that enhance communication while reducing expenses.',
+    'business.services.voip.cta': 'Talk to an agent',
+    
+    'business.services.firewall.title': 'Network Security & Firewall',
+    'business.services.firewall.desc': 'Enterprise-grade security solutions to protect your network from cyber threats and unauthorized access.',
+    'business.services.firewall.cta': 'Talk to an expert',
+    
+    'business.services.internet.title': 'Dedicated Business Internet up to 10 Gbps',
+    'business.services.internet.desc': 'Reliable high-speed internet connectivity with guaranteed uptime and dedicated bandwidth for your business needs.',
+    'business.services.internet.cta': 'View plans',
+    
+    'business.services.cabling.title': 'Network Cabling - Infrastructure',
+    'business.services.cabling.desc': 'Installation of high-performance network cabling systems ensuring reliable connectivity throughout your business.',
+    'business.services.cabling.cta': 'Talk to an expert',
+
+    'business.solutions.title': 'Tailored solutions for your business',
+    'business.solutions.subtitle': 'We understand that different businesses have different needs',
+    
+    'business.solutions.small.title': 'Small Businesses',
+    'business.solutions.small.desc': 'Cost-effective technology solutions designed for businesses with limited IT resources but big ambitions.',
+    'business.solutions.small.features': ['Affordable packages', 'Fast installation', 'Easy-to-manage systems'],
+    'business.solutions.small.cta': 'Talk to an agent',
+    
+    'business.solutions.medium.title': 'Medium Businesses',
+    'business.solutions.medium.desc': 'Scalable solutions that grow with your business, balancing performance and budget.',
+    'business.solutions.medium.features': ['Scalable infrastructure', 'Enhanced security', 'Priority support'],
+    'business.solutions.medium.cta': 'Talk to an agent',
+    
+    'business.solutions.large.title': 'Large Enterprises',
+    'business.solutions.large.desc': 'Enterprise-grade solutions offering maximum reliability, security, and performance for critical operations.',
+    'business.solutions.large.features': ['Custom solutions', '24/7 monitoring', 'Dedicated account manager'],
+    'business.solutions.large.cta': 'Talk to an agent',
+
+    'business.why.title': 'Why choose our services?',
+    'business.why.subtitle': 'Because you deserve the best! Expertise, responsiveness and innovation are at the heart of everything we do.',
+    'business.why.certified.title': 'Certified Experts',
+    'business.why.certified.desc': 'Our team holds cutting-edge certifications to ensure top-quality service.',
+    'business.why.support.title': '24/7 Support',
+    'business.why.support.desc': 'Our technical team is available 24/7 to meet your needs.',
+    'business.why.response.title': 'Rapid Response',
+    'business.why.response.desc': 'We serve customers nationwide with fast response times.',
+
+    'business.cta.title': 'Secure and Optimize Your Business Today',
+    'business.cta.subtitle': 'Schedule a free consultation with us and discover how our solutions can secure and optimize your infrastructure!',
+    'business.cta.specs': 'Send your specifications',
+    'business.cta.whatsapp': 'Write to us',
+
+    'business.quote.title': 'Tell us what you need, we\'ll take care of the rest!',
+    'business.quote.subtitle': 'Experts listening to secure, connect and grow your business',
+    'business.quote.desc': 'Have a specific need for networking, security, IP telephony or connectivity? At Access Haiti, we have the solution! We design custom solutions, quick to deploy and adapted to your business.',
+    'business.quote.cta_text': 'Tell us about your challenges and receive a personalized proposal for free. Fill out the form now and propel your business to greater efficiency!',
   }
 };
 
