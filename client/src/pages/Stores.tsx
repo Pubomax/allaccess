@@ -21,6 +21,15 @@ interface Store {
 export default function Stores() {
   const [searchQuery, setSearchQuery] = useState("");
 
+  const slugify = (text: string) => {
+    return text
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  };
+
   const stores: Store[] = [
     {
       name: "Siège Principal",
@@ -231,73 +240,76 @@ export default function Stores() {
 
           {Object.entries(groupedStores).map(([region, regionStores]) => (
             <div key={region} className="mb-12">
-              <h2 className="text-3xl font-bold mb-6 text-foreground" data-testid={`heading-region-${region.toLowerCase().replace(/[^a-z0-9]/g, '-')}`}>{region}</h2>
+              <h2 className="text-3xl font-bold mb-6 text-foreground" data-testid={`heading-region-${slugify(region)}`}>{region}</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {regionStores.map((store, idx) => (
-                  <Card key={idx} className="hover-elevate" data-testid={`card-store-${idx}`}>
-                    <CardHeader>
-                      <CardTitle className="text-xl flex items-start gap-2">
-                        <MapPin className="w-5 h-5 text-primary flex-shrink-0 mt-1" />
-                        <span data-testid={`text-store-name-${idx}`}>{store.name}</span>
-                      </CardTitle>
-                    </CardHeader>
-                    <CardContent className="space-y-3">
-                      <div className="text-sm">
-                        <p className="font-medium text-foreground" data-testid={`text-store-address-${idx}`}>{store.address}</p>
-                        <p className="text-muted-foreground" data-testid={`text-store-city-${idx}`}>{store.city}</p>
-                      </div>
-                      
-                      {store.phone && (
-                        <div className="flex items-center gap-2 text-sm">
-                          <Phone className="w-4 h-4 text-primary flex-shrink-0" />
-                          <a 
-                            href={`tel:${store.phone.split('/')[0].trim()}`} 
-                            className="text-foreground hover:text-primary transition-colors"
-                            data-testid={`link-store-phone-${idx}`}
-                          >
-                            {store.phone}
-                          </a>
-                        </div>
-                      )}
-
-                      {store.email && (
+                {regionStores.map((store) => {
+                  const storeId = slugify(`${region}-${store.name}-${store.address}`);
+                  return (
+                    <Card key={storeId} className="hover-elevate" data-testid={`card-store-${storeId}`}>
+                      <CardHeader>
+                        <CardTitle className="text-xl flex items-start gap-2">
+                          <MapPin className="w-5 h-5 text-primary flex-shrink-0 mt-1" />
+                          <span data-testid={`text-store-name-${storeId}`}>{store.name}</span>
+                        </CardTitle>
+                      </CardHeader>
+                      <CardContent className="space-y-3">
                         <div className="text-sm">
-                          <a 
-                            href={`mailto:${store.email}`} 
-                            className="text-primary hover:underline"
-                            data-testid={`link-store-email-${idx}`}
-                          >
-                            {store.email}
-                          </a>
+                          <p className="font-medium text-foreground" data-testid={`text-store-address-${storeId}`}>{store.address}</p>
+                          <p className="text-muted-foreground" data-testid={`text-store-city-${storeId}`}>{store.city}</p>
                         </div>
-                      )}
+                        
+                        {store.phone && (
+                          <div className="flex items-center gap-2 text-sm">
+                            <Phone className="w-4 h-4 text-primary flex-shrink-0" />
+                            <a 
+                              href={`tel:${store.phone.split('/')[0].trim()}`} 
+                              className="text-foreground hover:text-primary transition-colors"
+                              data-testid={`link-store-phone-${storeId}`}
+                            >
+                              {store.phone}
+                            </a>
+                          </div>
+                        )}
 
-                      <div className="flex items-start gap-2 text-sm">
-                        <Clock className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" />
-                        <div>
-                          <p className="font-medium text-foreground" data-testid={`text-store-hours-${idx}`}>{store.hours}</p>
-                          <p className="text-muted-foreground" data-testid={`text-store-days-${idx}`}>{store.days}</p>
+                        {store.email && (
+                          <div className="text-sm">
+                            <a 
+                              href={`mailto:${store.email}`} 
+                              className="text-primary hover:underline"
+                              data-testid={`link-store-email-${storeId}`}
+                            >
+                              {store.email}
+                            </a>
+                          </div>
+                        )}
+
+                        <div className="flex items-start gap-2 text-sm">
+                          <Clock className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" />
+                          <div>
+                            <p className="font-medium text-foreground" data-testid={`text-store-hours-${storeId}`}>{store.hours}</p>
+                            <p className="text-muted-foreground" data-testid={`text-store-days-${storeId}`}>{store.days}</p>
+                          </div>
                         </div>
-                      </div>
 
-                      <Button 
-                        asChild 
-                        variant="outline" 
-                        className="w-full mt-4"
-                        data-testid={`button-directions-${idx}`}
-                      >
-                        <a 
-                          href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(store.address + ', ' + store.city)}`}
-                          target="_blank"
-                          rel="noopener noreferrer"
+                        <Button 
+                          asChild 
+                          variant="outline" 
+                          className="w-full mt-4"
+                          data-testid={`button-directions-${storeId}`}
                         >
-                          <MapPin className="w-4 h-4 mr-2" />
-                          Obtenir l'itinéraire
-                        </a>
-                      </Button>
-                    </CardContent>
-                  </Card>
-                ))}
+                          <a 
+                            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(store.address + ', ' + store.city)}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            <MapPin className="w-4 h-4 mr-2" />
+                            Obtenir l'itinéraire
+                          </a>
+                        </Button>
+                      </CardContent>
+                    </Card>
+                  );
+                })}
               </div>
             </div>
           ))}
