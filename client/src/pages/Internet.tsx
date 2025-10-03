@@ -44,7 +44,7 @@ export default function Internet() {
             <PricingCard
               name="Home Starter"
               price="55"
-              subtitle="100Mbps"
+              subtitle="100Mbps DL / 30Mbps UL"
               features={[
                 "Parfait pour débuter avec la fibre. Navigation fluide et streaming de qualité.",
                 "TCA non inclus",
@@ -60,7 +60,7 @@ export default function Internet() {
             <PricingCard
               name="Home Pro"
               price="77"
-              subtitle="150Mbps"
+              subtitle="150Mbps DL / 50Mbps UL"
               features={[
                 "Contrôlez votre divertissement à domicile avec facilité. Connectez plusieurs appareils et diffusez comme un pro.",
                 "TCA non inclus",
@@ -76,7 +76,7 @@ export default function Internet() {
             <PricingCard
               name="Home Advanced"
               price="132"
-              subtitle="250Mbps"
+              subtitle="250Mbps DL / 75Mbps UL"
               badge="Recommandé"
               highlighted
               features={[
@@ -94,7 +94,7 @@ export default function Internet() {
             <PricingCard
               name="Fiber Biz"
               price="220"
-              subtitle="400Mbps"
+              subtitle="400Mbps DL / 100Mbps UL"
               features={[
                 "À la maison ou au bureau, profitez d'une vitesse fulgurante. Meilleure connexion pour les entreprises à domicile.",
                 "TCA non inclus",
@@ -110,7 +110,7 @@ export default function Internet() {
             <PricingCard
               name="Fiber Biz Pro"
               price="330"
-              subtitle="600Mbps"
+              subtitle="600Mbps DL / 150Mbps UL"
               features={[
                 "Puissance professionnelle pour les entreprises exigeantes. Performances exceptionnelles garanties.",
                 "TCA non inclus",
@@ -126,7 +126,7 @@ export default function Internet() {
             <PricingCard
               name="Fiber Biz Advanced"
               price="550"
-              subtitle="1000Mbps"
+              subtitle="1000Mbps DL / 200Mbps UL"
               badge="Ultra Performance"
               features={[
                 "Le summum de la performance. 1 Gigabit pour les besoins les plus exigeants.",

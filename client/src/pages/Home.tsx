@@ -176,10 +176,10 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             <PricingCard
               name={t('home.plans.fiber_100.name') as string}
-              price="50"
+              price="55"
               features={t('home.plans.fiber_100.features') as string[]}
               ctaLabel={t('home.plans.choose') as string}
-              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20Fiber%20100Mbps%20%C3%A0%2050%24%20d'Access%20Haiti."
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20Fiber%20100Mbps%20%C3%A0%2055%24%20d'Access%20Haiti."
             />
             <PricingCard
               name={t('home.plans.all_access.name') as string}

@@ -43,14 +43,14 @@ export const translations = {
     // Home Page
     'home.hero.badge': 'Offre Limitée',
     'home.hero.title': "L'Internet le Plus Rapide en Haïti",
-    'home.hero.subtitle': "Jusqu'à 1 Gbps avec TV Télehaiti incluse. Installation gratuite avec paiement 3 mois d'avance.",
+    'home.hero.subtitle': "Fibre à partir de 55$/mois pour 100Mbps. Jusqu'à 1 Gbps disponible. TV Télehaiti incluse gratuite.",
     'home.hero.view_plans': 'Voir les Plans',
     'home.hero.check_coverage': 'Vérifier Couverture',
     
     'home.services.title': 'Nos Services',
     'home.services.subtitle': 'Solutions complètes pour tous vos besoins de connectivité',
     'home.services.fiber.title': 'Internet Fibre',
-    'home.services.fiber.desc': 'Vitesses jusqu\'à 1 Gbps avec TV incluse. À partir de $50/mois.',
+    'home.services.fiber.desc': 'Vitesses jusqu\'à 1 Gbps avec TV incluse. À partir de $55/mois.',
     'home.services.mobile.title': 'Mobile 4G LTE',
     'home.services.mobile.desc': 'Données illimitées avec couverture nationale. $39.99/mois.',
     'home.services.tv.title': 'TV Télehaiti',
@@ -267,14 +267,14 @@ export const translations = {
     // Home Page
     'home.hero.badge': 'Limited Offer',
     'home.hero.title': 'The Fastest Internet in Haiti',
-    'home.hero.subtitle': 'Up to 1 Gbps with TV Télehaiti included. Free installation with 3 months payment in advance.',
+    'home.hero.subtitle': 'Fiber starting at $55/month for 100Mbps. Up to 1 Gbps available. Free TV Télehaiti included.',
     'home.hero.view_plans': 'View Plans',
     'home.hero.check_coverage': 'Check Coverage',
     
     'home.services.title': 'Our Services',
     'home.services.subtitle': 'Complete solutions for all your connectivity needs',
     'home.services.fiber.title': 'Fiber Internet',
-    'home.services.fiber.desc': 'Speeds up to 1 Gbps with TV included. Starting at $50/month.',
+    'home.services.fiber.desc': 'Speeds up to 1 Gbps with TV included. Starting at $55/month.',
     'home.services.mobile.title': 'Mobile 4G LTE',
     'home.services.mobile.desc': 'Unlimited data with nationwide coverage. $39.99/month.',
     'home.services.tv.title': 'TV Télehaiti',
