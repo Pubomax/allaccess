@@ -19,65 +19,65 @@ export default function Home() {
       <Navigation />
       
       <Hero
-        badge="Offre Limitée"
-        title="L'Internet le Plus Rapide en Haïti"
-        subtitle="Jusqu'à 1 Gbps avec TV Télehaiti incluse. Installation gratuite avec paiement 3 mois d'avance."
+        badge="Limited Offer"
+        title="The Fastest Internet in Haiti"
+        subtitle="Up to 1 Gbps with TV Télehaiti included. Free installation with 3 months payment in advance."
         primaryCta={{
-          label: "Voir les Plans",
+          label: "View Plans",
           href: "/internet"
         }}
         secondaryCta={{
-          label: "Vérifier Couverture",
+          label: "Check Coverage",
           href: "/couverture"
         }}
         imageSrc={heroImage}
-        imageAlt="Famille haïtienne utilisant internet Access Haiti"
+        imageAlt="Haitian family using Access Haiti internet"
       />
 
       <section className="py-24 bg-card">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Nos Services
+              Our Services
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Solutions complètes pour tous vos besoins de connectivité
+              Complete solutions for all your connectivity needs
             </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <ServiceCard
-              title="Internet Fibre"
-              description="Vitesses jusqu'à 1 Gbps avec TV incluse. À partir de $50/mois."
+              title="Fiber Internet"
+              description="Speeds up to 1 Gbps with TV included. Starting at $50/month."
               icon={Wifi}
-              ctaLabel="Explorer"
+              ctaLabel="Explore"
               ctaHref="/internet"
               imageSrc={fiberImage}
               accentColor="primary"
             />
             <ServiceCard
               title="Mobile 4G LTE"
-              description="Données illimitées avec couverture nationale. $39.99/mois."
+              description="Unlimited data with nationwide coverage. $39.99/month."
               icon={Smartphone}
-              ctaLabel="Explorer"
+              ctaLabel="Explore"
               ctaHref="/mobile"
               imageSrc={mobileImage}
               accentColor="chart-2"
             />
             <ServiceCard
               title="TV Télehaiti"
-              description="175+ chaînes HD. Streaming partout. À partir de $5/mois."
+              description="175+ HD channels. Stream anywhere. Starting at $5/month."
               icon={Tv}
-              ctaLabel="Explorer"
+              ctaLabel="Explore"
               ctaHref="/tv"
               imageSrc={tvImage}
               accentColor="chart-3"
             />
             <ServiceCard
-              title="Solutions Affaires"
-              description="IP fixes, caméras, réseaux privés et support dédié."
+              title="Business Solutions"
+              description="Fixed IPs, cameras, private networks and dedicated support."
               icon={Building2}
-              ctaLabel="Explorer"
+              ctaLabel="Explore"
               ctaHref="/affaires"
               imageSrc={businessImage}
               accentColor="primary"
@@ -90,53 +90,53 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Forfaits Populaires
+              Popular Plans
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Choisissez le plan parfait pour vos besoins
+              Choose the perfect plan for your needs
             </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             <PricingCard
-              name="Fibre 100 Mbps"
+              name="Fiber 100 Mbps"
               price="50"
               features={[
-                "Internet 100 Mbps",
-                "TV Télehaiti incluse (175+ chaînes HD)",
-                "WiFi de base gratuit",
-                "Données illimitées",
-                "Installation gratuite*"
+                "100 Mbps Internet",
+                "TV Télehaiti included (175+ HD channels)",
+                "Free basic WiFi",
+                "Unlimited data",
+                "Free installation*"
               ]}
-              ctaLabel="Choisir ce plan"
+              ctaLabel="Choose this plan"
               ctaHref="/internet"
             />
             <PricingCard
               name="All-Access"
               price="69"
-              badge="Plus Populaire"
+              badge="Most Popular"
               highlighted
               features={[
-                "Internet Fibre rapide",
-                "Mobile 4G LTE illimité",
-                "175+ chaînes TV HD",
-                "Économisez 50% sur 3e service",
-                "Support VIP"
+                "Fast Fiber Internet",
+                "Unlimited Mobile 4G LTE",
+                "175+ HD TV channels",
+                "Save 50% on 3rd service",
+                "VIP Support"
               ]}
-              ctaLabel="Choisir ce plan"
+              ctaLabel="Choose this plan"
               ctaHref="/forfaits"
             />
             <PricingCard
               name="Mobile 4G LTE"
               price="39.99"
               features={[
-                "Données illimitées 4G LTE",
-                "Jusqu'à 8 appareils connectés",
-                "Vitesse upload 75 Mbps",
-                "Batterie de secours intégrée",
-                "Couverture nationale"
+                "Unlimited 4G LTE data",
+                "Up to 8 connected devices",
+                "75 Mbps upload speed",
+                "Built-in backup battery",
+                "Nationwide coverage"
               ]}
-              ctaLabel="Choisir ce plan"
+              ctaLabel="Choose this plan"
               ctaHref="/mobile"
             />
           </div>
@@ -144,38 +144,38 @@ export default function Home() {
       </section>
 
       <FeatureSection
-        title="Pourquoi Choisir Access Haiti?"
-        subtitle="La meilleure expérience internet et mobile en Haïti"
+        title="Why Choose Access Haiti?"
+        subtitle="The best internet and mobile experience in Haiti"
         features={[
           {
             icon: Zap,
-            title: "Vitesses Ultra-Rapides",
-            description: "Jusqu'à 1 Gbps de vitesse de téléchargement pour tous vos besoins."
+            title: "Ultra-Fast Speeds",
+            description: "Up to 1 Gbps download speed for all your needs."
           },
           {
             icon: Shield,
-            title: "Réseau Fiable",
-            description: "Infrastructure redondante avec surveillance proactive 24/7."
+            title: "Reliable Network",
+            description: "Redundant infrastructure with 24/7 proactive monitoring."
           },
           {
             icon: Clock,
-            title: "Installation Rapide",
-            description: "Installation gratuite sous 48h avec paiement anticipé de 3 mois."
+            title: "Quick Installation",
+            description: "Free installation within 48 hours with 3 months prepayment."
           },
           {
             icon: Headphones,
-            title: "Support VIP",
-            description: "Équipe de support dédiée disponible pour vous aider."
+            title: "VIP Support",
+            description: "Dedicated support team available to help you."
           },
           {
             icon: WifiIcon,
-            title: "Couverture Nationale",
-            description: "4G LTE disponible partout en Haïti avec données illimitées."
+            title: "Nationwide Coverage",
+            description: "4G LTE available everywhere in Haiti with unlimited data."
           },
           {
             icon: TrendingUp,
-            title: "Sans Contrat",
-            description: "Aucun engagement à long terme. Annulez quand vous voulez."
+            title: "No Contract",
+            description: "No long-term commitment. Cancel anytime you want."
           }
         ]}
       />
@@ -184,27 +184,27 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Offres Spéciales
+              Special Offers
             </h2>
             <p className="text-xl text-muted-foreground">
-              Profitez de nos promotions limitées
+              Take advantage of our limited promotions
             </p>
           </div>
           
           <div className="space-y-6">
             <DealCard
-              badge="Offre Limitée"
-              title="Installation Gratuite"
-              description="Obtenez l'installation gratuite de votre internet fibre avec un paiement anticipé de 3 mois. Économisez jusqu'à $100."
-              ctaLabel="Profiter de l'offre"
+              badge="Limited Offer"
+              title="Free Installation"
+              description="Get free installation of your fiber internet with 3 months payment in advance. Save up to $100."
+              ctaLabel="Get this offer"
               ctaHref="/promotions"
               imageSrc={routerImage}
             />
             <DealCard
-              badge="Économisez Gros"
-              title="Payez 6 Mois, Obtenez 1 Mois Gratuit"
-              description="Économisez l'équivalent d'un mois complet en payant 6 mois d'avance. Valable sur tous nos plans internet et mobile."
-              ctaLabel="En savoir plus"
+              badge="Save Big"
+              title="Pay 6 Months, Get 1 Month Free"
+              description="Save the equivalent of a full month by paying 6 months in advance. Valid on all our internet and mobile plans."
+              ctaLabel="Learn more"
               ctaHref="/promotions"
             />
           </div>
