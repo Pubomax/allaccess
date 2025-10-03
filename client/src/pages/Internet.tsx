@@ -15,28 +15,28 @@ export default function Internet() {
       <Navigation />
       
       <Hero
-        title="Passez à Access Haiti"
-        subtitle="Fibre à partir de 50$/mois pour 100Mbps. Tous les forfaits Internet incluent Telehaiti. Sécurisez votre connexion fibre pour aussi peu que 10$/mois avec FiberGuard."
+        title="Switch to Access Haiti"
+        subtitle="Fiber starting at $50/month for 100Mbps. All Internet plans include Telehaiti. Secure your fiber connection for as little as $10/month with FiberGuard."
         primaryCta={{
-          label: "Obtenir la fibre",
+          label: "Get Fiber",
           href: "#plans"
         }}
         secondaryCta={{
-          label: "Vérifier Couverture",
+          label: "Check Coverage",
           href: "#coverage"
         }}
         imageSrc={fiberImage}
-        imageAlt="Câbles fibre optique Access Haiti"
+        imageAlt="Access Haiti fiber optic cables"
       />
 
       <section id="plans" className="py-24 bg-background">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Fibre Optique
+              Fiber Optic
             </h2>
             <p className="text-xl text-muted-foreground">
-              +Telehaiti inclus gratuitement.
+              +Telehaiti included for free.
             </p>
           </div>
           
@@ -46,14 +46,14 @@ export default function Internet() {
               price="70"
               subtitle="150Mbps"
               features={[
-                "Contrôlez votre divertissement à domicile en toute simplicité. Connectez plusieurs appareils et diffusez comme un pro.",
-                "TCA non inclus",
-                "Données illimitées",
-                "Installation gratuite avec 3 mois d'avance",
-                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
-                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
+                "Control your home entertainment with ease. Connect multiple devices and stream like a pro.",
+                "TCA not included",
+                "Unlimited data",
+                "Free installation with 3 months advance",
+                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
+                "Save up to 10% with your registered credit card"
               ]}
-              ctaLabel="Parler à un agent"
+              ctaLabel="Talk to an agent"
               ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-pro"
             />
@@ -61,17 +61,17 @@ export default function Internet() {
               name="Advance"
               price="120"
               subtitle="250Mbps"
-              badge="Recommandé"
+              badge="Recommended"
               highlighted
               features={[
-                "Maison connectée ? Aucun problème. Nous vous couvrons. La meilleure connexion Internet tout-en-un sur le marché.",
-                "TCA non inclus",
-                "Données illimitées",
-                "Installation gratuite avec 3 mois d'avance",
-                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
-                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
+                "Connected home? No problem. We've got you covered. The best all-in-one Internet connection on the market.",
+                "TCA not included",
+                "Unlimited data",
+                "Free installation with 3 months advance",
+                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
+                "Save up to 10% with your registered credit card"
               ]}
-              ctaLabel="Parler à un agent"
+              ctaLabel="Talk to an agent"
               ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-advance"
             />
@@ -80,14 +80,14 @@ export default function Internet() {
               price="200"
               subtitle="400Mbps"
               features={[
-                "À la maison ou au bureau, profitez d'une vitesse fulgurante. Meilleure connexion pour les entreprises à domicile.",
-                "TCA non inclus",
-                "Données illimitées",
-                "Installation gratuite avec 3 mois d'avance",
-                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
-                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
+                "At home or in the office, enjoy blazing speed. Best connection for home businesses.",
+                "TCA not included",
+                "Unlimited data",
+                "Free installation with 3 months advance",
+                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
+                "Save up to 10% with your registered credit card"
               ]}
-              ctaLabel="Parler à un agent"
+              ctaLabel="Talk to an agent"
               ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-biz"
             />
@@ -100,84 +100,84 @@ export default function Internet() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <Card className="hover-elevate">
               <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Pro - Caractéristiques du plan</h3>
+                <h3 className="text-2xl font-bold mb-6">Pro - Plan Features</h3>
                 <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Jusqu'à 50Mbps en téléversement sans limite de données</li>
-                  <li>• Garantie de prix de 2 ans</li>
-                  <li>• Plan Telehaiti Go inclus</li>
-                  <li>• Installation gratuite avec 3 mois d'avance</li>
-                  <li>• Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits</li>
-                  <li>• Économisez jusqu'à 10% avec votre carte de crédit enregistrée</li>
+                  <li>• Up to 50Mbps upload with unlimited data</li>
+                  <li>• 2-year price guarantee</li>
+                  <li>• Telehaiti Go plan included</li>
+                  <li>• Free installation with 3 months advance</li>
+                  <li>• Pay 6 months and get 1 month free, pay 12 months and get 2 months free</li>
+                  <li>• Save up to 10% with your registered credit card</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
+                <h4 className="font-bold text-lg mb-3">Best for</h4>
                 <ul className="space-y-2 text-muted-foreground mb-6">
-                  <li>• Streaming vidéo 4K fluide</li>
-                  <li>• Jeux en ligne rapides</li>
-                  <li>• Téléchargements et téléversements de gros fichiers</li>
-                  <li>• Connectivité multi-appareils : Connectez et utilisez plusieurs appareils simultanément sans effort</li>
+                  <li>• Smooth 4K video streaming</li>
+                  <li>• Fast online gaming</li>
+                  <li>• Large file downloads and uploads</li>
+                  <li>• Multi-device connectivity: Connect and use multiple devices simultaneously with ease</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Inclus avec</h4>
+                <h4 className="font-bold text-lg mb-3">Included with</h4>
                 <ul className="space-y-2 text-muted-foreground">
-                  <li>• Telehaiti Everywhere gratuit</li>
-                  <li>• 50% de réduction sur le 3e service</li>
-                  <li>• *Installation gratuite</li>
-                  <li>• Support VIP</li>
+                  <li>• Free Telehaiti Everywhere</li>
+                  <li>• 50% off 3rd service</li>
+                  <li>• *Free installation</li>
+                  <li>• VIP Support</li>
                 </ul>
               </CardContent>
             </Card>
 
             <Card className="hover-elevate">
               <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Advance - Caractéristiques du plan</h3>
+                <h3 className="text-2xl font-bold mb-6">Advance - Plan Features</h3>
                 <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Jusqu'à 75Mbps en téléversement sans limite de données</li>
-                  <li>• Garantie de prix de 2 ans</li>
-                  <li>• Plan Telehaiti Flex inclus</li>
-                  <li>• Installation gratuite avec 3 mois d'avance</li>
-                  <li>• Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits</li>
-                  <li>• Économisez jusqu'à 10% avec votre carte de crédit enregistrée</li>
+                  <li>• Up to 75Mbps upload with unlimited data</li>
+                  <li>• 2-year price guarantee</li>
+                  <li>• Telehaiti Flex plan included</li>
+                  <li>• Free installation with 3 months advance</li>
+                  <li>• Pay 6 months and get 1 month free, pay 12 months and get 2 months free</li>
+                  <li>• Save up to 10% with your registered credit card</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
+                <h4 className="font-bold text-lg mb-3">Best for</h4>
                 <ul className="space-y-2 text-muted-foreground mb-6">
-                  <li>• Vidéoconférence et télétravail</li>
-                  <li>• Vidéoconférence sans interruption</li>
-                  <li>• Transferts rapides de gros fichiers</li>
-                  <li>• Domotique fiable et appareils IoT : Connectez et gérez vos appareils domestiques intelligents, systèmes de sécurité et gadgets IoT</li>
+                  <li>• Video conferencing and remote work</li>
+                  <li>• Uninterrupted video conferencing</li>
+                  <li>• Fast large file transfers</li>
+                  <li>• Reliable home automation and IoT devices: Connect and manage your smart home devices, security systems, and IoT gadgets</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Inclus avec</h4>
+                <h4 className="font-bold text-lg mb-3">Included with</h4>
                 <ul className="space-y-2 text-muted-foreground">
-                  <li>• Telehaiti Everywhere gratuit</li>
-                  <li>• 50% de réduction sur le 3e service</li>
-                  <li>• *Installation gratuite</li>
-                  <li>• Support VIP</li>
+                  <li>• Free Telehaiti Everywhere</li>
+                  <li>• 50% off 3rd service</li>
+                  <li>• *Free installation</li>
+                  <li>• VIP Support</li>
                 </ul>
               </CardContent>
             </Card>
 
             <Card className="hover-elevate">
               <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Biz - Caractéristiques du plan</h3>
+                <h3 className="text-2xl font-bold mb-6">Biz - Plan Features</h3>
                 <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Jusqu'à 100Mbps en téléversement sans limite de données</li>
-                  <li>• Garantie de prix de 2 ans</li>
-                  <li>• Plan Telehaiti Best inclus</li>
-                  <li>• Installation gratuite avec 3 mois d'avance</li>
-                  <li>• Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits</li>
-                  <li>• Économisez jusqu'à 10% avec votre carte de crédit enregistrée</li>
+                  <li>• Up to 100Mbps upload with unlimited data</li>
+                  <li>• 2-year price guarantee</li>
+                  <li>• Telehaiti Best plan included</li>
+                  <li>• Free installation with 3 months advance</li>
+                  <li>• Pay 6 months and get 1 month free, pay 12 months and get 2 months free</li>
+                  <li>• Save up to 10% with your registered credit card</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
+                <h4 className="font-bold text-lg mb-3">Best for</h4>
                 <ul className="space-y-2 text-muted-foreground mb-6">
-                  <li>• Streaming Ultra-HD 4K/8K</li>
-                  <li>• Télétravail et vidéoconférence</li>
-                  <li>• Hébergement de serveurs web</li>
-                  <li>• Analyse de données en temps réel : Traitez et analysez de grandes quantités de données en temps réel, permettant une prise de décision plus rapide et éclairée</li>
+                  <li>• Ultra-HD 4K/8K streaming</li>
+                  <li>• Remote work and video conferencing</li>
+                  <li>• Web server hosting</li>
+                  <li>• Real-time data analysis: Process and analyze large amounts of data in real-time, enabling faster and more informed decision-making</li>
                 </ul>
-                <h4 className="font-bold text-lg mb-3">Inclus avec</h4>
+                <h4 className="font-bold text-lg mb-3">Included with</h4>
                 <ul className="space-y-2 text-muted-foreground">
-                  <li>• Telehaiti Everywhere gratuit</li>
-                  <li>• 50% de réduction sur le 3e service</li>
-                  <li>• *Installation gratuite</li>
-                  <li>• Support VIP</li>
+                  <li>• Free Telehaiti Everywhere</li>
+                  <li>• 50% off 3rd service</li>
+                  <li>• *Free installation</li>
+                  <li>• VIP Support</li>
                 </ul>
               </CardContent>
             </Card>
@@ -189,11 +189,11 @@ export default function Internet() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Équipements Fibre
+              Fiber Equipment
             </h2>
             <p className="text-xl text-muted-foreground">
-              Sélectionnez l'appareil Fibre parfait pour vos besoins<br />
-              Optez pour une couverture Wi-Fi optimale adaptée à vos besoins à domicile et au bureau.
+              Select the perfect Fiber device for your needs<br />
+              Choose optimal Wi-Fi coverage tailored to your home and office needs.
             </p>
           </div>
 
@@ -207,7 +207,7 @@ export default function Internet() {
                 />
                 <h3 className="text-2xl font-bold mb-4">Fiber Box</h3>
                 <p className="text-muted-foreground mb-6">
-                  Une passerelle de haute qualité conçue pour les solutions FTTH, offrant une technologie avancée pour une connexion réseau haut débit fiable.
+                  A high-quality gateway designed for FTTH solutions, offering advanced technology for reliable broadband network connection.
                 </p>
                 <a
                   href="https://wa.me/50939126000"
@@ -216,7 +216,7 @@ export default function Internet() {
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-fiberbox"
                 >
-                  Plus d'infos →
+                  More info →
                 </a>
               </CardContent>
             </Card>
@@ -230,7 +230,7 @@ export default function Internet() {
                 />
                 <h3 className="text-2xl font-bold mb-4">FiberBox Pro</h3>
                 <p className="text-muted-foreground mb-6">
-                  Neuf et prêt à l'emploi, cet article non ouvert et non endommagé est livré dans son emballage d'origine.
+                  Brand new and ready to use, this unopened and undamaged item is delivered in its original packaging.
                 </p>
                 <a
                   href="https://wa.me/50939126000"
@@ -239,7 +239,7 @@ export default function Internet() {
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-fiberbox-pro"
                 >
-                  Plus d'infos →
+                  More info →
                 </a>
               </CardContent>
             </Card>
@@ -253,7 +253,7 @@ export default function Internet() {
                 />
                 <h3 className="text-2xl font-bold mb-4">FiberBox Pro Max</h3>
                 <p className="text-muted-foreground mb-6">
-                  Un terminal de réseau optique conforme conçu pour les environnements domestiques et professionnels avancés nécessitant un support haut de gamme.
+                  A compliant optical network terminal designed for advanced home and professional environments requiring premium support.
                 </p>
                 <a
                   href="https://wa.me/50939126000"
@@ -262,7 +262,7 @@ export default function Internet() {
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-fiberbox-pro-max"
                 >
-                  Plus d'infos →
+                  More info →
                 </a>
               </CardContent>
             </Card>
@@ -274,17 +274,17 @@ export default function Internet() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Internet + mobilité
+              Internet + mobility
             </h2>
             <p className="text-xl text-muted-foreground">
-              à partir de 39$/mois. Tous les forfaits LTE incluent Telehaiti Everywhere™
+              starting at $39/month. All LTE plans include Telehaiti Everywhere™
             </p>
           </div>
 
           <div className="bg-background rounded-lg p-8 mb-12 text-center">
-            <h3 className="text-3xl font-bold mb-4">Internet rapide, mobilité et plus encore.</h3>
+            <h3 className="text-3xl font-bold mb-4">Fast Internet, mobility and more.</h3>
             <p className="text-xl text-muted-foreground">
-              De plus, économisez jusqu'à 20% en combinant avec le meilleur service de télévision.
+              Plus, save up to 20% by bundling with the best TV service.
             </p>
           </div>
 
@@ -294,19 +294,19 @@ export default function Internet() {
                 <div className="text-center mb-6">
                   <h3 className="text-3xl font-bold mb-2">Basic</h3>
                   <div className="text-4xl font-bold text-primary mb-2">$39.99</div>
-                  <p className="text-sm text-muted-foreground">Par mois</p>
+                  <p className="text-sm text-muted-foreground">Per month</p>
                 </div>
                 <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• 10 Mbps Téléchargement</li>
-                  <li>• 1 Mbps Téléversement</li>
-                  <li>• Taxes et équipement non inclus</li>
-                  <li>• Disponible avec le système Hotspot, Indoor ou Outdoor</li>
+                  <li>• 10 Mbps Download</li>
+                  <li>• 1 Mbps Upload</li>
+                  <li>• Taxes and equipment not included</li>
+                  <li>• Available with Hotspot, Indoor or Outdoor system</li>
                 </ul>
-                <h4 className="font-bold mb-3">Caractéristiques de l'équipement</h4>
+                <h4 className="font-bold mb-3">Equipment Features</h4>
                 <ul className="space-y-2 text-sm text-muted-foreground mb-6">
-                  <li>• Jusqu'à 20 appareils connectés simultanément</li>
-                  <li>• 6 heures d'autonomie de batterie après charge complète</li>
-                  <li>• Garantie de 3 mois</li>
+                  <li>• Up to 20 devices connected simultaneously</li>
+                  <li>• 6 hours battery life after full charge</li>
+                  <li>• 3-month warranty</li>
                 </ul>
                 <a
                   href="https://wa.me/50939126000"
@@ -315,7 +315,7 @@ export default function Internet() {
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"
                   data-testid="button-lte-basic"
                 >
-                  Parler à un agent
+                  Talk to an agent
                 </a>
               </CardContent>
             </Card>
@@ -325,19 +325,19 @@ export default function Internet() {
                 <div className="text-center mb-6">
                   <h3 className="text-3xl font-bold mb-2">Regular</h3>
                   <div className="text-4xl font-bold text-primary mb-2">$59.99</div>
-                  <p className="text-sm text-muted-foreground">Par mois</p>
+                  <p className="text-sm text-muted-foreground">Per month</p>
                 </div>
                 <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• 15 Mbps Téléchargement</li>
-                  <li>• 1 Mbps Téléversement</li>
-                  <li>• Taxes et équipement non inclus</li>
-                  <li>• Disponible avec le système Hotspot, Indoor ou Outdoor</li>
+                  <li>• 15 Mbps Download</li>
+                  <li>• 1 Mbps Upload</li>
+                  <li>• Taxes and equipment not included</li>
+                  <li>• Available with Hotspot, Indoor or Outdoor system</li>
                 </ul>
-                <h4 className="font-bold mb-3">Caractéristiques de l'équipement</h4>
+                <h4 className="font-bold mb-3">Equipment Features</h4>
                 <ul className="space-y-2 text-sm text-muted-foreground mb-6">
-                  <li>• Jusqu'à 20 appareils connectés simultanément</li>
-                  <li>• 6 heures d'autonomie de batterie après charge complète</li>
-                  <li>• Garantie de 3 mois</li>
+                  <li>• Up to 20 devices connected simultaneously</li>
+                  <li>• 6 hours battery life after full charge</li>
+                  <li>• 3-month warranty</li>
                 </ul>
                 <a
                   href="https://wa.me/50939126000"
@@ -346,7 +346,7 @@ export default function Internet() {
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"
                   data-testid="button-lte-regular"
                 >
-                  Parler à un agent
+                  Talk to an agent
                 </a>
               </CardContent>
             </Card>
@@ -356,19 +356,19 @@ export default function Internet() {
                 <div className="text-center mb-6">
                   <h3 className="text-3xl font-bold mb-2">Premium</h3>
                   <div className="text-4xl font-bold text-primary mb-2">$89.99</div>
-                  <p className="text-sm text-muted-foreground">Par mois</p>
+                  <p className="text-sm text-muted-foreground">Per month</p>
                 </div>
                 <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• 20 Mbps Téléchargement</li>
-                  <li>• 1.5 Mbps Téléversement</li>
-                  <li>• Taxes et équipement non inclus</li>
-                  <li>• Disponible avec le système Hotspot, Indoor ou Outdoor</li>
+                  <li>• 20 Mbps Download</li>
+                  <li>• 1.5 Mbps Upload</li>
+                  <li>• Taxes and equipment not included</li>
+                  <li>• Available with Hotspot, Indoor or Outdoor system</li>
                 </ul>
-                <h4 className="font-bold mb-3">Caractéristiques de l'équipement</h4>
+                <h4 className="font-bold mb-3">Equipment Features</h4>
                 <ul className="space-y-2 text-sm text-muted-foreground mb-6">
-                  <li>• Jusqu'à 20 appareils connectés simultanément</li>
-                  <li>• 6 heures d'autonomie de batterie après charge complète</li>
-                  <li>• Garantie de 3 mois</li>
+                  <li>• Up to 20 devices connected simultaneously</li>
+                  <li>• 6 hours battery life after full charge</li>
+                  <li>• 3-month warranty</li>
                 </ul>
                 <a
                   href="https://wa.me/50939126000"
@@ -377,7 +377,7 @@ export default function Internet() {
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"
                   data-testid="button-lte-premium"
                 >
-                  Parler à un agent
+                  Talk to an agent
                 </a>
               </CardContent>
             </Card>
@@ -389,11 +389,11 @@ export default function Internet() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Équipements 4GLTE
+              4GLTE Equipment
             </h2>
             <p className="text-xl text-muted-foreground">
-              Choisissez l'appareil 4GLTE dont vous avez besoin.<br />
-              Choisissez votre appareil 4G LTE, boostez votre connexion et découvrez la différence dès aujourd'hui!
+              Choose the 4GLTE device you need.<br />
+              Choose your 4G LTE device, boost your connection and discover the difference today!
             </p>
           </div>
 
@@ -407,10 +407,10 @@ export default function Internet() {
                 />
                 <h3 className="text-2xl font-bold mb-4">Hotspot</h3>
                 <p className="text-muted-foreground mb-4">
-                  Utilisez ce Hotspot pour rester connecté en déplacement.
+                  Use this Hotspot to stay connected on the go.
                 </p>
                 <p className="text-sm text-muted-foreground mb-6">
-                  Restez connecté où que vous alliez, de votre voiture à tout espace public. Profitez de vitesses fulgurantes et partagez la connectivité avec jusqu'à 8 amis.
+                  Stay connected wherever you go, from your car to any public space. Enjoy blazing speeds and share connectivity with up to 8 friends.
                 </p>
                 <a
                   href="https://wa.me/50939126000"
@@ -419,7 +419,7 @@ export default function Internet() {
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-hotspot"
                 >
-                  Plus d'infos →
+                  More info →
                 </a>
               </CardContent>
             </Card>
@@ -433,10 +433,10 @@ export default function Internet() {
                 />
                 <h3 className="text-2xl font-bold mb-4">Indoor LTE</h3>
                 <p className="text-muted-foreground mb-4">
-                  Indoor LTE avec batterie intégrée et Wifi.
+                  Indoor LTE with integrated battery and Wifi.
                 </p>
                 <p className="text-sm text-muted-foreground mb-6">
-                  Cette solution tout-en-un offre une batterie de secours intégrée et une connectivité Wi-Fi, garantissant un service ininterrompu et une couverture intérieure exceptionnelle.
+                  This all-in-one solution offers an integrated backup battery and Wi-Fi connectivity, ensuring uninterrupted service and exceptional indoor coverage.
                 </p>
                 <a
                   href="https://wa.me/50939126000"
@@ -445,7 +445,7 @@ export default function Internet() {
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-indoor-lte"
                 >
-                  Plus d'infos →
+                  More info →
                 </a>
               </CardContent>
             </Card>
@@ -459,10 +459,10 @@ export default function Internet() {
                 />
                 <h3 className="text-2xl font-bold mb-4">Outdoor LTE</h3>
                 <p className="text-muted-foreground mb-4">
-                  Outdoor LTE pour des solutions plus avancées.
+                  Outdoor LTE for more advanced solutions.
                 </p>
                 <p className="text-sm text-muted-foreground mb-6">
-                  Conçu pour des besoins avancés, cet appareil étend une couverture Wi-Fi et VoIP/VoLTE flexible, parfait pour des installations CPE extérieures complètes.
+                  Designed for advanced needs, this device extends flexible Wi-Fi and VoIP/VoLTE coverage, perfect for complete outdoor CPE installations.
                 </p>
                 <a
                   href="https://wa.me/50939126000"
@@ -471,7 +471,7 @@ export default function Internet() {
                   className="inline-flex items-center justify-center text-primary hover:underline"
                   data-testid="link-outdoor-lte"
                 >
-                  Plus d'infos →
+                  More info →
                 </a>
               </CardContent>
             </Card>
@@ -485,12 +485,12 @@ export default function Internet() {
             <Card className="hover-elevate">
               <CardContent className="p-12 text-center">
                 <h2 className="text-4xl font-bold mb-6">
-                  Apportez votre propre équipement<br />
-                  et profitez d'économies supplémentaires.
+                  Bring your own equipment<br />
+                  and enjoy additional savings.
                 </h2>
                 <p className="text-xl text-muted-foreground mb-8">
-                  Vous avez un ancien équipement de notre part ou d'un autre fournisseur?<br />
-                  Aucun problème, nous vous couvrons.
+                  Do you have old equipment from us or another provider?<br />
+                  No problem, we've got you covered.
                 </p>
                 <a
                   href="https://wa.me/50939126000"
@@ -499,7 +499,7 @@ export default function Internet() {
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
                   data-testid="button-bring-equipment"
                 >
-                  Parler à un expert
+                  Talk to an expert
                 </a>
               </CardContent>
             </Card>
@@ -507,11 +507,11 @@ export default function Internet() {
             <Card className="hover-elevate">
               <CardContent className="p-12 text-center">
                 <h2 className="text-4xl font-bold mb-6">
-                  Plus de couverture avec nos<br />
-                  solutions AirFiber.
+                  More coverage with our<br />
+                  AirFiber solutions.
                 </h2>
                 <p className="text-xl text-muted-foreground mb-8">
-                  Profitez d'Internet haute vitesse à l'échelle nationale.
+                  Enjoy high-speed Internet nationwide.
                 </p>
                 <a
                   href="https://wa.me/50939126000"
@@ -520,7 +520,7 @@ export default function Internet() {
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
                   data-testid="button-airfiber"
                 >
-                  Parler à un expert
+                  Talk to an expert
                 </a>
               </CardContent>
             </Card>
@@ -532,10 +532,10 @@ export default function Internet() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
-              Forfaits AirFiber
+              AirFiber Plans
             </h2>
             <p className="text-xl text-muted-foreground">
-              Solutions Internet sans fil haute vitesse
+              High-speed wireless Internet solutions
             </p>
           </div>
           
@@ -544,17 +544,17 @@ export default function Internet() {
               name="Basic"
               price="60"
               subtitle="30Mbps"
-              badge="Meilleur rapport qualité-prix"
+              badge="Best value"
               highlighted
               features={[
-                "Maison connectée ? Aucun problème. Nous vous couvrons. La meilleure connexion Internet tout-en-un sur le marché.",
-                "TCA non inclus",
-                "Données illimitées",
-                "Installation gratuite avec paiement de 3 mois d'avance",
-                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
-                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
+                "Connected home? No problem. We've got you covered. The best all-in-one Internet connection on the market.",
+                "TCA not included",
+                "Unlimited data",
+                "Free installation with 3 months advance payment",
+                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
+                "Save up to 10% with your registered credit card"
               ]}
-              ctaLabel="Parler à un agent"
+              ctaLabel="Talk to an agent"
               ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-airfiber-basic"
             />
@@ -563,14 +563,14 @@ export default function Internet() {
               price="75.90"
               subtitle="50Mbps"
               features={[
-                "Maison connectée ? Aucun problème. Nous vous couvrons. La meilleure connexion Internet tout-en-un sur le marché.",
-                "TCA non inclus",
-                "Données illimitées",
-                "Installation gratuite avec paiement de 3 mois d'avance",
-                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
-                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
+                "Connected home? No problem. We've got you covered. The best all-in-one Internet connection on the market.",
+                "TCA not included",
+                "Unlimited data",
+                "Free installation with 3 months advance payment",
+                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
+                "Save up to 10% with your registered credit card"
               ]}
-              ctaLabel="Parler à un agent"
+              ctaLabel="Talk to an agent"
               ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-airfiber-access"
             />
@@ -579,14 +579,14 @@ export default function Internet() {
               price="163.90"
               subtitle="125Mbps"
               features={[
-                "Contrôlez votre divertissement à domicile en toute simplicité. Connectez plusieurs appareils et diffusez comme un pro.",
-                "TCA non inclus",
-                "Données illimitées",
-                "Installation gratuite avec paiement de 3 mois d'avance",
-                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
-                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
+                "Control your home entertainment with ease. Connect multiple devices and stream like a pro.",
+                "TCA not included",
+                "Unlimited data",
+                "Free installation with 3 months advance payment",
+                "Pay 6 months and get 1 month free, pay 12 months and get 2 months free",
+                "Save up to 10% with your registered credit card"
               ]}
-              ctaLabel="Parler à un agent"
+              ctaLabel="Talk to an agent"
               ctaHref="https://wa.me/50939126000"
               data-testid="card-plan-airfiber-streaming"
             />
@@ -598,50 +598,50 @@ export default function Internet() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
-              Pas prêt à vous engager?
+              Not ready to commit?
             </h2>
             <p className="text-2xl text-muted-foreground mb-8">
-              Optez pour le prépayé avec Alèz.
+              Go prepaid with Alèz.
             </p>
             <p className="text-xl text-muted-foreground mb-12">
-              Utilisez le selfcare pour recharger votre compte.
+              Use selfcare to top up your account.
             </p>
             <a
               href="/topup"
               className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
               data-testid="link-topup"
             >
-              Recharger
+              Top Up
             </a>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
             <Card className="hover-elevate">
               <CardContent className="p-10">
-                <h3 className="text-3xl font-bold mb-6">Forfaits journaliers</h3>
+                <h3 className="text-3xl font-bold mb-6">Daily Plans</h3>
                 <p className="text-lg text-muted-foreground mb-8">
-                  Profitez d'un accès illimité sur le meilleur réseau 4G LTE d'Haïti sans limite de données. Restez connecté en permanence.
+                  Enjoy unlimited access on Haiti's best 4G LTE network with no data limits. Stay connected all the time.
                 </p>
                 <ul className="space-y-3 text-muted-foreground mb-8">
                   <li className="flex items-start gap-3">
                     <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
-                    <span>Accès Internet quotidien illimité</span>
+                    <span>Unlimited daily Internet access</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
-                    <span>Aucune limite de données ni réduction de vitesse</span>
+                    <span>No data limits or speed throttling</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
-                    <span>Vitesses 4G LTE à l'échelle nationale</span>
+                    <span>Nationwide 4G LTE speeds</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
-                    <span>Parfait pour les besoins à court terme</span>
+                    <span>Perfect for short-term needs</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
-                    <span>Aucun contrat requis</span>
+                    <span>No contract required</span>
                   </li>
                 </ul>
                 <a
@@ -651,7 +651,7 @@ export default function Internet() {
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2 w-full"
                   data-testid="button-daily-plans"
                 >
-                  En savoir plus
+                  Learn more
                 </a>
               </CardContent>
             </Card>
