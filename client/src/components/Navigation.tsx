@@ -18,7 +18,7 @@ export default function Navigation() {
 
   const utilityLinksLeft = [
     { label: t('nav.personal'), path: "/" },
-    { label: t('nav.business'), path: "/solutions" },
+    { label: t('nav.business'), path: "/entreprise" },
     { label: t('nav.prepaid'), path: "/mobile" },
   ];
 
