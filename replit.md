@@ -42,8 +42,8 @@ Preferred communication style: Simple, everyday language.
 - React Context API (LanguageContext) for language state management
 - Centralized translations file (`client/src/lib/translations.ts`) with FR/EN content
 - Language preference persisted in localStorage
-- Toggle button in Navigation utility bar (top right) for FR ⇄ EN switching
-- Components converted: Navigation, Footer, Home (other pages to be migrated)
+- Language dropdown menu in Navigation utility bar (top right) with FR/EN options and visual highlighting
+- Components converted: Navigation, Footer, Home, Entreprise (other pages to be migrated)
 - Default language: French (fr)
 
 ### Backend Architecture
@@ -98,11 +98,12 @@ Preferred communication style: Simple, everyday language.
 
 **Page Components**
 - Home: Service overview with hero, pricing cards, feature sections. Includes new sections: "What unlimited really means" (4 cards: Fiber & Backup, Mobility, Advanced WiFi, TV Everywhere), Access Haiti Prepaid with Creole slogan and 4 feature cards, Network Security consultation CTA, Business Solutions showcase (Broadband, Business Continuity, Managed IT, Network Security). **Fully bilingual (FR/EN).**
+- Entreprise (/entreprise): B2B business services page featuring 5 professional services (Security Cameras, VoIP & IP Phone, Network Security & Firewall, Dedicated Business Internet up to 10 Gbps, Network Cabling), 3 business size categories (Small Businesses, Medium Businesses, Large Enterprises), "Why Choose" section with certified experts/24-7 support/rapid response, CTA section, and quote request section. Based on https://accesshaiti.com/bizsol/. **Fully bilingual (FR/EN).**
 - Internet: Complete fiber/AirFiber plans with real Access Haiti pricing. Features 3 Fiber Optic plans (Pro $70/150Mbps, Advance $120/250Mbps, Biz $200/400Mbps), 3 AirFiber plans (Basic $60/30Mbps, Access $75.90/50Mbps, Streaming Plus $163.90/125Mbps), 3 LTE mobility plans, fiber equipment section, 4G LTE equipment, prepaid Alèz section with detailed Daily/Volume plan cards. All plans include TeleHaiti, promotional offers (free installation, payment bonuses, credit card savings), 2-year price guarantee, and VIP support.
 - Internet Fixe: Focused fixed internet solutions page featuring only Fiber Optic (3 plans: Pro, Advance, Biz), AirFiber (3 plans: Basic, Access, Streaming Plus), and Mesh WiFi system. Includes Mesh WiFi Premium solution ($150 one-time installation) with WiFi 6 coverage up to 500m², 100+ simultaneous devices, and special offer (free Mesh WiFi with Fiber Biz plan). Promotional details include free installation with 3 months advance, payment bonuses, and VIP support.
 - Mobile: 4G LTE mobile service offerings (English language to match official Access Haiti materials)
 - TV: Complete TeleHaiti television service page featuring Prepaid Plans (Relax HTG 1000/52ch, Relax Pro HTG 2700/99ch, Relax Max HTG 4000/124ch), TeleHaiti Wireless plans (Alpha HTG 300/24ch to Best HTG 2800/126ch), WiFoot sports package (500 HTG, 14 sports channels), Full plan (HTG 3500/138ch with Premium, Disney, Discovery), Internet+TV bundles (Go $9.99/94ch, Flex $19.99/126ch, Premier $29.99/138ch), Full+ package ($39.99/174ch IPTV), International Plans, and specialized packages (Sports, Kids, Movie, Premium Movies). Includes 4 streaming technologies (wireless TV, IPTV, Hybrid Box) with 60+ years Telehaiti experience, Timeshift/Recording features.
-- Solutions (/solutions): Home solutions page featuring Mesh WiFi System ($150), security cameras (from $99), smart home automation, backup internet ($50/month), parental controls, and guest network. Includes 3 special bundled packages (Sécurité Complète $599, Maison Intelligente $299+$50/mo, Ultra Connecté $899) with step-by-step process and contact CTAs
+- Solutions Maison (/solutions): Home solutions page (formerly "Solutions") featuring Mesh WiFi System ($150), security cameras (from $99), smart home automation, backup internet ($50/month), parental controls, and guest network. Includes 3 special bundled packages (Sécurité Complète $599, Maison Intelligente $299+$50/mo, Ultra Connecté $899) with step-by-step process and contact CTAs. French-only content.
 - Bundle (/bundle): Service bundling page featuring Fiber TV bundles (Home Pro Go $70/150Mbps+94ch, Home Advance Flex $120/250Mbps+126ch, Home Biz Premier $200/400Mbps+138ch) and LTE TV bundles (BasicGo $63.99/12Mbps+94ch, RegularFlex $99.99/15Mbps+126ch, PremiumPremier $149.99/20Mbps+138ch). Includes benefits section (hassle-free management, enhanced features, flexibility), detailed plan features/usage/savings, "Toutes Nos Promotions" section with 6 promotional deals, and final CTA section. Content matches official Access Haiti bundle offerings.
 - Deals: Promotional bundles and discounts
 - Coverage: Coverage checker tool with Haiti-specific location database
@@ -119,7 +120,10 @@ Preferred communication style: Simple, everyday language.
 - DealCard: Promotional offer display
 - FeatureSection: Grid-based feature showcases
 - CoverageChecker: Haiti-specific coverage checker with fiber/mobile/no-coverage states
-- Navigation: 3-tier navigation system (utility bar with language toggle, main nav, icon nav) with responsive mobile menu. **Bilingual support.**
+- Navigation: 3-tier navigation system with responsive mobile menu. **Bilingual support.**
+  - **Utility bar** (top): Personal, Prepaid links + Language dropdown (FR/EN with flag icon) + Stores link
+  - **Main navigation**: Internet, Télévision, **Entreprise** (/entreprise for B2B services), **Solutions Maison** (/solutions for home solutions), Équipements
+  - **Icon navigation**: Illimité, Mobilité, Internet Fixe, Bundle, Tele Haiti
 - Footer: Multi-column footer with real Access Haiti contact information (+509 2812-6000, info@accesshaiti.net, 60 Rue Geffrard, Pétion-Ville). **Bilingual support.**
 
 ### Build & Deployment
