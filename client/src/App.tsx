@@ -21,6 +21,7 @@ import Bundle from "@/pages/Bundle";
 import FAQ from "@/pages/FAQ";
 import Blog from "@/pages/Blog";
 import Entreprise from "@/pages/Entreprise";
+import Stores from "@/pages/Stores";
 
 function Router() {
   return (
@@ -43,6 +44,8 @@ function Router() {
       <Route path="/recharge" component={TopUp} />
       <Route path="/illimite" component={Illimite} />
       <Route path="/entreprise" component={Entreprise} />
+      <Route path="/magasins" component={Stores} />
+      <Route path="/stores" component={Stores} />
       <Route component={NotFound} />
     </Switch>
   );

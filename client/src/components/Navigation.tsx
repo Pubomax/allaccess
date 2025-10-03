@@ -22,7 +22,7 @@ export default function Navigation() {
   ];
 
   const utilityLinksRight = [
-    { label: t('nav.stores'), path: "/contact", icon: MapPin },
+    { label: t('nav.stores'), path: "/magasins", icon: MapPin },
   ];
 
   const mainNavItems = [
@@ -34,7 +34,7 @@ export default function Navigation() {
   ];
 
   const mainNavActions = [
-    { label: t('nav.tv_live'), path: "/tv", variant: "default" as const },
+    { label: t('nav.tv_live'), path: "https://portal.telehaiti.net", variant: "default" as const, external: true },
     { label: t('nav.recharge'), path: "/topup" },
   ];
 
@@ -141,9 +141,15 @@ export default function Navigation() {
             <div className="hidden lg:flex items-center gap-3">
               {mainNavActions.map((item, idx) => (
                 item.variant === "default" ? (
-                  <Button key={`action-${idx}`} variant="default" size="sm" asChild data-testid={`button-${String(item.label).toLowerCase().replace(/\s+/g, '-')}`}>
-                    <Link href={item.path}>{item.label}</Link>
-                  </Button>
+                  item.external ? (
+                    <Button key={`action-${idx}`} variant="default" size="sm" asChild data-testid={`button-${String(item.label).toLowerCase().replace(/\s+/g, '-')}`}>
+                      <a href={item.path} target="_blank" rel="noopener noreferrer">{item.label}</a>
+                    </Button>
+                  ) : (
+                    <Button key={`action-${idx}`} variant="default" size="sm" asChild data-testid={`button-${String(item.label).toLowerCase().replace(/\s+/g, '-')}`}>
+                      <Link href={item.path}>{item.label}</Link>
+                    </Button>
+                  )
                 ) : (
                   <Link key={`action-${idx}`} href={item.path} data-testid={`link-${String(item.label).toLowerCase().replace(/\s+/g, '-')}`}>
                     <span className="text-sm font-medium text-foreground hover:text-primary transition-colors">
