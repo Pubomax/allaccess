@@ -124,7 +124,7 @@ export default function FAQ() {
                 <h3 className="font-bold text-foreground mb-2">Chat en ligne</h3>
                 <p className="text-sm text-muted-foreground mb-3">Support instantané</p>
                 <Button variant="outline" size="sm" asChild data-testid="button-contact">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Contactez-nous</a>
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20j'ai%20besoin%20d'aide%20pour%20mes%20services%20Access%20Haiti." target="_blank" rel="noopener noreferrer">Contactez-nous</a>
                 </Button>
               </div>
             </div>
@@ -174,7 +174,7 @@ export default function FAQ() {
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <Button variant="default" size="lg" asChild data-testid="button-contact-faq">
-                <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Contactez le Support</a>
+                <a href="https://wa.me/50939126000?text=Bonjour%2C%20j'ai%20besoin%20d'aide%20pour%20mes%20services%20Access%20Haiti." target="_blank" rel="noopener noreferrer">Contactez le Support</a>
               </Button>
               <Button variant="outline" size="lg" asChild data-testid="button-call">
                 <a href="tel:+50928126000">Appelez: 2812-6000</a>

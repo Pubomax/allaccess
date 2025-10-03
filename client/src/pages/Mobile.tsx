@@ -20,7 +20,7 @@ export default function Mobile() {
         subtitle="Explore, Stream, and stay Connected — anytime, anywhere with AccessHaiti 4GLTE and Telehaiti Everywhere™."
         primaryCta={{
           label: "Sign Up Now",
-          href: "https://wa.me/50939126000"
+          href: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20services%204G%20LTE%20Mobile%20d'Access%20Haiti."
         }}
         secondaryCta={{
           label: "Watch TV on the Move",
@@ -97,7 +97,7 @@ export default function Mobile() {
                 "Pay 12 months and get 2 month free"
               ]}
               ctaLabel="Sign Up Now"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%204G%20LTE%20Basic%20Plus%20%C3%A0%2039.99%24%20d'Access%20Haiti."
             />
             <PricingCard
               name="Regular"
@@ -113,7 +113,7 @@ export default function Mobile() {
                 "Pay 12 months and get 2 month free"
               ]}
               ctaLabel="Sign Up Now"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%204G%20LTE%20Regular%20%C3%A0%2059.99%24%20d'Access%20Haiti."
             />
             <PricingCard
               name="Premium"
@@ -127,7 +127,7 @@ export default function Mobile() {
                 "Pay 12 months and get 2 month free"
               ]}
               ctaLabel="Sign Up Now"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%204G%20LTE%20Premium%20%C3%A0%2089.99%24%20d'Access%20Haiti."
             />
           </div>
         </div>
@@ -158,7 +158,7 @@ export default function Mobile() {
               </CardHeader>
               <CardContent>
                 <Button variant="outline" className="w-full" asChild data-testid="button-alez-volume">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20service%20Al%C3%A8z%20volume%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
                 </Button>
               </CardContent>
             </Card>
@@ -175,7 +175,7 @@ export default function Mobile() {
               </CardHeader>
               <CardContent>
                 <Button variant="outline" className="w-full" asChild data-testid="button-alez-daily">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20service%20Al%C3%A8z%20daily%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
                 </Button>
               </CardContent>
             </Card>
@@ -192,7 +192,7 @@ export default function Mobile() {
               </CardHeader>
               <CardContent>
                 <Button variant="outline" className="w-full" asChild data-testid="button-lte-postpaid">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20LTE%20Postpaid%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
                 </Button>
               </CardContent>
             </Card>
@@ -209,7 +209,7 @@ export default function Mobile() {
               </CardHeader>
               <CardContent>
                 <Button variant="outline" className="w-full" asChild data-testid="button-tv-everywhere">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20service%20TV%20Everywhere%E2%84%A2%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">Learn more &gt;</a>
                 </Button>
               </CardContent>
             </Card>

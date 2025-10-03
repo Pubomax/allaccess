@@ -39,14 +39,14 @@ export default function Deals() {
       description: "Recevez 5% de réduction en payant 6 mois d'avance",
       savings: "5% de réduction",
       ctaLabel: "En Savoir Plus",
-      ctaHref: "https://wa.me/50939126000"
+      ctaHref: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20promotion%20paiement%206%20mois%20(5%25%20de%20r%C3%A9duction)%20d'Access%20Haiti."
     },
     {
       title: "Paiement 12 Mois",
       description: "Économisez 10% en payant un an d'avance",
       savings: "10% de réduction",
       ctaLabel: "En Savoir Plus",
-      ctaHref: "https://wa.me/50939126000"
+      ctaHref: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20promotion%20paiement%2012%20mois%20(10%25%20de%20r%C3%A9duction)%20d'Access%20Haiti."
     },
     {
       title: "Bundle Internet + TV",
@@ -61,7 +61,7 @@ export default function Deals() {
       description: "Ajoutez un troisième service et économisez 50%",
       savings: "Jusqu'à 50%",
       ctaLabel: "Calculer",
-      ctaHref: "https://wa.me/50939126000"
+      ctaHref: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20promotion%2050%25%20sur%20le%203e%20service%20d'Access%20Haiti."
     },
     {
       title: "Forfait Mobile + Hotspot",
@@ -86,7 +86,7 @@ export default function Deals() {
         }}
         secondaryCta={{
           label: "Contactez-nous",
-          href: "https://wa.me/50939126000"
+          href: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20promotions%20d'Access%20Haiti."
         }}
         imageSrc={heroImage}
         imageAlt="Promotions Access Haiti"
@@ -142,7 +142,7 @@ export default function Deals() {
                 </ul>
 
                 <Button className="w-full" size="lg" asChild data-testid="button-get-all-access">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Commander Maintenant</a>
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20Forfait%20All-Access%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">Commander Maintenant</a>
                 </Button>
               </CardContent>
             </Card>
@@ -240,7 +240,7 @@ export default function Deals() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" className="bg-white text-primary" asChild data-testid="button-contact-deals">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Contactez-nous</a>
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20promotions%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">Contactez-nous</a>
                 </Button>
                 <Button size="lg" variant="outline" className="border-2 border-white text-white" asChild data-testid="button-call-deals">
                   <a href="tel:+50928126000">Appelez: 2812-6000</a>

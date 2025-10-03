@@ -54,7 +54,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fiber%20Optic%20Pro%20150Mbps%20%C3%A0%2070%24%20d'Access%20Haiti."
               data-testid="card-plan-pro"
             />
             <PricingCard
@@ -72,7 +72,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fiber%20Optic%20Advance%20250Mbps%20%C3%A0%20120%24%20d'Access%20Haiti."
               data-testid="card-plan-advance"
             />
             <PricingCard
@@ -88,7 +88,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fiber%20Optic%20Biz%20400Mbps%20%C3%A0%20200%24%20d'Access%20Haiti."
               data-testid="card-plan-biz"
             />
           </div>
@@ -210,7 +210,7 @@ export default function Internet() {
                   Une passerelle de haute qualité conçue pour les solutions FTTH, offrant une technologie avancée pour une connexion réseau haut débit fiable.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20Fiber%20Box%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
@@ -233,7 +233,7 @@ export default function Internet() {
                   Tout neuf et prêt à l'emploi, cet article non ouvert et non endommagé est livré dans son emballage d'origine.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20FiberBox%20Pro%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
@@ -256,7 +256,7 @@ export default function Internet() {
                   Un terminal de réseau optique conforme conçu pour les environnements domestiques et professionnels avancés nécessitant un support premium.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20FiberBox%20Pro%20Max%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
@@ -309,7 +309,7 @@ export default function Internet() {
                   <li>• Garantie de 3 mois</li>
                 </ul>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%204G%20LTE%20Basic%2010Mbps%20%C3%A0%2039.99%24%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"
@@ -340,7 +340,7 @@ export default function Internet() {
                   <li>• Garantie de 3 mois</li>
                 </ul>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%204G%20LTE%20Regular%2015Mbps%20%C3%A0%2059.99%24%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"
@@ -371,7 +371,7 @@ export default function Internet() {
                   <li>• Garantie de 3 mois</li>
                 </ul>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%204G%20LTE%20Premium%2020Mbps%20%C3%A0%2089.99%24%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"
@@ -413,7 +413,7 @@ export default function Internet() {
                   Restez connecté où que vous alliez, de votre voiture à tout espace public. Profitez de vitesses fulgurantes et partagez la connectivité avec jusqu'à 8 amis.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20Hotspot%204G%20LTE%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
@@ -439,7 +439,7 @@ export default function Internet() {
                   Cette solution tout-en-un offre une batterie de secours intégrée et une connectivité Wi-Fi, assurant un service ininterrompu et une couverture intérieure exceptionnelle.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l'%C3%A9quipement%20Indoor%20LTE%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
@@ -465,7 +465,7 @@ export default function Internet() {
                   Conçu pour des besoins avancés, cet appareil étend la couverture Wi-Fi flexible et VoIP/VoLTE, parfait pour des installations CPE extérieures complètes.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l'%C3%A9quipement%20Outdoor%20LTE%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center text-primary hover:underline"
@@ -493,7 +493,7 @@ export default function Internet() {
                   Pas de problème, nous avons ce qu'il vous faut.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20apporter%20mon%20propre%20%C3%A9quipement%20avec%20Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
@@ -514,7 +514,7 @@ export default function Internet() {
                   Profitez d'Internet haute vitesse partout au pays.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20solutions%20AirFiber%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
@@ -555,7 +555,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20AirFiber%20Basic%2030Mbps%20%C3%A0%2060%24%20d'Access%20Haiti."
               data-testid="card-plan-airfiber-basic"
             />
             <PricingCard
@@ -571,7 +571,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20AirFiber%20Access%2050Mbps%20%C3%A0%2075.90%24%20d'Access%20Haiti."
               data-testid="card-plan-airfiber-access"
             />
             <PricingCard
@@ -587,7 +587,7 @@ export default function Internet() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20AirFiber%20Streaming%20Plus%20125Mbps%20%C3%A0%20163.90%24%20d'Access%20Haiti."
               data-testid="card-plan-airfiber-streaming"
             />
           </div>
@@ -645,7 +645,7 @@ export default function Internet() {
                   </li>
                 </ul>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20forfaits%20journaliers%20Pr%C3%A9pay%C3%A9s%20Al%C3%A8z%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2 w-full"
@@ -685,7 +685,7 @@ export default function Internet() {
                   </li>
                 </ul>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20forfaits%20volume%20Pr%C3%A9pay%C3%A9s%20Al%C3%A8z%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2 w-full"
@@ -703,7 +703,7 @@ export default function Internet() {
               Profitez au maximum de votre expérience Access Haiti avec les dernières technologies et services.
             </p>
             <a
-              href="https://wa.me/50939126000"
+              href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20appareils%20et%20services%20d'Access%20Haiti."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"

@@ -16,6 +16,7 @@ interface BundleCardProps {
   bundleSavings: string[];
   badge?: string;
   highlighted?: boolean;
+  whatsappUrl?: string;
 }
 
 export default function BundleCard({
@@ -30,6 +31,7 @@ export default function BundleCard({
   bundleSavings,
   badge,
   highlighted = false,
+  whatsappUrl = "https://wa.me/50939126000?text=Bonjour%2C%20je%20souhaite%20parler%20%C3%A0%20un%20agent%20pour%20un%20bundle%20Internet%2BTV.",
 }: BundleCardProps) {
   return (
     <Card
@@ -130,7 +132,7 @@ export default function BundleCard({
           asChild
           data-testid="button-talk-to-agent"
         >
-          <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Parler à un agent</a>
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">Parler à un agent</a>
         </Button>
       </CardFooter>
     </Card>

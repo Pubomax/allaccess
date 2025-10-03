@@ -23,7 +23,8 @@ export default function Illimite() {
         "Support VIP",
         "WiFi avancé"
       ],
-      popular: false
+      popular: false,
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20Forfait%20Essentiel%20(100%20Mbps%20%2B%20T%C3%A9l%C3%A9Haiti%20Go%20%2B%20Hotspot)%20d'Access%20Haiti."
     },
     {
       id: "premium",
@@ -41,7 +42,8 @@ export default function Illimite() {
         "Support prioritaire 24/7",
         "Routeur WiFi 6"
       ],
-      popular: true
+      popular: true,
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20Forfait%20Premium%20(500%20Mbps%20%2B%20T%C3%A9l%C3%A9Haiti%20Flex%20%2B%20Hotspot)%20d'Access%20Haiti."
     },
     {
       id: "ultimate",
@@ -61,7 +63,8 @@ export default function Illimite() {
         "Routeur WiFi 6 Ultra",
         "FiberGuard protection"
       ],
-      popular: false
+      popular: false,
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20Forfait%20Ultime%20(1%20Gbps%20%2B%20T%C3%A9l%C3%A9Haiti%20Best%20%2B%20FiberGuard)%20d'Access%20Haiti."
     }
   ];
 
@@ -115,7 +118,8 @@ export default function Illimite() {
       upload: "15 Mbps",
       tv: "TéléHaiti Go",
       price: "$50",
-      features: ["Streaming 4K", "Appareils multiples", "Illimité"]
+      features: ["Streaming 4K", "Appareils multiples", "Illimité"],
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fiber%20Starter%20(100%20Mbps)%20d'Access%20Haiti."
     },
     {
       name: "Standard Fiber",
@@ -123,7 +127,8 @@ export default function Illimite() {
       upload: "20 Mbps",
       tv: "TéléHaiti Flex",
       price: "$75",
-      features: ["Vidéoconférence", "Télétravail", "Maison connectée"]
+      features: ["Vidéoconférence", "Télétravail", "Maison connectée"],
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Standard%20Fiber%20(200%20Mbps)%20d'Access%20Haiti."
     },
     {
       name: "Advanced Fiber",
@@ -131,7 +136,8 @@ export default function Illimite() {
       upload: "50 Mbps",
       tv: "TéléHaiti Flex",
       price: "$100",
-      features: ["Gaming rapide", "Transferts fichiers", "Streaming multiple"]
+      features: ["Gaming rapide", "Transferts fichiers", "Streaming multiple"],
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Advanced%20Fiber%20(500%20Mbps)%20d'Access%20Haiti."
     },
     {
       name: "Ultra Fiber",
@@ -139,7 +145,8 @@ export default function Illimite() {
       upload: "100 Mbps",
       tv: "TéléHaiti Best",
       price: "$150",
-      features: ["8K streaming", "Serveurs web", "Analytique temps réel"]
+      features: ["8K streaming", "Serveurs web", "Analytique temps réel"],
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Ultra%20Fiber%20(1%20Gbps)%20d'Access%20Haiti."
     }
   ];
 
@@ -156,7 +163,7 @@ export default function Illimite() {
         }}
         secondaryCta={{
           label: "Nous Contacter",
-          href: "https://wa.me/50939126000"
+          href: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20forfaits%20illimit%C3%A9s%20d'Access%20Haiti."
         }}
       />
 
@@ -239,7 +246,7 @@ export default function Illimite() {
                     asChild
                     data-testid={`button-select-${bundle.id}`}
                   >
-                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Souscrire Maintenant</a>
+                    <a href={`https://wa.me/50939126000?text=${bundle.whatsappMessage}`} target="_blank" rel="noopener noreferrer">Souscrire Maintenant</a>
                   </Button>
                 </CardFooter>
               </Card>
@@ -301,7 +308,7 @@ export default function Illimite() {
                 </CardContent>
                 <CardFooter>
                   <Button variant="outline" className="w-full" asChild data-testid={`button-fiber-${idx}`}>
-                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Commander</a>
+                    <a href={`https://wa.me/50939126000?text=${plan.whatsappMessage}`} target="_blank" rel="noopener noreferrer">Commander</a>
                   </Button>
                 </CardFooter>
               </Card>
@@ -346,7 +353,7 @@ export default function Illimite() {
                     </li>
                   </ul>
                   <Button className="w-full" asChild data-testid="button-fiberguard">
-                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">En Savoir Plus</a>
+                    <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20service%20FiberGuard%20Protection%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">En Savoir Plus</a>
                   </Button>
                 </div>
               </div>
@@ -415,7 +422,7 @@ export default function Illimite() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" asChild data-testid="button-cta-contact">
-                <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Nous Contacter</a>
+                <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20forfaits%20illimit%C3%A9s%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">Nous Contacter</a>
               </Button>
               <Button size="lg" variant="outline" asChild data-testid="button-cta-coverage">
                 <Link href="/couverture">Vérifier la Couverture</Link>

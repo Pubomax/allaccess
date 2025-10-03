@@ -15,18 +15,21 @@ export default function Entreprise() {
       title: t('business.services.cameras.title') as string,
       description: t('business.services.cameras.desc') as string,
       cta: t('business.services.cameras.cta') as string,
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20cam%C3%A9ras%20de%20s%C3%A9curit%C3%A9%20pour%20entreprise%20d'Access%20Haiti.",
     },
     {
       icon: Phone,
       title: t('business.services.voip.title') as string,
       description: t('business.services.voip.desc') as string,
       cta: t('business.services.voip.cta') as string,
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20solutions%20VoIP%20pour%20entreprise%20d'Access%20Haiti.",
     },
     {
       icon: Shield,
       title: t('business.services.firewall.title') as string,
       description: t('business.services.firewall.desc') as string,
       cta: t('business.services.firewall.cta') as string,
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20solutions%20de%20s%C3%A9curit%C3%A9%20r%C3%A9seau%20pour%20entreprise%20d'Access%20Haiti.",
     },
     {
       icon: Wifi,
@@ -40,6 +43,7 @@ export default function Entreprise() {
       title: t('business.services.cabling.title') as string,
       description: t('business.services.cabling.desc') as string,
       cta: t('business.services.cabling.cta') as string,
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20solutions%20de%20c%C3%A2blage%20r%C3%A9seau%20pour%20entreprise%20d'Access%20Haiti.",
     },
   ];
 
@@ -49,18 +53,21 @@ export default function Entreprise() {
       description: t('business.solutions.small.desc') as string,
       features: t('business.solutions.small.features') as string[],
       cta: t('business.solutions.small.cta') as string,
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20solutions%20pour%20petites%20entreprises%20d'Access%20Haiti.",
     },
     {
       title: t('business.solutions.medium.title') as string,
       description: t('business.solutions.medium.desc') as string,
       features: t('business.solutions.medium.features') as string[],
       cta: t('business.solutions.medium.cta') as string,
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20solutions%20pour%20moyennes%20entreprises%20d'Access%20Haiti.",
     },
     {
       title: t('business.solutions.large.title') as string,
       description: t('business.solutions.large.desc') as string,
       features: t('business.solutions.large.features') as string[],
       cta: t('business.solutions.large.cta') as string,
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20solutions%20pour%20grandes%20entreprises%20d'Access%20Haiti.",
     },
   ];
 
@@ -91,7 +98,7 @@ export default function Entreprise() {
         subtitle={t('business.hero.subtitle') as string}
         primaryCta={{
           label: t('business.hero.cta') as string,
-          href: "https://wa.me/50939126000"
+          href: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20solutions%20Business%20d'Access%20Haiti."
         }}
       />
 
@@ -129,7 +136,7 @@ export default function Entreprise() {
                       className="w-full" 
                       data-testid={`button-service-${idx}`}
                     >
-                      <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                      <a href={service.whatsappUrl} target="_blank" rel="noopener noreferrer">
                         {service.cta}
                       </a>
                     </Button>
@@ -174,7 +181,7 @@ export default function Entreprise() {
                     className="w-full" 
                     data-testid={`button-solution-${idx}`}
                   >
-                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                    <a href={solution.whatsappUrl} target="_blank" rel="noopener noreferrer">
                       {solution.cta}
                     </a>
                   </Button>
@@ -229,7 +236,7 @@ export default function Entreprise() {
               variant="secondary"
               data-testid="button-send-specs"
             >
-              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20souhaite%20obtenir%20un%20devis%20pour%20mes%20besoins%20d'entreprise." target="_blank" rel="noopener noreferrer">
                 {t('business.cta.specs')}
               </a>
             </Button>
@@ -240,7 +247,7 @@ export default function Entreprise() {
               className="bg-transparent border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
               data-testid="button-whatsapp-contact"
             >
-              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20souhaite%20obtenir%20un%20devis%20pour%20mes%20besoins%20d'entreprise." target="_blank" rel="noopener noreferrer">
                 {t('business.cta.whatsapp')}
               </a>
             </Button>
@@ -273,7 +280,7 @@ export default function Entreprise() {
               className="text-lg px-8"
               data-testid="button-contact-expert"
             >
-              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20souhaite%20obtenir%20un%20devis%20pour%20mes%20besoins%20d'entreprise." target="_blank" rel="noopener noreferrer">
                 {t('business.hero.cta')}
               </a>
             </Button>

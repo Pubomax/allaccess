@@ -21,7 +21,7 @@ export default function InternetFixe() {
         }}
         secondaryCta={{
           label: "Contactez-nous",
-          href: "https://wa.me/50939126000"
+          href: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l'Internet%20Fixe%20d'Access%20Haiti."
         }}
         imageSrc={fiberImage}
         imageAlt="Internet Fixe Access Haiti"
@@ -52,7 +52,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fibre%20Optique%20Pro%20(150Mbps%20-%20%2470%2Fmois)%20d'Access%20Haiti."
               data-testid="card-plan-fiber-pro"
             />
             <PricingCard
@@ -70,7 +70,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fibre%20Optique%20Advance%20(250Mbps%20-%20%24120%2Fmois)%20d'Access%20Haiti."
               data-testid="card-plan-fiber-advance"
             />
             <PricingCard
@@ -86,7 +86,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fibre%20Optique%20Biz%20(400Mbps%20-%20%24200%2Fmois)%20d'Access%20Haiti."
               data-testid="card-plan-fiber-biz"
             />
           </div>
@@ -201,7 +201,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20AirFiber%20Basic%20(30Mbps%20-%20%2460%2Fmois)%20d'Access%20Haiti."
               data-testid="card-plan-airfiber-basic"
             />
             <PricingCard
@@ -217,7 +217,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20AirFiber%20Access%20(50Mbps%20-%20%2475.90%2Fmois)%20d'Access%20Haiti."
               data-testid="card-plan-airfiber-access"
             />
             <PricingCard
@@ -233,7 +233,7 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20AirFiber%20Streaming%20Plus%20(125Mbps%20-%20%24163.90%2Fmois)%20d'Access%20Haiti."
               data-testid="card-plan-airfiber-streaming"
             />
           </div>
@@ -286,7 +286,7 @@ export default function InternetFixe() {
                   <span className="text-muted-foreground">installation unique</span>
                 </div>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20syst%C3%A8me%20Mesh%20WiFi%20Premium%20(%24150)%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"

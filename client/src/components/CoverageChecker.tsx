@@ -132,7 +132,7 @@ export default function CoverageChecker() {
                       <Link href="/internet">Voir les Plans</Link>
                     </Button>
                     <Button variant="outline" asChild data-testid="button-contact">
-                      <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Contactez-nous</a>
+                      <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20vos%20plans%20Internet%20Fibre%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">Contactez-nous</a>
                     </Button>
                   </div>
                 </div>
@@ -152,7 +152,7 @@ export default function CoverageChecker() {
                       <Link href="/mobile">Explorer Mobile 4G LTE</Link>
                     </Button>
                     <Button variant="outline" asChild data-testid="button-contact-mobile">
-                      <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Être Notifié (Fibre)</a>
+                      <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20notifi%C3%A9(e)%20quand%20la%20fibre%20sera%20disponible%20dans%20ma%20zone." target="_blank" rel="noopener noreferrer">Être Notifié (Fibre)</a>
                     </Button>
                   </div>
                 </div>
@@ -168,7 +168,7 @@ export default function CoverageChecker() {
                     Nos services ne sont pas encore disponibles dans cette zone. Nous étendons constamment notre couverture. Contactez-nous pour être notifié quand nous arriverons dans votre quartier.
                   </p>
                   <Button variant="default" asChild data-testid="button-contact-notify">
-                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Me Notifier</a>
+                    <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20notifi%C3%A9(e)%20quand%20la%20couverture%20sera%20disponible%20dans%20ma%20zone." target="_blank" rel="noopener noreferrer">Me Notifier</a>
                   </Button>
                 </div>
               </>

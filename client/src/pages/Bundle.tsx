@@ -16,6 +16,7 @@ export default function Bundle() {
       channels: "+ 94 chaînes",
       description: "Commencez avec notre forfait d'entrée de gamme. Profitez de la meilleure télévision et Internet des Caraïbes.",
       price: "70",
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Pro%20Go%20(150Mbps%2B94ch)%20%C3%A0%2070%24%20d'Access%20Haiti.",
       features: [
         "Données illimitées",
         "Installation gratuite avec paiement de 3 mois d'avance.",
@@ -47,6 +48,7 @@ export default function Bundle() {
       price: "120",
       badge: "Populaire",
       highlighted: true,
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Advance%20Flex%20(250Mbps%2B126ch)%20%C3%A0%20120%24%20d'Access%20Haiti.",
       features: [
         "Données illimitées",
         "Installation gratuite avec paiement de 3 mois d'avance.",
@@ -76,6 +78,7 @@ export default function Bundle() {
       channels: "+ 138 chaînes",
       description: "Profitez de l'illimité : vitesse fibre fulgurante jusqu'à 30Mbps, toutes les chaînes locales et internationales plus stations radio gratuites.",
       price: "200",
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Biz%20Premier%20(400Mbps%2B138ch)%20%C3%A0%20200%24%20d'Access%20Haiti.",
       features: [
         "Données illimitées",
         "Installation gratuite avec paiement de 3 mois d'avance.",
@@ -107,7 +110,8 @@ export default function Bundle() {
       price: "63.99",
       channels: "94 Chaînes",
       speed: "12 Mbps Téléchargement",
-      savings: "Excellent rapport qualité-prix"
+      savings: "Excellent rapport qualité-prix",
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20LTE%20TV%20BasicGo%20(94ch%2B12Mbps)%20%C3%A0%2063.99%24%20d'Access%20Haiti."
     },
     {
       name: "RegularFlex",
@@ -115,14 +119,16 @@ export default function Bundle() {
       channels: "126 Chaînes",
       speed: "15 Mbps Téléchargement",
       savings: "Économisez jusqu'à $30",
-      badge: "Populaire"
+      badge: "Populaire",
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20LTE%20TV%20RegularFlex%20(126ch%2B15Mbps)%20%C3%A0%2099.99%24%20d'Access%20Haiti."
     },
     {
       name: "PremiumPremier",
       price: "149.99",
       channels: "138 Chaînes",
       speed: "20 Mbps Téléchargement",
-      savings: "Économisez jusqu'à $20"
+      savings: "Économisez jusqu'à $20",
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20LTE%20TV%20PremiumPremier%20(138ch%2B20Mbps)%20%C3%A0%20149.99%24%20d'Access%20Haiti."
     }
   ];
 
@@ -140,14 +146,14 @@ export default function Bundle() {
       description: "Recevez 5% de réduction en payant 6 mois d'avance",
       savings: "5% de réduction",
       ctaLabel: "En Savoir Plus",
-      ctaHref: "https://wa.me/50939126000"
+      ctaHref: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l'offre%20de%20paiement%206%20mois%20avec%205%25%20de%20r%C3%A9duction%20d'Access%20Haiti."
     },
     {
       title: "Paiement 12 Mois",
       description: "Économisez 10% en payant un an d'avance",
       savings: "10% de réduction",
       ctaLabel: "En Savoir Plus",
-      ctaHref: "https://wa.me/50939126000"
+      ctaHref: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l'offre%20de%20paiement%2012%20mois%20avec%2010%25%20de%20r%C3%A9duction%20d'Access%20Haiti."
     },
     {
       title: "Bundle Internet + TV",
@@ -162,7 +168,7 @@ export default function Bundle() {
       description: "Ajoutez un troisième service et économisez 50%",
       savings: "Jusqu'à 50%",
       ctaLabel: "Calculer",
-      ctaHref: "https://wa.me/50939126000"
+      ctaHref: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l'offre%2050%25%20sur%20le%203e%20service%20d'Access%20Haiti."
     },
     {
       title: "Forfait Mobile + Hotspot",
@@ -186,7 +192,7 @@ export default function Bundle() {
         }}
         secondaryCta={{
           label: "Parler à un agent",
-          href: "https://wa.me/50939126000"
+          href: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20bundles%20Internet%2BTV%20d'Access%20Haiti."
         }}
       />
 
@@ -314,7 +320,7 @@ export default function Bundle() {
                     </div>
                   )}
                   <Button variant="outline" className="w-full" asChild data-testid={`button-see-lte-plan-${bundle.name.toLowerCase()}`}>
-                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Voir Détails du Plan</a>
+                    <a href={bundle.whatsappUrl} target="_blank" rel="noopener noreferrer">Voir Détails du Plan</a>
                   </Button>
                 </CardContent>
               </Card>
@@ -362,7 +368,7 @@ export default function Bundle() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" className="bg-white text-primary" asChild data-testid="button-contact-bundle">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Nous Contacter</a>
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20souhaite%20parler%20%C3%A0%20un%20agent%20concernant%20les%20bundles%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">Nous Contacter</a>
                 </Button>
                 <Button size="lg" variant="outline" className="border-2 border-white text-white" asChild data-testid="button-call-bundle">
                   <a href="tel:+50928126000">Appeler : 2812-6000</a>

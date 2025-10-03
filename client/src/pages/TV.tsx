@@ -54,7 +54,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20TeleHaiti%20Relax%20(52%20cha%C3%AEnes)%20%C3%A0%201000%20HTG%20d'Access%20Haiti."
               data-testid="card-prepaid-relax"
             />
             <PricingCard
@@ -70,7 +70,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20TeleHaiti%20Relax%20Pro%20(99%20cha%C3%AEnes)%20%C3%A0%202700%20HTG%20d'Access%20Haiti."
               data-testid="card-prepaid-relax-pro"
             />
             <PricingCard
@@ -84,7 +84,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20TeleHaiti%20Relax%20Max%20(124%20cha%C3%AEnes)%20%C3%A0%204000%20HTG%20d'Access%20Haiti."
               data-testid="card-prepaid-relax-max"
             />
           </div>
@@ -184,7 +184,7 @@ export default function TV() {
                   <p className="text-muted-foreground mb-2">Pour 30 jours + taxes et équipement</p>
                   <p className="text-sm text-muted-foreground mb-6">*Fiber ou Air Fiber requis</p>
                   <a
-                    href="https://wa.me/50939126000"
+                    href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20WiFoot%20(14%20cha%C3%AEnes%20sportives)%20%C3%A0%20500%20HTG%20d'Access%20Haiti."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
@@ -227,7 +227,7 @@ export default function TV() {
                 "TCA non incluse"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20TeleHaiti%20Wireless%20Alpha%20(24%20cha%C3%AEnes)%20%C3%A0%20300%20HTG%2Fmois%20d'Access%20Haiti."
               data-testid="card-wireless-alpha"
             />
             <PricingCard
@@ -241,7 +241,7 @@ export default function TV() {
                 "TCA non incluse"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20TeleHaiti%20Wireless%20Leger%20(61%20cha%C3%AEnes)%20%C3%A0%20500%20HTG%2Fmois%20d'Access%20Haiti."
               data-testid="card-wireless-leger"
             />
             <PricingCard
@@ -257,7 +257,7 @@ export default function TV() {
                 "TCA non incluse"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20TeleHaiti%20Wireless%20Super%20(94%20cha%C3%AEnes)%20%C3%A0%201200%20HTG%2Fmois%20d'Access%20Haiti."
               data-testid="card-wireless-super"
             />
             <PricingCard
@@ -271,7 +271,7 @@ export default function TV() {
                 "TCA non incluse"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20TeleHaiti%20Wireless%20Ultra%20(106%20cha%C3%AEnes)%20%C3%A0%202200%20HTG%2Fmois%20d'Access%20Haiti."
               data-testid="card-wireless-ultra"
             />
             <PricingCard
@@ -285,7 +285,7 @@ export default function TV() {
                 "TCA non incluse"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20TeleHaiti%20Wireless%20Best%20(126%20cha%C3%AEnes)%20%C3%A0%202800%20HTG%2Fmois%20d'Access%20Haiti."
               data-testid="card-wireless-best"
             />
           </div>
@@ -316,7 +316,7 @@ export default function TV() {
                   <p className="text-muted-foreground mb-2">Par mois + taxes et équipement</p>
                   <p className="text-sm text-muted-foreground mb-6">*Forfait Fiber ou Air Fiber spécifique requis</p>
                   <a
-                    href="https://wa.me/50939126000"
+                    href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20Full%20(138%20cha%C3%AEnes%20avec%20Premium%2FDisney%2FDiscovery)%20%C3%A0%203500%20HTG%2Fmois%20d'Access%20Haiti."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
@@ -381,7 +381,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Internet%2BTV%20Go%20(94%20cha%C3%AEnes)%20%C3%A0%209.99%24%20d'Access%20Haiti."
               data-testid="card-bundle-go"
             />
             <PricingCard
@@ -395,7 +395,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Internet%2BTV%20Flex%20(126%20cha%C3%AEnes)%20%C3%A0%2019.99%24%20d'Access%20Haiti."
               data-testid="card-bundle-flex"
             />
             <PricingCard
@@ -407,7 +407,7 @@ export default function TV() {
                 "Taxes non incluses"
               ]}
               ctaLabel="S'inscrire maintenant"
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Internet%2BTV%20Premier%20(138%20cha%C3%AEnes)%20%C3%A0%2029.99%24%20d'Access%20Haiti."
               data-testid="card-bundle-premier"
             />
           </div>
@@ -437,7 +437,7 @@ export default function TV() {
                 <p className="text-muted-foreground mb-2">Par mois + taxes et équipement</p>
                 <p className="text-sm text-muted-foreground mb-8">*Forfait Fiber ou Air Fiber spécifique requis</p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20Full%2B%20IPTV%20(174%20cha%C3%AEnes)%20%C3%A0%2039.99%24%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-12 py-4 text-lg font-semibold hover-elevate active-elevate-2"
@@ -493,7 +493,7 @@ export default function TV() {
 
           <div className="text-center">
             <a
-              href="https://wa.me/50939126000"
+              href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20forfaits%20internationaux%20TeleHaiti%20d'Access%20Haiti."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center text-primary hover:underline text-lg font-semibold"
@@ -524,7 +524,7 @@ export default function TV() {
                   Maximisez votre expérience du forfait Sports. Nous couvrons tous les sports et tous les grands championnats du monde.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20Sports%20TeleHaiti%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center text-primary hover:underline font-semibold"
@@ -545,7 +545,7 @@ export default function TV() {
                   Du contenu français à l'anglais, assurez la sécurité de vos enfants avec nous. Nous offrons également un contrôle parental sur certains appareils.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20Enfants%20TeleHaiti%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center text-chart-2 hover:underline font-semibold"
@@ -566,7 +566,7 @@ export default function TV() {
                   Telehaiti redéfinit le divertissement à domicile. Profitez des meilleurs films directement depuis votre salon.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20Films%20TeleHaiti%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center text-chart-3 hover:underline font-semibold"
@@ -587,7 +587,7 @@ export default function TV() {
                   Contenu premium de HBO et Cinemax. Telehaiti offre les meilleures émissions aux meilleurs prix.
                 </p>
                 <a
-                  href="https://wa.me/50939126000"
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20Films%20Premium%20(HBO%2FCinemax)%20TeleHaiti%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center text-chart-4 hover:underline font-semibold"

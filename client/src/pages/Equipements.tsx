@@ -99,7 +99,7 @@ export default function Equipements() {
         }}
         secondaryCta={{
           label: "Contactez-nous",
-          href: "https://wa.me/50939126000"
+          href: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20%C3%A9quipements%20d'Access%20Haiti."
         }}
       />
 
@@ -167,10 +167,10 @@ export default function Equipements() {
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <Button variant="default" size="lg" asChild data-testid="button-schedule-install">
-              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Planifier Installation</a>
+              <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l'installation%20professionnelle%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">Planifier Installation</a>
             </Button>
             <Button variant="outline" size="lg" asChild data-testid="button-support">
-              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">Support Technique</a>
+              <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20support%20technique%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">Support Technique</a>
             </Button>
           </div>
         </div>

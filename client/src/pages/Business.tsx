@@ -20,7 +20,8 @@ export default function Business() {
         "Gestion via application mobile"
       ],
       price: "$150",
-      priceDetail: "installation unique"
+      priceDetail: "installation unique",
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20Mesh%20WiFi%20System%20d'Access%20Haiti."
     },
     {
       title: "Caméras de Sécurité",
@@ -34,7 +35,8 @@ export default function Business() {
         "Accès mobile à distance"
       ],
       price: "À partir de $99",
-      priceDetail: "par caméra"
+      priceDetail: "par caméra",
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20Cam%C3%A9ras%20de%20S%C3%A9curit%C3%A9%20d'Access%20Haiti."
     },
     {
       title: "Maison Connectée",
@@ -48,7 +50,8 @@ export default function Business() {
         "Contrôle vocal (Alexa, Google)"
       ],
       price: "Solution personnalisée",
-      priceDetail: "selon vos besoins"
+      priceDetail: "selon vos besoins",
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20Maison%20Connect%C3%A9e%20d'Access%20Haiti."
     },
     {
       title: "Backup Internet",
@@ -62,7 +65,8 @@ export default function Business() {
         "Rapport de disponibilité"
       ],
       price: "À partir de $50/mois",
-      priceDetail: "connexion de backup"
+      priceDetail: "connexion de backup",
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20Backup%20Internet%20d'Access%20Haiti."
     },
     {
       title: "Contrôle Parental",
@@ -76,7 +80,8 @@ export default function Business() {
         "Géolocalisation sécurisée"
       ],
       price: "Inclus",
-      priceDetail: "avec Mesh WiFi"
+      priceDetail: "avec Mesh WiFi",
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20Contr%C3%B4le%20Parental%20d'Access%20Haiti."
     },
     {
       title: "Réseau Invité",
@@ -90,7 +95,8 @@ export default function Business() {
         "Configuration facile"
       ],
       price: "Inclus",
-      priceDetail: "configuration standard"
+      priceDetail: "configuration standard",
+      whatsappMessage: "Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20R%C3%A9seau%20Invit%C3%A9%20d'Access%20Haiti."
     }
   ];
 
@@ -127,7 +133,7 @@ export default function Business() {
         subtitle="Solutions complètes pour la maison connectée: Mesh WiFi, caméras de sécurité, contrôle intelligent et backup internet. Vivez dans le confort et la sécurité."
         primaryCta={{
           label: "Demander un Devis",
-          href: "https://wa.me/50939126000"
+          href: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20vos%20solutions%20pour%20la%20maison%20d'Access%20Haiti."
         }}
         secondaryCta={{
           label: "Voir les Solutions",
@@ -201,7 +207,7 @@ export default function Business() {
                     ))}
                   </ul>
                   <div className="mt-6">
-                    <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                    <a href={`https://wa.me/50939126000?text=${solution.whatsappMessage}`} target="_blank" rel="noopener noreferrer">
                       <Button className="w-full" variant="outline" data-testid={`button-solution-${idx}`}>
                         En savoir plus
                       </Button>
@@ -308,7 +314,7 @@ export default function Business() {
                 </div>
               </div>
               <div className="mt-8">
-                <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20vos%20offres%20sp%C3%A9ciales%20combin%C3%A9es%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">
                   <Button className="w-full" size="lg" data-testid="button-request-quote">
                     Demander un Devis Gratuit
                   </Button>
@@ -328,7 +334,7 @@ export default function Business() {
             Contactez-nous pour une consultation gratuite et découvrez comment rendre votre maison plus intelligente et sécurisée
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20une%20consultation%20gratuite%20pour%20transformer%20ma%20maison%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">
               <Button size="lg" data-testid="button-contact-home-solutions">
                 <Home className="w-4 h-4 mr-2" />
                 Consultation Gratuite
