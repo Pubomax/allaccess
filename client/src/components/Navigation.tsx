@@ -9,46 +9,47 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { Menu, X, Globe, MapPin, Zap, Smartphone, Wifi, Package, Tv2, ChevronDown } from "lucide-react";
 import logoPath from "@assets/ah_logo_1024-2_1759436179486.png";
+import { useLanguage } from '@/contexts/LanguageContext';
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [location] = useLocation();
+  const { language, setLanguage, t } = useLanguage();
 
   const utilityLinksLeft = [
-    { label: "Personnel", path: "/" },
-    { label: "Entreprise", path: "/solutions" },
-    { label: "Prépayé", path: "/mobile" },
+    { label: t('nav.personal'), path: "/" },
+    { label: t('nav.business'), path: "/solutions" },
+    { label: t('nav.prepaid'), path: "/mobile" },
   ];
 
   const utilityLinksRight = [
-    { label: "Langue", path: "/", icon: Globe, disabled: true },
-    { label: "Nos Magasins", path: "/contact", icon: MapPin },
+    { label: t('nav.stores'), path: "/contact", icon: MapPin },
   ];
 
   const mainNavItems = [
-    { label: "Internet", path: "/internet" },
-    { label: "Télévision", path: "/tv" },
-    { label: "Solutions", path: "/solutions" },
-    { label: "Équipements", path: "/equipements" },
+    { label: t('nav.internet'), path: "/internet" },
+    { label: t('nav.television'), path: "/tv" },
+    { label: t('nav.solutions'), path: "/solutions" },
+    { label: t('nav.equipment'), path: "/equipements" },
   ];
 
   const mainNavActions = [
-    { label: "TV en direct", path: "/tv", variant: "default" as const },
-    { label: "Recharge", path: "/topup" },
+    { label: t('nav.tv_live'), path: "/tv", variant: "default" as const },
+    { label: t('nav.recharge'), path: "/topup" },
   ];
 
   const supportMenuItems = [
-    { label: "Contact", path: "/contact" },
-    { label: "FAQ", path: "/faq" },
-    { label: "Blog", path: "/blog" },
+    { label: t('nav.contact'), path: "/contact" },
+    { label: t('nav.faq'), path: "/faq" },
+    { label: t('nav.blog'), path: "/blog" },
   ];
 
   const iconNavItems = [
-    { label: "Illimité", path: "/illimite", icon: Zap },
-    { label: "Mobilité", path: "/mobile", icon: Smartphone },
-    { label: "Internet Fixe", path: "/internet-fixe", icon: Wifi },
-    { label: "Bundle", path: "/bundle", icon: Package },
-    { label: "Tele Haiti", path: "https://telehaiti.ht", icon: Tv2, external: true },
+    { label: t('nav.unlimited'), path: "/illimite", icon: Zap },
+    { label: t('nav.mobility'), path: "/mobile", icon: Smartphone },
+    { label: t('nav.fixed_internet'), path: "/internet-fixe", icon: Wifi },
+    { label: t('nav.bundle'), path: "/bundle", icon: Package },
+    { label: t('nav.tele_haiti'), path: "https://telehaiti.ht", icon: Tv2, external: true },
   ];
 
   return (
@@ -59,7 +60,7 @@ export default function Navigation() {
           <div className="flex items-center justify-between h-10">
             <div className="flex items-center gap-6">
               {utilityLinksLeft.map((item) => (
-                <Link key={item.path} href={item.path} data-testid={`link-utility-${item.label.toLowerCase()}`}>
+                <Link key={item.path} href={item.path} data-testid={`link-utility-${String(item.label).toLowerCase()}`}>
                   <span className="text-xs font-medium text-muted-foreground hover:text-foreground transition-colors">
                     {item.label}
                   </span>
@@ -67,24 +68,21 @@ export default function Navigation() {
               ))}
             </div>
             <div className="flex items-center gap-6">
+              <button
+                onClick={() => setLanguage(language === 'fr' ? 'en' : 'fr')}
+                className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
+                data-testid="link-utility-langue"
+              >
+                <Globe className="w-3.5 h-3.5" />
+                {language === 'fr' ? 'FR' : 'EN'}
+              </button>
               {utilityLinksRight.map((item, idx) => (
-                item.disabled ? (
-                  <span
-                    key={`utility-right-${idx}`}
-                    className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground cursor-not-allowed"
-                    data-testid={`link-utility-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
-                  >
+                <Link key={`utility-right-${idx}`} href={item.path} data-testid={`link-utility-${String(item.label).toLowerCase().replace(/\s+/g, '-')}`}>
+                  <span className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-colors">
                     <item.icon className="w-3.5 h-3.5" />
                     {item.label}
                   </span>
-                ) : (
-                  <Link key={`utility-right-${idx}`} href={item.path} data-testid={`link-utility-${item.label.toLowerCase().replace(/\s+/g, '-')}`}>
-                    <span className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-colors">
-                      <item.icon className="w-3.5 h-3.5" />
-                      {item.label}
-                    </span>
-                  </Link>
-                )
+                </Link>
               ))}
             </div>
           </div>
@@ -107,7 +105,7 @@ export default function Navigation() {
             {/* Desktop Main Nav */}
             <div className="hidden lg:flex items-center gap-6">
               {mainNavItems.map((item) => (
-                <Link key={item.path} href={item.path} data-testid={`link-${item.label.toLowerCase()}`}>
+                <Link key={item.path} href={item.path} data-testid={`link-${String(item.label).toLowerCase()}`}>
                   <span
                     className={`text-sm font-semibold transition-colors hover-elevate px-3 py-2 rounded-md ${
                       location === item.path ? "text-primary" : "text-foreground"
@@ -123,11 +121,11 @@ export default function Navigation() {
             <div className="hidden lg:flex items-center gap-3">
               {mainNavActions.map((item, idx) => (
                 item.variant === "default" ? (
-                  <Button key={`action-${idx}`} variant="default" size="sm" asChild data-testid={`button-${item.label.toLowerCase().replace(/\s+/g, '-')}`}>
+                  <Button key={`action-${idx}`} variant="default" size="sm" asChild data-testid={`button-${String(item.label).toLowerCase().replace(/\s+/g, '-')}`}>
                     <Link href={item.path}>{item.label}</Link>
                   </Button>
                 ) : (
-                  <Link key={`action-${idx}`} href={item.path} data-testid={`link-${item.label.toLowerCase().replace(/\s+/g, '-')}`}>
+                  <Link key={`action-${idx}`} href={item.path} data-testid={`link-${String(item.label).toLowerCase().replace(/\s+/g, '-')}`}>
                     <span className="text-sm font-medium text-foreground hover:text-primary transition-colors">
                       {item.label}
                     </span>
@@ -139,14 +137,14 @@ export default function Navigation() {
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
                   <Button variant="ghost" size="sm" className="gap-1" data-testid="button-support-menu">
-                    <span className="text-sm font-medium">Support</span>
+                    <span className="text-sm font-medium">{t('nav.support')}</span>
                     <ChevronDown className="w-3 h-3" />
                   </Button>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end" className="w-40">
                   {supportMenuItems.map((item) => (
                     <DropdownMenuItem key={item.path} asChild>
-                      <Link href={item.path} data-testid={`link-support-${item.label.toLowerCase()}`}>
+                      <Link href={item.path} data-testid={`link-support-${String(item.label).toLowerCase()}`}>
                         <span className="w-full cursor-pointer">{item.label}</span>
                       </Link>
                     </DropdownMenuItem>
@@ -180,7 +178,7 @@ export default function Navigation() {
                   href={item.path} 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  data-testid={`link-icon-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
+                  data-testid={`link-icon-${String(item.label).toLowerCase().replace(/\s+/g, '-')}`}
                 >
                   <div className="flex flex-col items-center gap-1 hover-elevate px-3 py-1 rounded-md transition-colors text-muted-foreground">
                     <item.icon className="w-5 h-5" />
@@ -188,7 +186,7 @@ export default function Navigation() {
                   </div>
                 </a>
               ) : (
-                <Link key={`icon-nav-${idx}`} href={item.path} data-testid={`link-icon-${item.label.toLowerCase().replace(/\s+/g, '-')}`}>
+                <Link key={`icon-nav-${idx}`} href={item.path} data-testid={`link-icon-${String(item.label).toLowerCase().replace(/\s+/g, '-')}`}>
                   <div
                     className={`flex flex-col items-center gap-1 hover-elevate px-3 py-1 rounded-md transition-colors ${
                       location === item.path ? "text-primary" : "text-muted-foreground"
@@ -301,7 +299,7 @@ export default function Navigation() {
             {/* Actions Mobile */}
             <div className="space-y-2">
               <Button variant="default" className="w-full" asChild>
-                <Link href="/topup" onClick={() => setIsMenuOpen(false)}>Recharge</Link>
+                <Link href="/topup" onClick={() => setIsMenuOpen(false)}>{t('nav.recharge')}</Link>
               </Button>
             </div>
           </div>

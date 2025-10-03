@@ -1,25 +1,28 @@
 import { Link } from "wouter";
 import { Phone, Mail, MapPin } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function Footer() {
+  const { t } = useLanguage();
+  
   const footerLinks = {
     services: [
-      { label: "Internet Fibre", href: "/internet" },
-      { label: "Mobile 4G LTE", href: "/mobile" },
-      { label: "TV Télehaiti", href: "/tv" },
-      { label: "Solutions d'Affaires", href: "/affaires" },
+      { label: t('footer.internet_fiber'), href: "/internet" },
+      { label: t('footer.mobile_4g'), href: "/mobile" },
+      { label: t('footer.tv_telehaiti'), href: "/tv" },
+      { label: t('footer.business_solutions'), href: "/affaires" },
     ],
     support: [
-      { label: "Vérifier Couverture", href: "/couverture" },
-      { label: "Contact", href: "/contact" },
-      { label: "Support", href: "/support" },
-      { label: "FAQ", href: "/faq" },
+      { label: t('footer.check_coverage'), href: "/couverture" },
+      { label: t('nav.contact'), href: "/contact" },
+      { label: t('nav.support'), href: "/support" },
+      { label: t('nav.faq'), href: "/faq" },
     ],
     company: [
-      { label: "À Propos", href: "/about" },
-      { label: "Promotions", href: "/promotions" },
-      { label: "Carrières", href: "/careers" },
-      { label: "Presse", href: "/press" },
+      { label: t('footer.about'), href: "/about" },
+      { label: t('footer.promotions'), href: "/promotions" },
+      { label: t('footer.careers'), href: "/careers" },
+      { label: t('footer.press'), href: "/press" },
     ],
   };
 
@@ -32,7 +35,7 @@ export default function Footer() {
               ACCESS <span className="text-foreground">HAITI</span>
             </h3>
             <p className="text-muted-foreground mb-6">
-              L'internet fibre le plus rapide en Haïti. Connectez-vous à l'excellence.
+              {t('footer.tagline')}
             </p>
             <div className="space-y-3">
               <div className="flex items-center gap-2 text-sm text-foreground">
@@ -53,7 +56,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-bold text-foreground mb-4">Services</h4>
+            <h4 className="font-bold text-foreground mb-4">{t('footer.services')}</h4>
             <ul className="space-y-3">
               {footerLinks.services.map((link) => (
                 <li key={link.href}>
@@ -68,7 +71,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-bold text-foreground mb-4">Support</h4>
+            <h4 className="font-bold text-foreground mb-4">{t('footer.support')}</h4>
             <ul className="space-y-3">
               {footerLinks.support.map((link) => (
                 <li key={link.href}>
@@ -83,7 +86,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-bold text-foreground mb-4">Entreprise</h4>
+            <h4 className="font-bold text-foreground mb-4">{t('footer.company')}</h4>
             <ul className="space-y-3">
               {footerLinks.company.map((link) => (
                 <li key={link.href}>
@@ -101,17 +104,17 @@ export default function Footer() {
         <div className="pt-8 border-t border-border">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-sm text-muted-foreground">
-              © 2025 Access Haiti. Tous droits réservés.
+              {t('footer.copyright')}
             </p>
             <div className="flex gap-6">
               <Link href="/privacy">
                 <span className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Confidentialité
+                  {t('footer.privacy')}
                 </span>
               </Link>
               <Link href="/terms">
                 <span className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Conditions
+                  {t('footer.terms')}
                 </span>
               </Link>
             </div>
