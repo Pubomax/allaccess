@@ -1,0 +1,49 @@
+	LTE contract Plans													
+	Plan name	DOWNLOAD	UPLOAD	Price	TCA	TOTAL - TAXES INCLUDED								
+	Basic 4G LTE	Up to 10 Mbps	Up to 2 Mbps - SHARED	 $ 30.00 	 $ 3.00 	 $ 33.00 								
+	Basic Plus	Up to 15 Mbps	Up to 2 Mbps - SHARED	 $ 39.99 	 $ 4.00 	 $ 43.99 								
+	Regular	Up to 20 Mbps	Up to 4 Mbps - SHARED	 $ 59.99 	 $ 6.00 	 $ 66.00 								
+	Premium	Up to 20 Mbps	Up to 1.5 Mbps - SHARED	 $ 89.99 	 $ 9.00 	 $ 100.00 								
+														
+														
+														
+	Plan name	Monthly	SET UP FEE	3M UPFRONT	TCA	TOTAL w/ TAXES included								
+	Basic 4G Lte	 $ 30.00 	 $ 50.00 	 $ 90.00 	 $ 14.00 	 $ 154.00 								
+HOTSPOT & INDOOR COMBO	Basic Plus	 $ 39.99 	 $ 50.00 	 $ 119.97 	 $ 17.00 	 $ 186.97 								
+	Regular	 $ 59.99 	 $ 50.00 	 $ 179.97 	 $ 23.00 	 $ 252.97 								
+	Premium	 $ 89.99 	 Free of charge 	 $ 269.97 	 $ 27.00 	 $ 296.97 								
+														
+														
+														
+	Plan name	Monthly	Configuration, installation & Labor	3M UPFRONT	TCA	TOTAL w/ TAXES included								
+ODU COMBO & Wi-Fi ROUTER NX30	Basic Plus	 $ 39.99 	 $ 145.00 	 $ 119.97 	 $ 26.50 	 $ 291.47 								
+	Regular	 $ 59.99 	 $ 145.00 	 $ 179.97 	 $ 32.50 	 $ 357.47 								
+	Premium	 $ 89.99 	 $ 40.00 	 $ 269.97 	 $ 27.00 	 $ 336.97 								
+														
+														
+	"HOTSPOT & INDOOR COMBO
+
+
+"	PAY 6 MONTHS IN ADVANCE GET 1 MONTH FREE + 1 FREE EQUIPMENT												
+														
+		PAY 6 MONTHS IN ADVANCE GET 1 MONTH FREE, Configuration, installation & Labor $ 40 + 10% TCA												
+														
+		PAY 10 MONTHS IN ADVANCE GET 2 MONTHS FREE + FREE INSTALL  + FREE SETUP												
+														
+		PAY 12 MONTHS IN ADVANCE GET 2 MONTHS FREE + FREE INSTALL  + FREE SETUP												
+														
+														
+														
+	Termes et Conditions:													
+	1- Le client doit télecharger et s'enregistrer sur l'application avant sa sortie du Magasin ( le plan ALPHA vient directement à partir de Basic simple Lte etc.... )													
+	2- Le client doit OBLIGATOIREMENT PAYER le prorata du mois en cours													
+	3-Il est primordial que tous les services soient accompagnés d'un service de TeleHaiti													
+	4- il vous faut une autorisation pour vendre le plan de service PREMIUM													
+														
+														
+		Abreviation: 												
+			3M UPFRONT = PAIEMENT 3 MOIS EN AVANCE											
+														
+		Priere de ne pas imprimer ces informations aux clients												
+														
+														
