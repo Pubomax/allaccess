@@ -68,14 +68,34 @@ export default function Navigation() {
               ))}
             </div>
             <div className="flex items-center gap-6">
-              <button
-                onClick={() => setLanguage(language === 'fr' ? 'en' : 'fr')}
-                className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
-                data-testid="link-utility-langue"
-              >
-                <Globe className="w-3.5 h-3.5" />
-                {language === 'fr' ? 'FR' : 'EN'}
-              </button>
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <button
+                    className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
+                    data-testid="button-language-menu"
+                  >
+                    <Globe className="w-3.5 h-3.5" />
+                    {language === 'fr' ? 'FR' : 'EN'}
+                    <ChevronDown className="w-3 h-3" />
+                  </button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="end" className="w-32">
+                  <DropdownMenuItem 
+                    onClick={() => setLanguage('fr')}
+                    className={language === 'fr' ? 'bg-accent' : ''}
+                    data-testid="option-language-fr"
+                  >
+                    <span className="w-full cursor-pointer">Français</span>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem 
+                    onClick={() => setLanguage('en')}
+                    className={language === 'en' ? 'bg-accent' : ''}
+                    data-testid="option-language-en"
+                  >
+                    <span className="w-full cursor-pointer">English</span>
+                  </DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
               {utilityLinksRight.map((item, idx) => (
                 <Link key={`utility-right-${idx}`} href={item.path} data-testid={`link-utility-${String(item.label).toLowerCase().replace(/\s+/g, '-')}`}>
                   <span className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-colors">
