@@ -334,7 +334,7 @@ export default function Stores() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" asChild data-testid="button-contact-whatsapp">
-              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20les%20magasins%20Access%20Haiti." target="_blank" rel="noopener noreferrer">
                 Contactez-nous sur WhatsApp
               </a>
             </Button>

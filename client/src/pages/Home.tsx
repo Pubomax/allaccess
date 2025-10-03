@@ -154,7 +154,7 @@ export default function Home() {
 
           <div className="text-center mt-12">
             <Button size="lg" asChild data-testid="button-go-unlimited">
-              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20forfaits%20illimit%C3%A9s%20Access%20Haiti%20(Fiber%2C%20Mobile%2C%20WiFi%2C%20TV)." target="_blank" rel="noopener noreferrer">
                 {t('home.unlimited.cta')}
               </a>
             </Button>
@@ -179,7 +179,7 @@ export default function Home() {
               price="50"
               features={t('home.plans.fiber_100.features') as string[]}
               ctaLabel={t('home.plans.choose') as string}
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20Fiber%20100Mbps%20%C3%A0%2050%24%20d'Access%20Haiti."
             />
             <PricingCard
               name={t('home.plans.all_access.name') as string}
@@ -188,14 +188,14 @@ export default function Home() {
               highlighted
               features={t('home.plans.all_access.features') as string[]}
               ctaLabel={t('home.plans.choose') as string}
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20All%20Access%20%C3%A0%2069%24%20d'Access%20Haiti."
             />
             <PricingCard
               name={t('home.plans.mobile.name') as string}
               price="39.99"
               features={t('home.plans.mobile.features') as string[]}
               ctaLabel={t('home.plans.choose') as string}
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20forfait%20Mobile%204G%20LTE%20%C3%A0%2039.99%24%20d'Access%20Haiti."
             />
           </div>
         </div>
@@ -220,12 +220,12 @@ export default function Home() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button size="lg" asChild data-testid="button-prepaid-internet">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l'Internet%20Pr%C3%A9pay%C3%A9%20Al%C3%A8z%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">
                     {t('home.prepaid.internet')}
                   </a>
                 </Button>
                 <Button variant="outline" size="lg" asChild data-testid="button-prepaid-tv">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20TV%20Pr%C3%A9pay%C3%A9e%20TeleHaiti%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">
                     {t('home.prepaid.tv')}
                   </a>
                 </Button>
@@ -313,7 +313,7 @@ export default function Home() {
               {t('home.security.subtitle')}
             </p>
             <Button size="lg" asChild data-testid="button-contact-expert">
-              <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20souhaite%20consulter%20un%20expert%20en%20s%C3%A9curit%C3%A9%20r%C3%A9seau%20Access%20Haiti." target="_blank" rel="noopener noreferrer">
                 {t('home.security.cta')}
               </a>
             </Button>
@@ -346,7 +346,7 @@ export default function Home() {
                   {t('home.business.broadband.desc')}
                 </p>
                 <Button variant="outline" size="sm" asChild data-testid="button-learn-broadband">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20services%20Business%20Broadband%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">
                     {t('home.business.learn_more')}
                   </a>
                 </Button>
@@ -365,7 +365,7 @@ export default function Home() {
                   {t('home.business.continuity.desc')}
                 </p>
                 <Button variant="outline" size="sm" asChild data-testid="button-learn-continuity">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20services%20Business%20Continuity%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">
                     {t('home.business.learn_more')}
                   </a>
                 </Button>
@@ -384,7 +384,7 @@ export default function Home() {
                   {t('home.business.managed_it.desc')}
                 </p>
                 <Button variant="outline" size="sm" asChild data-testid="button-learn-managed-it">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20services%20Managed%20IT%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">
                     {t('home.business.learn_more')}
                   </a>
                 </Button>
@@ -403,7 +403,7 @@ export default function Home() {
                   {t('home.business.security.desc')}
                 </p>
                 <Button variant="outline" size="sm" asChild data-testid="button-learn-security">
-                  <a href="https://wa.me/50939126000" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20services%20Network%20Security%20d'Access%20Haiti." target="_blank" rel="noopener noreferrer">
                     {t('home.business.learn_more')}
                   </a>
                 </Button>
@@ -430,7 +430,7 @@ export default function Home() {
               title={t('home.deals.free_install.title') as string}
               description={t('home.deals.free_install.desc') as string}
               ctaLabel={t('home.deals.free_install.cta') as string}
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l'offre%20d'installation%20gratuite%20Access%20Haiti."
               imageSrc={routerImage}
             />
             <DealCard
@@ -438,7 +438,7 @@ export default function Home() {
               title={t('home.deals.pay_6.title') as string}
               description={t('home.deals.pay_6.desc') as string}
               ctaLabel={t('home.deals.pay_6.cta') as string}
-              ctaHref="https://wa.me/50939126000"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l'offre%20'Payez%206%20mois%2C%20obtenez%201%20mois%20gratuit'%20d'Access%20Haiti."
             />
           </div>
         </div>
