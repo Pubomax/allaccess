@@ -18,6 +18,7 @@ export default function Navigation() {
 
   const utilityLinksLeft = [
     { label: t('nav.personal'), path: "/" },
+    { label: t('nav.business'), path: "/entreprise" },
     { label: t('nav.prepaid'), path: "/mobile" },
   ];
 
@@ -28,8 +29,7 @@ export default function Navigation() {
   const mainNavItems = [
     { label: t('nav.internet'), path: "/internet" },
     { label: t('nav.television'), path: "/tv" },
-    { label: t('nav.business'), path: "/entreprise" },
-    { label: t('nav.solutions'), path: "/solutions" },
+    { label: t('nav.home_solutions'), path: "/solutions" },
     { label: t('nav.equipment'), path: "/equipements" },
   ];
 
@@ -115,10 +115,10 @@ export default function Navigation() {
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <Link href="/" data-testid="link-home">
-              <img 
-                src={logoPath} 
-                alt="Access Haiti" 
-                className="h-10 w-auto"
+              <img
+                src={logoPath}
+                alt="Access Haiti"
+                className="h-14 w-auto"
               />
             </Link>
 
