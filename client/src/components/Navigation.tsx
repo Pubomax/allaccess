@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import {
@@ -13,8 +13,17 @@ import { useLanguage } from '@/contexts/LanguageContext';
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const [location] = useLocation();
   const { language, setLanguage, t } = useLanguage();
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 100);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   const utilityLinksLeft = [
     { label: t('nav.personal'), path: "/" },
@@ -55,7 +64,7 @@ export default function Navigation() {
   return (
     <nav className="sticky top-0 z-50 bg-background">
       {/* Row 1: Utility Bar */}
-      <div className="border-b border-border hidden lg:block">
+      <div className={`border-b border-border hidden lg:block transition-all duration-300 ${isScrolled ? 'max-h-0 overflow-hidden opacity-0' : 'max-h-20 opacity-100'}`}>
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex items-center justify-between h-10">
             <div className="flex items-center gap-6">
@@ -110,15 +119,15 @@ export default function Navigation() {
       </div>
 
       {/* Row 2: Main Navigation */}
-      <div className="border-b border-border">
+      <div className={`border-b border-border transition-all duration-300 ${isScrolled ? 'max-h-0 overflow-hidden opacity-0' : 'max-h-32 opacity-100'}`}>
         <div className="max-w-7xl mx-auto px-6">
-          <div className="flex items-center justify-between h-16">
+          <div className="flex items-center justify-between h-24 py-2">
             {/* Logo */}
             <Link href="/" data-testid="link-home">
               <img
                 src={logoPath}
                 alt="Access Haiti"
-                className="h-14 w-auto"
+                className="h-20 w-auto"
               />
             </Link>
 
@@ -194,7 +203,7 @@ export default function Navigation() {
       </div>
 
       {/* Row 3: Icon Navigation */}
-      <div className="border-b border-border hidden lg:block bg-card">
+      <div className="border-b border-border hidden lg:block bg-card transition-all duration-300">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex items-center justify-center gap-8 h-14">
             {iconNavItems.map((item, idx) => (
