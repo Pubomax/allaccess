@@ -52,11 +52,14 @@ export default function PricingCard({
             {subtitle}
           </p>
         )}
-        <div className="flex items-baseline justify-center gap-1">
-          <span className="text-5xl font-black text-primary" data-testid="text-plan-price">
-            {currency}{price}
-          </span>
-          <span className="text-muted-foreground font-medium">{period}</span>
+        <div className="flex flex-col items-center gap-1">
+          <div className="flex items-baseline justify-center gap-1">
+            <span className="text-5xl font-black text-primary" data-testid="text-plan-price">
+              {currency}{price}
+            </span>
+            <span className="text-muted-foreground font-medium">{period}</span>
+          </div>
+          <span className="text-sm text-muted-foreground">+ taxes</span>
         </div>
       </CardHeader>
       <CardContent className="space-y-4">

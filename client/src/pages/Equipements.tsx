@@ -3,7 +3,7 @@ import Hero from "@/components/Hero";
 import Footer from "@/components/Footer";
 import { Card, CardContent, CardHeader, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Wifi, Smartphone, Router, Tv2, Signal } from "lucide-react";
+import { Wifi, Router, Tv2, Signal, Camera } from "lucide-react";
 
 const equipmentCategories = [
   {
@@ -12,73 +12,72 @@ const equipmentCategories = [
     icon: Router,
     items: [
       {
-        name: "Routeur WiFi 6 Ultra",
-        price: "$199.99",
-        features: ["WiFi 6 (802.11ax)", "Jusqu'à 3 Gbps", "Couverture 250m²", "8 appareils"],
-        testId: "router-wifi6-ultra"
+        name: "Fiber Box",
+        features: ["Haute qualité", "Solutions FTTH", "Technologie avancée", "Connexion haut débit fiable"],
+        testId: "fiber-box"
       },
       {
-        name: "Routeur Mesh Dual-Band",
-        price: "$149.99",
-        features: ["WiFi 5 (802.11ac)", "Jusqu'à 1.7 Gbps", "Système mesh", "6 appareils"],
-        testId: "router-mesh-dual"
+        name: "FiberBox Pro",
+        features: ["Prêt à l'emploi", "Emballage d'origine", "Performance optimale", "Fiabilité garantie"],
+        testId: "fiberbox-pro"
+      },
+      {
+        name: "FiberBox Pro Max",
+        features: ["Terminal réseau optique", "Environnements avancés", "Support premium", "Usage professionnel"],
+        testId: "fiberbox-pro-max"
       }
     ]
   },
   {
-    title: "Téléphones Mobiles",
-    description: "Smartphones compatibles 4G LTE",
-    icon: Smartphone,
+    title: "Mesh WiFi",
+    description: "Couverture WiFi complète sans zones mortes",
+    icon: Wifi,
     items: [
       {
-        name: "Smartphone 5G Pro",
-        price: "$699.99",
-        features: ["Écran 6.7\" AMOLED", "128GB stockage", "5000mAh batterie", "Triple caméra 48MP"],
-        testId: "phone-5g-pro"
-      },
-      {
-        name: "Smartphone 4G Essential",
-        price: "$299.99",
-        features: ["Écran 6.5\" LCD", "64GB stockage", "4000mAh batterie", "Double caméra 13MP"],
-        testId: "phone-4g-essential"
+        name: "Mesh WiFi System",
+        features: ["Couverture jusqu'à 500m²", "100+ appareils simultanés", "WiFi 6 ultra-rapide", "Gestion via app mobile"],
+        testId: "mesh-wifi"
       }
     ]
   },
   {
-    title: "Hotspots Mobiles",
-    description: "Partagez votre connexion 4G LTE",
+    title: "Caméras de Sécurité",
+    description: "Surveillance 24/7 pour votre tranquillité",
+    icon: Camera,
+    items: [
+      {
+        name: "Caméra HD 1080p",
+        features: ["Vision nocturne infrarouge", "Détection de mouvement", "Stockage cloud sécurisé", "Accès mobile à distance"],
+        testId: "camera-hd"
+      },
+      {
+        name: "Caméra 4K Ultra HD",
+        features: ["Résolution 4K", "Vision nocturne avancée", "Détection intelligente", "Enregistrement continu"],
+        testId: "camera-4k"
+      }
+    ]
+  },
+  {
+    title: "Hotspots 4G LTE",
+    description: "Internet mobile où que vous soyez",
     icon: Signal,
     items: [
       {
-        name: "Hotspot 4G LTE Pro",
-        price: "$129.99",
-        features: ["Jusqu'à 15 appareils", "Batterie 8 heures", "Écran tactile", "WiFi 5"],
-        testId: "hotspot-pro"
-      },
-      {
-        name: "Hotspot 4G Compact",
-        price: "$79.99",
-        features: ["Jusqu'à 8 appareils", "Batterie 6 heures", "Design compact", "WiFi 4"],
-        testId: "hotspot-compact"
+        name: "Hotspot Mobile",
+        features: ["Jusqu'à 20 appareils", "Batterie 6 heures", "Système Indoor/Outdoor", "Connexion 4G LTE"],
+        testId: "hotspot-mobile"
       }
     ]
   },
   {
     title: "Décodeurs TV",
-    description: "Profitez de Télehaiti sur grand écran",
+    description: "Profitez de TeleHaiti sur grand écran",
     icon: Tv2,
     items: [
       {
-        name: "Décodeur 4K HDR",
-        price: "$179.99",
-        features: ["4K Ultra HD", "HDR10+", "Enregistrement 500GB", "Guide TV 14 jours"],
-        testId: "decoder-4k-hdr"
-      },
-      {
-        name: "Décodeur HD Standard",
-        price: "$99.99",
-        features: ["Full HD 1080p", "Enregistrement 250GB", "Guide TV 7 jours", "2 tuners"],
-        testId: "decoder-hd"
+        name: "Décodeur TeleHaiti",
+        features: ["Compatible Smart TV", "FireTV & décodeurs", "Application mobile", "Streaming haute qualité"],
+        testId: "decoder-telehaiti"
       }
     ]
   }
@@ -128,9 +127,6 @@ export default function Equipements() {
                         <h3 className="font-bold text-xl text-foreground" data-testid={`text-${item.testId}-name`}>
                           {item.name}
                         </h3>
-                        <p className="text-3xl font-bold text-primary" data-testid={`text-${item.testId}-price`}>
-                          {item.price}
-                        </p>
                       </CardHeader>
                       <CardContent>
                         <ul className="space-y-2">
@@ -143,8 +139,10 @@ export default function Equipements() {
                         </ul>
                       </CardContent>
                       <CardFooter>
-                        <Button className="w-full" data-testid={`button-buy-${item.testId}`}>
-                          Acheter Maintenant
+                        <Button className="w-full" asChild data-testid={`button-contact-${item.testId}`}>
+                          <a href={`https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20${item.name}%20d'Access%20Haiti.`} target="_blank" rel="noopener noreferrer">
+                            Contactez-nous
+                          </a>
                         </Button>
                       </CardFooter>
                     </Card>

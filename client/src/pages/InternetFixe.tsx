@@ -38,13 +38,13 @@ export default function InternetFixe() {
             </p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <PricingCard
-              name="Home Starter"
-              price="55"
-              subtitle="100Mbps DL / 30Mbps UL"
+              name="Pro"
+              price="70"
+              subtitle="150Mbps"
               features={[
-                "Parfait pour débuter avec la fibre. Navigation fluide et streaming de qualité.",
+                "Contrôlez votre divertissement à domicile avec facilité. Connectez plusieurs appareils et diffusez comme un pro.",
                 "TCA non inclus",
                 "Données illimitées",
                 "Installation gratuite avec 3 mois d'avance",
@@ -52,33 +52,17 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fibre%20Home%20Starter%20(100Mbps%20-%20%2455%2Fmois)%20d'Access%20Haiti."
-              data-testid="card-plan-fiber-home-starter"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fiber%20Pro%20150Mbps%20%C3%A0%2070%24%20d'Access%20Haiti."
+              data-testid="card-plan-pro"
             />
             <PricingCard
-              name="Home Pro"
-              price="77"
-              subtitle="150Mbps DL / 50Mbps UL"
-              features={[
-                "Contrôlez votre divertissement à domicile en toute simplicité. Connectez plusieurs appareils et diffusez comme un pro.",
-                "TCA non inclus",
-                "Données illimitées",
-                "Installation gratuite avec 3 mois d'avance",
-                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
-                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
-              ]}
-              ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fibre%20Home%20Pro%20(150Mbps%20-%20%2477%2Fmois)%20d'Access%20Haiti."
-              data-testid="card-plan-fiber-home-pro"
-            />
-            <PricingCard
-              name="Home Advanced"
-              price="132"
-              subtitle="250Mbps DL / 75Mbps UL"
+              name="Advance"
+              price="120"
+              subtitle="250Mbps"
               badge="Recommandé"
               highlighted
               features={[
-                "Maison connectée ? Aucun problème. Nous vous couvrons. La meilleure connexion Internet tout-en-un sur le marché.",
+                "Maison connectée? Pas de problème. Nous avons ce qu'il vous faut. La meilleure connexion Internet tout-en-un sur le marché.",
                 "TCA non inclus",
                 "Données illimitées",
                 "Installation gratuite avec 3 mois d'avance",
@@ -86,13 +70,13 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fibre%20Home%20Advanced%20(250Mbps%20-%20%24132%2Fmois)%20d'Access%20Haiti."
-              data-testid="card-plan-fiber-home-advanced"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fiber%20Advance%20250Mbps%20%C3%A0%20120%24%20d'Access%20Haiti."
+              data-testid="card-plan-advance"
             />
             <PricingCard
-              name="Fiber Biz"
-              price="220"
-              subtitle="400Mbps DL / 100Mbps UL"
+              name="Biz"
+              price="200"
+              subtitle="400Mbps"
               features={[
                 "À la maison ou au bureau, profitez d'une vitesse fulgurante. Meilleure connexion pour les entreprises à domicile.",
                 "TCA non inclus",
@@ -102,156 +86,9 @@ export default function InternetFixe() {
                 "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
               ]}
               ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fiber%20Biz%20(400Mbps%20-%20%24220%2Fmois)%20d'Access%20Haiti."
-              data-testid="card-plan-fiber-biz"
+              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fiber%20Biz%20400Mbps%20%C3%A0%20200%24%20d'Access%20Haiti."
+              data-testid="card-plan-biz"
             />
-            <PricingCard
-              name="Fiber Biz Pro"
-              price="330"
-              subtitle="600Mbps DL / 150Mbps UL"
-              features={[
-                "Puissance professionnelle pour les entreprises exigeantes. Performances exceptionnelles garanties.",
-                "TCA non inclus",
-                "Données illimitées",
-                "Installation gratuite avec 3 mois d'avance",
-                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
-                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
-              ]}
-              ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fiber%20Biz%20Pro%20(600Mbps%20-%20%24330%2Fmois)%20d'Access%20Haiti."
-              data-testid="card-plan-fiber-biz-pro"
-            />
-            <PricingCard
-              name="Fiber Biz Advanced"
-              price="550"
-              subtitle="1000Mbps DL / 200Mbps UL"
-              badge="Ultra Performance"
-              features={[
-                "Le summum de la performance. 1 Gigabit pour les besoins les plus exigeants.",
-                "TCA non inclus",
-                "Données illimitées",
-                "Installation gratuite avec 3 mois d'avance",
-                "Payez 6 mois et obtenez 1 mois gratuit, payez 12 mois et obtenez 2 mois gratuits",
-                "Économisez jusqu'à 10% avec votre carte de crédit enregistrée"
-              ]}
-              ctaLabel="Parler à un agent"
-              ctaHref="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20plan%20Fiber%20Biz%20Advanced%20(1000Mbps%20-%20%24550%2Fmois)%20d'Access%20Haiti."
-              data-testid="card-plan-fiber-biz-advanced"
-            />
-          </div>
-        </div>
-      </section>
-
-      <section className="py-24 bg-card">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <Card className="hover-elevate">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Home Starter - Caractéristiques du plan</h3>
-                <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Jusqu'à 30Mbps téléversement avec données illimitées</li>
-                  <li>• Garantie de prix de 2 ans</li>
-                  <li>• Plan Telehaiti Go inclus</li>
-                </ul>
-                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li>• Navigation web fluide</li>
-                  <li>• Streaming HD</li>
-                  <li>• Réseaux sociaux</li>
-                  <li>• Travail bureautique</li>
-                </ul>
-              </CardContent>
-            </Card>
-
-            <Card className="hover-elevate">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Home Pro - Caractéristiques du plan</h3>
-                <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Jusqu'à 50Mbps en téléversement sans limite de données</li>
-                  <li>• Garantie de prix de 2 ans</li>
-                  <li>• Plan Telehaiti Go inclus</li>
-                </ul>
-                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li>• Streaming vidéo 4K fluide</li>
-                  <li>• Jeux en ligne rapides</li>
-                  <li>• Téléchargements de gros fichiers</li>
-                  <li>• Connectivité multi-appareils</li>
-                </ul>
-              </CardContent>
-            </Card>
-
-            <Card className="hover-elevate">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Home Advanced - Caractéristiques du plan</h3>
-                <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Jusqu'à 75Mbps en téléversement sans limite de données</li>
-                  <li>• Garantie de prix de 2 ans</li>
-                  <li>• Plan Telehaiti Flex inclus</li>
-                </ul>
-                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li>• Vidéoconférence et télétravail</li>
-                  <li>• Streaming multi-appareils</li>
-                  <li>• Transferts de gros fichiers</li>
-                  <li>• Domotique et IoT</li>
-                </ul>
-              </CardContent>
-            </Card>
-
-            <Card className="hover-elevate">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Fiber Biz - Caractéristiques du plan</h3>
-                <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Jusqu'à 100Mbps en téléversement sans limite de données</li>
-                  <li>• Garantie de prix de 2 ans</li>
-                  <li>• Plan Telehaiti Best inclus</li>
-                </ul>
-                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li>• Streaming Ultra-HD 4K/8K</li>
-                  <li>• Télétravail et visioconférence</li>
-                  <li>• Hébergement de serveurs</li>
-                  <li>• Analyse de données</li>
-                </ul>
-              </CardContent>
-            </Card>
-
-            <Card className="hover-elevate">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Fiber Biz Pro - Caractéristiques du plan</h3>
-                <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Jusqu'à 150Mbps téléversement avec données illimitées</li>
-                  <li>• Garantie de prix de 2 ans</li>
-                  <li>• Plan Telehaiti Best inclus</li>
-                </ul>
-                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li>• Entreprises moyennes/grandes</li>
-                  <li>• Cloud computing</li>
-                  <li>• Sauvegarde temps réel</li>
-                  <li>• Collaboration avancée</li>
-                </ul>
-              </CardContent>
-            </Card>
-
-            <Card className="hover-elevate">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6">Fiber Biz Advanced - Caractéristiques du plan</h3>
-                <ul className="space-y-3 text-muted-foreground mb-6">
-                  <li>• Jusqu'à 200Mbps téléversement avec données illimitées</li>
-                  <li>• Garantie de prix de 2 ans</li>
-                  <li>• Plan Telehaiti Premier inclus</li>
-                </ul>
-                <h4 className="font-bold text-lg mb-3">Meilleure utilisation</h4>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li>• Grandes entreprises</li>
-                  <li>• Streaming pro 4K/8K</li>
-                  <li>• Infrastructure critique</li>
-                  <li>• Bande passante maximale</li>
-                </ul>
-              </CardContent>
-            </Card>
           </div>
         </div>
       </section>
@@ -363,12 +200,8 @@ export default function InternetFixe() {
                     <span>Configuration automatique et gestion via app mobile</span>
                   </li>
                 </ul>
-                <div className="flex items-baseline gap-2 mb-6">
-                  <span className="text-4xl font-bold text-primary">$150</span>
-                  <span className="text-muted-foreground">installation unique</span>
-                </div>
                 <a
-                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20syst%C3%A8me%20Mesh%20WiFi%20Premium%20(%24150)%20d'Access%20Haiti."
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20syst%C3%A8me%20Mesh%20WiFi%20Premium%20d'Access%20Haiti."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2"

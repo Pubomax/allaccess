@@ -35,7 +35,7 @@ export default function Navigation() {
 
   const mainNavActions = [
     { label: t('nav.tv_live'), path: "https://portal.telehaiti.net", variant: "default" as const, external: true },
-    { label: t('nav.recharge'), path: "/topup" },
+    { label: t('nav.recharge'), path: "https://topup.accesshaiti.net", external: true },
   ];
 
   const supportMenuItems = [
@@ -325,7 +325,7 @@ export default function Navigation() {
             {/* Actions Mobile */}
             <div className="space-y-2">
               <Button variant="default" className="w-full" asChild>
-                <Link href="/topup" onClick={() => setIsMenuOpen(false)}>{t('nav.recharge')}</Link>
+                <a href="https://topup.accesshaiti.net" target="_blank" rel="noopener noreferrer">{t('nav.recharge')}</a>
               </Button>
             </div>
           </div>

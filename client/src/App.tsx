@@ -4,6 +4,7 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { LanguageProvider } from "@/contexts/LanguageContext";
+import AccessHaitiChatbot from "@/components/AccessHaitiChatbot";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import Internet from "@/pages/Internet";
@@ -15,7 +16,6 @@ import TV from "@/pages/TV";
 import Business from "@/pages/Business";
 import Deals from "@/pages/Deals";
 import Equipements from "@/pages/Equipements";
-import TopUp from "@/pages/TopUp";
 import Illimite from "@/pages/Illimite";
 import Bundle from "@/pages/Bundle";
 import FAQ from "@/pages/FAQ";
@@ -40,8 +40,18 @@ function Router() {
       <Route path="/faq" component={FAQ} />
       <Route path="/blog" component={Blog} />
       <Route path="/equipements" component={Equipements} />
-      <Route path="/topup" component={TopUp} />
-      <Route path="/recharge" component={TopUp} />
+      <Route path="/topup">
+        {() => {
+          window.location.href = 'https://topup.accesshaiti.net';
+          return null;
+        }}
+      </Route>
+      <Route path="/recharge">
+        {() => {
+          window.location.href = 'https://topup.accesshaiti.net';
+          return null;
+        }}
+      </Route>
       <Route path="/illimite" component={Illimite} />
       <Route path="/entreprise" component={Entreprise} />
       <Route path="/magasins" component={Stores} />
@@ -58,6 +68,7 @@ function App() {
         <TooltipProvider>
           <Toaster />
           <Router />
+          <AccessHaitiChatbot />
         </TooltipProvider>
       </LanguageProvider>
     </QueryClientProvider>

@@ -15,8 +15,8 @@ export default function Bundle() {
       speed: "150Mbps",
       channels: "+ 94 chaînes",
       description: "Commencez avec notre forfait d'entrée de gamme. Profitez de la meilleure télévision et Internet des Caraïbes.",
-      price: "77",
-      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Pro%20Go%20(150Mbps%2B94ch)%20%C3%A0%2077%24%20d'Access%20Haiti.",
+      price: "70",
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Pro%20Go%20(150Mbps%2B94ch)%20%C3%A0%2070%24%20d'Access%20Haiti.",
       features: [
         "Données illimitées",
         "Installation gratuite avec paiement de 3 mois d'avance.",
@@ -45,10 +45,10 @@ export default function Bundle() {
       speed: "250Mbps",
       channels: "+ 126 chaînes",
       description: "Meilleure combinaison de vitesse Internet et de chaînes pour utilisateurs avancés. Connectez vos appareils intelligents sans vous soucier de la qualité d'image.",
-      price: "132",
+      price: "120",
       badge: "Populaire",
       highlighted: true,
-      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Advanced%20Flex%20(250Mbps%2B126ch)%20%C3%A0%20132%24%20d'Access%20Haiti.",
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Advanced%20Flex%20(250Mbps%2B126ch)%20%C3%A0%20120%24%20d'Access%20Haiti.",
       features: [
         "Données illimitées",
         "Installation gratuite avec paiement de 3 mois d'avance.",
@@ -73,12 +73,12 @@ export default function Bundle() {
       ]
     },
     {
-      name: "Fiber Biz Premier",
+      name: "Home Biz Premier",
       speed: "400Mbps",
       channels: "+ 138 chaînes",
       description: "Profitez de l'illimité : vitesse fibre fulgurante jusqu'à 100Mbps, toutes les chaînes locales et internationales plus stations radio gratuites.",
-      price: "220",
-      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Fiber%20Biz%20Premier%20(400Mbps%2B138ch)%20%C3%A0%20220%24%20d'Access%20Haiti.",
+      price: "200",
+      whatsappUrl: "https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20bundle%20Home%20Biz%20Premier%20(400Mbps%2B138ch)%20%C3%A0%20200%24%20d'Access%20Haiti.",
       features: [
         "Données illimitées",
         "Installation gratuite avec paiement de 3 mois d'avance.",

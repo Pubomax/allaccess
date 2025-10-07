@@ -192,10 +192,6 @@ export default function Business() {
                       <p className="text-sm text-muted-foreground">{solution.description}</p>
                     </div>
                   </div>
-                  <div className="bg-card border border-border rounded-lg p-3">
-                    <p className="text-2xl font-bold text-primary">{solution.price}</p>
-                    <p className="text-xs text-muted-foreground">{solution.priceDetail}</p>
-                  </div>
                 </CardHeader>
                 <CardContent>
                   <ul className="space-y-2">
@@ -234,41 +230,27 @@ export default function Business() {
                 <Card className="hover-elevate bg-primary/5 border-primary/20">
                   <CardContent className="p-6">
                     <h3 className="font-bold text-xl mb-2">Pack Sécurité Complète</h3>
-                    <p className="text-muted-foreground mb-4">
+                    <p className="text-muted-foreground">
                       Mesh WiFi + 4 Caméras de sécurité + Installation
                     </p>
-                    <div className="flex items-baseline gap-2">
-                      <span className="text-3xl font-bold text-primary">$599</span>
-                      <span className="text-sm text-muted-foreground line-through">$750</span>
-                      <span className="text-sm font-semibold text-green-600">Économisez $151</span>
-                    </div>
                   </CardContent>
                 </Card>
 
                 <Card className="hover-elevate bg-chart-2/5 border-chart-2/20">
                   <CardContent className="p-6">
                     <h3 className="font-bold text-xl mb-2">Pack Maison Intelligente</h3>
-                    <p className="text-muted-foreground mb-4">
+                    <p className="text-muted-foreground">
                       Mesh WiFi + Contrôles intelligents + Backup Internet
                     </p>
-                    <div className="flex items-baseline gap-2">
-                      <span className="text-3xl font-bold text-chart-2">$299</span>
-                      <span className="text-sm text-muted-foreground">+ $50/mois</span>
-                    </div>
                   </CardContent>
                 </Card>
 
                 <Card className="hover-elevate bg-chart-3/5 border-chart-3/20">
                   <CardContent className="p-6">
                     <h3 className="font-bold text-xl mb-2">Pack Ultra Connecté</h3>
-                    <p className="text-muted-foreground mb-4">
+                    <p className="text-muted-foreground">
                       Toutes les solutions + Support Premium
                     </p>
-                    <div className="flex items-baseline gap-2">
-                      <span className="text-3xl font-bold text-chart-3">$899</span>
-                      <span className="text-sm text-muted-foreground line-through">$1200</span>
-                      <span className="text-sm font-semibold text-green-600">Économisez $301</span>
-                    </div>
                   </CardContent>
                 </Card>
               </div>

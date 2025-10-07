@@ -171,9 +171,8 @@ export default function Contact() {
                       <div>
                         <h3 className="font-bold mb-2">Adresse</h3>
                         <p className="text-muted-foreground">
-                          Autoroute de Delmas & Delmas 18,<br />
-                          1er étage, Village W. Lamothe,<br />
-                          Port-au-Prince, Haïti
+                          60 Rue Geffrard<br />
+                          Pétion-Ville, Haïti
                         </p>
                       </div>
                     </div>
