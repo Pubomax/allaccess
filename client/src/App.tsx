@@ -22,6 +22,7 @@ import FAQ from "@/pages/FAQ";
 import Blog from "@/pages/Blog";
 import Entreprise from "@/pages/Entreprise";
 import Stores from "@/pages/Stores";
+import Alez from "@/pages/Alez";
 
 function Router() {
   return (
@@ -29,6 +30,8 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/internet-fixe" component={InternetFixe} />
       <Route path="/internet" component={Internet} />
+      <Route path="/alez" component={Alez} />
+      <Route path="/prepaye" component={Alez} />
       <Route path="/mobile" component={Mobile} />
       <Route path="/tv" component={TV} />
       <Route path="/solutions" component={Business} />

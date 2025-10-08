@@ -4,7 +4,7 @@ import PricingCard from "@/components/PricingCard";
 import CoverageChecker from "@/components/CoverageChecker";
 import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
-import { Zap, Shield, Tv, Wifi, Award, BadgePercent, Check } from "lucide-react";
+import { Check } from "lucide-react";
 import fiberImage from '@assets/generated_images/Fiber_optic_cables_glowing_10bfe084.png';
 import routerImage from '@assets/generated_images/Modern_wireless_router_product_0e1d4d5c.png';
 import hotspotImage from '@assets/generated_images/Mobile_hotspot_device_0cf9dd43.png';
@@ -513,7 +513,10 @@ export default function Internet() {
             <p className="text-2xl text-muted-foreground mb-8">
               Optez pour le prépayé avec Alèz.
             </p>
-            <p className="text-xl text-muted-foreground mb-12">
+            <p className="text-xl text-muted-foreground mb-8">
+              "San Kontra, San Bòdwo, San Pwoblèm."
+            </p>
+            <p className="text-lg text-muted-foreground mb-12">
               Utilisez le selfcare pour recharger votre compte.
             </p>
             <a
@@ -525,6 +528,123 @@ export default function Internet() {
             >
               Recharger
             </a>
+          </div>
+
+          <div className="text-center mb-12">
+            <h3 className="text-3xl font-bold mb-4">Plans Journaliers Alèz</h3>
+            <p className="text-lg text-muted-foreground mb-8">
+              Internet illimité quotidien sur le meilleur réseau 4G LTE d'Haïti - 10 Mbps
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16 max-w-5xl mx-auto">
+            <Card className="hover-elevate">
+              <CardContent className="p-8 text-center">
+                <h4 className="text-2xl font-bold mb-3">7 jours</h4>
+                <div className="text-4xl font-bold text-primary mb-4">HTG 700</div>
+                <ul className="text-sm text-muted-foreground space-y-3">
+                  <li>10 Mbps</li>
+                  <li>YouTube</li>
+                  <li>Appels vidéo</li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate">
+              <CardContent className="p-8 text-center">
+                <h4 className="text-2xl font-bold mb-3">14 jours</h4>
+                <div className="text-4xl font-bold text-primary mb-4">HTG 1,300</div>
+                <ul className="text-sm text-muted-foreground space-y-3">
+                  <li>10 Mbps</li>
+                  <li>TeleHaiti App</li>
+                  <li>Streaming</li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate border-2 border-primary">
+              <CardContent className="p-8 text-center">
+                <div className="bg-primary text-primary-foreground text-xs font-bold px-3 py-1 rounded-full inline-block mb-2">
+                  POPULAIRE
+                </div>
+                <h4 className="text-2xl font-bold mb-3">30 jours</h4>
+                <div className="text-4xl font-bold text-primary mb-4">HTG 2,500</div>
+                <ul className="text-sm text-muted-foreground space-y-3">
+                  <li>10 Mbps</li>
+                  <li>8 utilisateurs</li>
+                  <li>Live streaming</li>
+                </ul>
+              </CardContent>
+            </Card>
+          </div>
+
+          <div className="text-center mb-12">
+            <h3 className="text-3xl font-bold mb-4">Plans Volume Alèz</h3>
+            <p className="text-lg text-muted-foreground mb-8">
+              Valables 60 jours avec des vitesses allant jusqu'à 15 Mbps
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-5 gap-6 mb-16">
+            <Card className="hover-elevate">
+              <CardContent className="p-6 text-center">
+                <h4 className="text-xl font-bold mb-2">1.5 GB</h4>
+                <div className="text-3xl font-bold text-primary mb-3">HTG 200</div>
+                <ul className="text-sm text-muted-foreground space-y-2">
+                  <li>60 jours</li>
+                  <li>15 Mbps</li>
+                  <li>1 utilisateur</li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate">
+              <CardContent className="p-6 text-center">
+                <h4 className="text-xl font-bold mb-2">4 GB</h4>
+                <div className="text-3xl font-bold text-primary mb-3">HTG 500</div>
+                <ul className="text-sm text-muted-foreground space-y-2">
+                  <li>60 jours</li>
+                  <li>15 Mbps</li>
+                  <li>YouTube</li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate border-primary">
+              <CardContent className="p-6 text-center">
+                <h4 className="text-xl font-bold mb-2">10 GB</h4>
+                <div className="text-3xl font-bold text-primary mb-3">HTG 1,000</div>
+                <ul className="text-sm text-muted-foreground space-y-2">
+                  <li>60 jours</li>
+                  <li>15 Mbps</li>
+                  <li>Téléchargements</li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate">
+              <CardContent className="p-6 text-center">
+                <h4 className="text-xl font-bold mb-2">25 GB</h4>
+                <div className="text-3xl font-bold text-primary mb-3">HTG 2,000</div>
+                <ul className="text-sm text-muted-foreground space-y-2">
+                  <li>60 jours</li>
+                  <li>15 Mbps</li>
+                  <li>8 utilisateurs</li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate">
+              <CardContent className="p-6 text-center">
+                <h4 className="text-xl font-bold mb-2">50 GB</h4>
+                <div className="text-3xl font-bold text-primary mb-3">HTG 3,500</div>
+                <ul className="text-sm text-muted-foreground space-y-2">
+                  <li>60 jours</li>
+                  <li>15 Mbps</li>
+                  <li>Live streaming</li>
+                </ul>
+              </CardContent>
+            </Card>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
@@ -609,19 +729,135 @@ export default function Internet() {
             </Card>
           </div>
 
-          <div className="bg-background rounded-lg p-12 text-center">
-            <h3 className="text-3xl font-bold mb-6">Appareils et services.</h3>
-            <p className="text-xl text-muted-foreground mb-8">
-              Profitez au maximum de votre expérience Access Haiti avec les dernières technologies et services.
+          <div className="text-center mb-12">
+            <h3 className="text-3xl font-bold mb-4">Équipements Alèz</h3>
+            <p className="text-lg text-muted-foreground mb-8">
+              Choisissez votre appareil 4G LTE pour profiter des forfaits Alèz
             </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <Card className="hover-elevate">
+              <CardContent className="p-10">
+                <div className="text-center mb-6">
+                  <img
+                    src={hotspotImage}
+                    alt="Hotspot Mobile Alèz"
+                    className="w-48 h-48 object-contain mx-auto mb-6"
+                  />
+                  <h3 className="text-3xl font-bold mb-2">Hotspot Mobile Alèz</h3>
+                  <div className="text-4xl font-bold text-primary mb-2">HTG 4,000</div>
+                </div>
+                <ul className="space-y-3 text-muted-foreground mb-8">
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
+                    <span>Jusqu'à 8 utilisateurs connectés simultanément</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
+                    <span>6 heures d'autonomie après charge complète</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
+                    <span>Promotion: 10GB gratuits inclus</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
+                    <span>Portable et facile à utiliser</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
+                    <span>Compatible avec tous les forfaits Alèz</span>
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20Hotspot%20Mobile%20Al%C3%A8z%20%C3%A0%20HTG%204%2C000%20d'Access%20Haiti."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2 w-full"
+                  data-testid="button-hotspot-alez"
+                >
+                  Acheter maintenant
+                </a>
+              </CardContent>
+            </Card>
+
+            <Card className="hover-elevate">
+              <CardContent className="p-10">
+                <div className="text-center mb-6">
+                  <img
+                    src={hotspotImage}
+                    alt="Indoor LTE Alèz"
+                    className="w-48 h-48 object-contain mx-auto mb-6"
+                  />
+                  <h3 className="text-3xl font-bold mb-2">Indoor LTE Alèz</h3>
+                  <div className="text-4xl font-bold text-primary mb-2">HTG 4,000</div>
+                </div>
+                <ul className="space-y-3 text-muted-foreground mb-8">
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
+                    <span>Batterie intégrée pour usage continu</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
+                    <span>Jusqu'à 8 utilisateurs simultanés</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
+                    <span>Idéal pour la maison ou le bureau</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
+                    <span>Wi-Fi intégré</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-chart-3 flex-shrink-0 mt-1" />
+                    <span>Compatible avec tous les forfaits Alèz</span>
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l'Indoor%20LTE%20Al%C3%A8z%20%C3%A0%20HTG%204%2C000%20d'Access%20Haiti."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover-elevate active-elevate-2 w-full"
+                  data-testid="button-indoor-lte-alez"
+                >
+                  Acheter maintenant
+                </a>
+              </CardContent>
+            </Card>
+          </div>
+
+          <div className="bg-background rounded-lg p-12 text-center">
+            <h3 className="text-3xl font-bold mb-6">Pourquoi choisir Alèz?</h3>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-left mb-8">
+              <div>
+                <h4 className="text-xl font-bold mb-3">Aucun frais mensuel</h4>
+                <p className="text-muted-foreground">
+                  Utilisez votre internet autant que vous le souhaitez et quand vous le voulez. Payez seulement quand vous en avez besoin.
+                </p>
+              </div>
+              <div>
+                <h4 className="text-xl font-bold mb-3">Plans flexibles</h4>
+                <p className="text-muted-foreground">
+                  Des plans journaliers et volume adaptés à vos besoins. Changez de plan quand vous le souhaitez.
+                </p>
+              </div>
+              <div>
+                <h4 className="text-xl font-bold mb-3">Rapide et fiable</h4>
+                <p className="text-muted-foreground">
+                  Le service Alèz offre jusqu'à 10 Mbps pour les plans journaliers et 15 Mbps pour les plans volume.
+                </p>
+              </div>
+            </div>
             <a
-              href="https://wa.me/50939126000?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20appareils%20et%20services%20d'Access%20Haiti."
+              href="https://topup.accesshaiti.net"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-8 py-4 text-lg font-semibold hover-elevate active-elevate-2"
-              data-testid="button-speak-expert"
+              data-testid="button-alez-selfcare"
             >
-              Parler à un expert
+              Accéder au Selfcare
             </a>
           </div>
         </div>
